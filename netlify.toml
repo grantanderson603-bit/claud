@@ -1,0 +1,40 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Live calendar feed — the URL iOS subscribes to.
+[[redirects]]
+  from = "/api/feed.ics"
+  to = "/.netlify/functions/feed"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/calendar.ics"
+  to = "/.netlify/functions/feed"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/sms"
+  to = "/.netlify/functions/sms"
+  status = 200
+  force = true
+
+# SPA fallback — hash routing means this rarely fires, but deep links work.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"

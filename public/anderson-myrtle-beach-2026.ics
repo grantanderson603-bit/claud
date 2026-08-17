@@ -1,0 +1,318 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anderson Family//Myrtle Beach 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anderson Family 2026 Myrtle Beach Trip
+X-WR-CALDESC:Anderson Family 2026 Myrtle Beach Trip · Island Vista Resort
+ \, 6000 N Ocean Blvd\, Myrtle Beach\, SC 29577
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT60M
+X-PUBLISHED-TTL:PT60M
+BEGIN:VTIMEZONE
+TZID:America/New_York
+X-LIC-LOCATION:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b-checkin@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260817T160000
+DTEND;TZID=America/New_York:20260817T170000
+SUMMARY:Arrive · Check in at Island Vista
+LOCATION:Island Vista Resort — Front Desk
+DESCRIPTION:Check-in time is the resort standard\, not a confirmation. Cal
+ l the front desk (843-449-6406) if you will arrive late. Ask about the mi
+ d-week housekeeping service and golf cart parking while you are at the de
+ sk.\n\n⏱ Time is the standard\, not a confirmation.\n\n— Anderson Fam
+ ily 2026 Myrtle Beach Trip
+CATEGORIES:LOGISTICS
+PRIORITY:5
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Arrive · Check in at Island Vista
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-mon-no-dinner@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260817T170000
+DTEND;TZID=America/New_York:20260817T180000
+SUMMARY:Heads up: no Cypress dinner service tonight
+LOCATION:Resort
+DESCRIPTION:The Cypress Room serves dinner Tue–Sat only. Tonight the opt
+ ions are Captain's Lounge (until 10 PM)\, room delivery (until 9 PM)\, or
+  going out.\n\n— Anderson Family 2026 Myrtle Beach Trip
+CATEGORIES:NOTE
+PRIORITY:5
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b-pelicans-series@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:Pelicans homestand begins vs Fayetteville Woodpeckers
+LOCATION:Pelicans Ballpark\, 1251 21st Ave N\, Myrtle Beach
+DESCRIPTION:Six-game home series Aug 18–23. Tickets 843-918-6000. First 
+ pitch times are NOT confirmed — verify at milb.com/myrtle-beach/schedul
+ e before planning an evening around it.\n\n⏱ Time not confirmed — ver
+ ify before you plan around this.\n\n— Anderson Family 2026 Myrtle Beach
+  Trip
+CATEGORIES:SPORTS
+PRIORITY:5
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b-pest-reminder-eve@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260818T200000
+DTEND;TZID=America/New_York:20260818T201500
+SUMMARY:⚠️ Tomorrow: mandatory pest control 8 AM–4 PM
+LOCATION:Suite
+DESCRIPTION:Tidy counters\, put valuables away\, and plan to be out of the
+  room between 8 AM and 4 PM. Do Not Disturb will not be honored.\n\n— A
+ nderson Family 2026 Myrtle Beach Trip
+CATEGORIES:ALERT
+PRIORITY:1
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:⚠️ Tomorrow: mandatory pest control 8 AM–4 PM
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:⚠️ Tomorrow: mandatory pest control 8 AM–4 PM
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-pest-control@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260819T080000
+DTEND;TZID=America/New_York:20260819T160000
+SUMMARY:⚠️ MANDATORY PEST CONTROL — floors 2\, 3\, 4
+LOCATION:All units\, Island Vista Resort
+DESCRIPTION:Monthly pest control\, Wed Aug 19\, 8:00 AM–4:00 PM\, floors
+  2/3/4. Mandatory for ALL units. "Do Not Disturb" signs will NOT be honor
+ ed. Takes only a few minutes. Questions: front desk 843-449-6406. — Ste
+ ve Chapman\, Hotel General Manager.\n\n— Anderson Family 2026 Myrtle Be
+ ach Trip
+CATEGORIES:ALERT
+PRIORITY:1
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:⚠️ MANDATORY PEST CONTROL — floors 2\, 3\, 4
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:⚠️ MANDATORY PEST CONTROL — floors 2\, 3\, 4
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-glenn-tue@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260818T173000
+DTEND;TZID=America/New_York:20260818T210000
+SUMMARY:Live music: Glenn Taylor (guitar)
+LOCATION:Dining Room
+DESCRIPTION:Plays the dining room during dinner hours.\n\n— Anderson Fam
+ ily 2026 Myrtle Beach Trip
+CATEGORIES:MUSIC
+PRIORITY:5
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b-glenn-wed@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260819T173000
+DTEND;TZID=America/New_York:20260819T210000
+SUMMARY:Live music: Glenn Taylor (guitar)
+LOCATION:Dining Room
+DESCRIPTION:Plays the dining room during dinner hours.\n\n— Anderson Fam
+ ily 2026 Myrtle Beach Trip
+CATEGORIES:MUSIC
+PRIORITY:5
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b-kevin-thu@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:Live music: Kevin Shiels (guitar) — pool deck
+LOCATION:Pool deck
+DESCRIPTION:Plays the pool deck Thursdays and Saturdays. Set time is not p
+ osted — ask the front desk or the Tiki Hut.\n\n⏱ Time not confirmed 
+ — verify before you plan around this.\n\n— Anderson Family 2026 Myrtl
+ e Beach Trip
+CATEGORIES:MUSIC
+PRIORITY:5
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b-glenn-thu@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260820T173000
+DTEND;TZID=America/New_York:20260820T210000
+SUMMARY:Live music: Glenn Taylor (guitar)
+LOCATION:Dining Room
+DESCRIPTION:Plays the dining room during dinner hours.\n\n— Anderson Fam
+ ily 2026 Myrtle Beach Trip
+CATEGORIES:MUSIC
+PRIORITY:5
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b-sundae-fundae@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260821T130000
+DTEND;TZID=America/New_York:20260821T150000
+SUMMARY:Sundae Fundae Ice Cream Bar
+LOCATION:Captain's Lounge
+DESCRIPTION:Free for Island Vista rental guests. Every Friday 1–3 PM.\n\
+ n— Anderson Family 2026 Myrtle Beach Trip
+CATEGORIES:RESORT
+PRIORITY:5
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Sundae Fundae Ice Cream Bar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-glenn-fri@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260821T173000
+DTEND;TZID=America/New_York:20260821T210000
+SUMMARY:Live music: Glenn Taylor (guitar)
+LOCATION:Dining Room
+DESCRIPTION:Plays the dining room during dinner hours.\n\n— Anderson Fam
+ ily 2026 Myrtle Beach Trip
+CATEGORIES:MUSIC
+PRIORITY:5
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b-kevin-sat@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Live music: Kevin Shiels (guitar) — pool deck
+LOCATION:Pool deck
+DESCRIPTION:Plays the pool deck Thursdays and Saturdays. Set time is not p
+ osted — ask the front desk or the Tiki Hut.\n\n⏱ Time not confirmed 
+ — verify before you plan around this.\n\n— Anderson Family 2026 Myrtl
+ e Beach Trip
+CATEGORIES:MUSIC
+PRIORITY:5
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b-pelicans-promo@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Pelicans game — Ed's Dinosaurs Live + Hawaiian shirt giveaway
+LOCATION:Pelicans Ballpark\, 1251 21st Ave N\, Myrtle Beach
+DESCRIPTION:First 1\,000 fans get a Hawaiian shirt. Tickets 843-918-6000. 
+ Confirm first pitch at milb.com/myrtle-beach/schedule — then set your o
+ wn reminder with the real time.\n\n⏱ Time not confirmed — verify befo
+ re you plan around this.\n\n— Anderson Family 2026 Myrtle Beach Trip
+CATEGORIES:SPORTS
+PRIORITY:5
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b-glenn-sat@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260822T173000
+DTEND;TZID=America/New_York:20260822T210000
+SUMMARY:Live music: Glenn Taylor (guitar)
+LOCATION:Dining Room
+DESCRIPTION:Plays the dining room during dinner hours.\n\n— Anderson Fam
+ ily 2026 Myrtle Beach Trip
+CATEGORIES:MUSIC
+PRIORITY:5
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b-settle-balance@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260822T200000
+DTEND;TZID=America/New_York:20260822T203000
+SUMMARY:Settle the folio + return every pool towel
+LOCATION:Front Desk / towel return bin
+DESCRIPTION:Each unreturned RFID pool towel is a real $15 charge. Return t
+ hem to the Return bin (close the door properly) and settle any balance to
+ night so checkout is clean.\n\n— Anderson Family 2026 Myrtle Beach Trip
+CATEGORIES:LOGISTICS
+PRIORITY:5
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Settle the folio + return every pool towel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-checkout@anderson-myrtle-2026.trip
+DTSTAMP:20260817T072348Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20260823T110000
+DTEND;TZID=America/New_York:20260823T113000
+SUMMARY:🧳 CHECKOUT — 11:00 AM
+LOCATION:Island Vista Resort
+DESCRIPTION:Contactless checkout: dial 0 when you leave. Return keys to th
+ e front desk or leave them in the room. Pool bands are keepsakes. Settle 
+ any balance before you go.\n\n— Anderson Family 2026 Myrtle Beach Trip
+CATEGORIES:ALERT
+PRIORITY:1
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:🧳 CHECKOUT — 11:00 AM
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🧳 CHECKOUT — 11:00 AM
+END:VALARM
+END:VEVENT
+END:VCALENDAR

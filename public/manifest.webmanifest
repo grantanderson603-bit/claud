@@ -1,0 +1,22 @@
+{
+  "name": "Anderson Family · Myrtle Beach 2026",
+  "short_name": "Myrtle 2026",
+  "description": "Shared trip dashboard for the Anderson family at Island Vista Resort, Aug 17-23 2026.",
+  "start_url": "/#/today",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FDFAF4",
+  "theme_color": "#08293D",
+  "categories": ["travel", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Today", "url": "/#/today" },
+    { "name": "Itinerary", "url": "/#/plan" },
+    { "name": "Pool towels", "url": "/#/towels" }
+  ]
+}
