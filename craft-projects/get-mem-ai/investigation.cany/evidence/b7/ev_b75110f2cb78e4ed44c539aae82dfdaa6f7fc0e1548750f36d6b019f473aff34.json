@@ -1,0 +1,193 @@
+{
+  "id": "ev_b75110f2cb78e4ed44c539aae82dfdaa6f7fc0e1548750f36d6b019f473aff34",
+  "subject": {
+    "kind": "website",
+    "name": "https://get.mem.ai/"
+  },
+  "operation": "web_page_watch",
+  "params": {
+    "endpoint": "http://127.0.0.1:46805",
+    "sensitive_value_declarations": 0
+  },
+  "result": {
+    "accessibility": null,
+    "console": {
+      "count": 2,
+      "entries": [
+        {
+          "level": "error",
+          "source": "network"
+        },
+        {
+          "level": "error",
+          "source": "network"
+        }
+      ],
+      "has_text": false
+    },
+    "dialogs": [],
+    "dom": {
+      "attribute_names": [
+        "aria-expanded",
+        "aria-haspopup",
+        "aria-hidden",
+        "aria-label",
+        "aria-labelledby",
+        "async",
+        "charset",
+        "class",
+        "content",
+        "d",
+        "data-astro-cid-2bfuurlq",
+        "data-astro-cid-7lhuyvjk",
+        "data-astro-cid-pq4vlf6o",
+        "data-astro-cid-spkmbbwm",
+        "data-global-segment-analytics-key",
+        "data-nav-menu",
+        "datetime",
+        "fill",
+        "focusable",
+        "height",
+        "href",
+        "id",
+        "lang",
+        "name",
+        "property",
+        "rel",
+        "src",
+        "type",
+        "viewbox",
+        "width"
+      ],
+      "elements_by_name": {
+        "a": 65,
+        "article": 1,
+        "aside": 2,
+        "body": 1,
+        "br": 1,
+        "button": 1,
+        "details": 2,
+        "div": 23,
+        "footer": 1,
+        "h1": 1,
+        "h2": 7,
+        "h3": 1,
+        "h4": 2,
+        "head": 1,
+        "header": 1,
+        "html": 1,
+        "li": 2,
+        "link": 4,
+        "main": 1,
+        "meta": 18,
+        "nav": 1,
+        "noscript": 1,
+        "ol": 1,
+        "p": 16,
+        "path": 5,
+        "script": 8,
+        "section": 8,
+        "span": 24,
+        "strong": 2,
+        "style": 1,
+        "summary": 2,
+        "svg": 3,
+        "time": 3,
+        "title": 1
+      },
+      "text_nodes": 116,
+      "total_nodes": 330,
+      "truncated": false
+    },
+    "dropped_events": 0,
+    "frame_origins": [
+      "https://get.mem.ai"
+    ],
+    "network": {
+      "request_count": 0,
+      "requests": []
+    },
+    "origin": "https://get.mem.ai/",
+    "resources": [
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://get.mem.ai/fonts/ritual-vf.woff2"
+      },
+      {
+        "mime_type": "",
+        "type": "Script",
+        "url": "https://cdn.segment.com/analytics.js/v1/qfRy81madB32iuH3pnDnBH6uNKWk9xhG/analytics.min.js"
+      },
+      {
+        "mime_type": "text/css",
+        "type": "Stylesheet",
+        "url": "https://get.mem.ai/_astro/marketing-layout.BNKq773s.css"
+      },
+      {
+        "mime_type": "text/javascript",
+        "type": "Script",
+        "url": "https://get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js"
+      },
+      {
+        "mime_type": "",
+        "type": "Script",
+        "url": "https://www.googletagmanager.com/gtm.js?id=GTM-5HVFSFB"
+      },
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://get.mem.ai/fonts/inter-400.woff2"
+      }
+    ],
+    "scripts": [
+      {
+        "length": 522,
+        "source_map_url": null,
+        "url": "https://get.mem.ai/"
+      },
+      {
+        "length": 12309,
+        "source_map_url": null,
+        "url": "https://get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js"
+      }
+    ],
+    "scripts_truncated": false,
+    "secret_redactions": 0,
+    "storage_keys": null,
+    "watch_ms": 10000,
+    "websockets": {
+      "connections": [],
+      "frames": []
+    }
+  },
+  "summary": "Watched https://get.mem.ai/ for 10000ms: 0 request outline(s), 2 console entr(y/ies).",
+  "confidence": "observed",
+  "authority": "earlier-record",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "passive_snapshot",
+      "message": "A passive observation of one moment in a live page; it shows what happened during the window, not everything the page can do."
+    },
+    {
+      "code": "values_not_kept",
+      "message": "Cookies, authorization headers and storage values are never kept; JSON bodies are reduced to outlines and declared secrets are redacted."
+    }
+  ],
+  "coverage": {
+    "status": "partial"
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://get.mem.ai/"
+    }
+  ],
+  "links": []
+}

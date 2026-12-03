@@ -1,0 +1,102 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+<Layout title="Recall | A fresh start for your notes" description="Recall 3.0 arrives on March 2, 2027. See what changes and how to get ready.">
+  <section class="letter-layout container" aria-labelledby="letter-title">
+    <article class="letter">
+      <p class="letter__eyebrow"><time datetime="2026-11-16">November 16, 2026</time></p>
+      <h1 id="letter-title">Recall is starting over.</h1>
+      <p>We have spent the past year listening closely, and we are ready to share what comes next.</p>
+      <p>You have trusted Recall with your plans, your meeting notes, and the small things worth keeping. That trust shaped every part of it.</p>
+      <p>Change takes time, so we are giving you plenty of room to get ready for it. Here is how the move will work. <a href="/product/workspace">Read the full update →</a></p>
+      <p>You can keep a copy of everything, or carry your notes over to the new Recall, folders and all. Our short guide covers each step.</p>
+      <div class="letter__sign">
+        <span>— Jordan</span>
+        <p>Founder and CEO</p>
+      </div>
+    </article>
+
+    <aside class="next" aria-labelledby="next-title">
+      <h2 id="next-title">Get your notes ready<br />before March 2, 2027.</h2>
+      <section class="dates" aria-labelledby="dates-title">
+        <h3 id="dates-title">Key dates</h3>
+        <ol>
+          <li>
+            <time datetime="2026-12-18">December 18, 2026</time>
+            <h4>Early access opens</h4>
+            <p>Try the new Recall alongside the old one. Your notes stay exactly where they are for now.</p>
+          </li>
+          <li>
+            <time datetime="2027-03-02">March 2, 2027</time>
+            <h4>Recall 3.0 launches</h4>
+            <p>Everyone moves to the new version. Please finish your move beforehand.</p>
+          </li>
+        </ol>
+      </section>
+      <a class="btn btn--primary next__action" href="/product/workspace">Start your move <span aria-hidden="true">→</span></a>
+      <a class="next__login" href="/">Log in to back up your notes</a>
+    </aside>
+  </section>
+</Layout>
+
+<style>
+  .letter-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(48px, 7vw, 112px);
+    max-width: 1200px;
+    padding-block: 72px 88px;
+  }
+  .letter { max-width: 560px; }
+  .letter__eyebrow { margin: 0 0 20px; color: var(--blue-deep); font-size: 14px; }
+  h1 {
+    margin: 0 0 32px;
+    font-family: var(--font-display);
+    font-size: clamp(34px, 3.6vw, 48px);
+    font-weight: 400;
+    letter-spacing: -0.035em;
+    line-height: 1.15;
+  }
+  .letter > p:not(.letter__eyebrow) { margin: 0 0 20px; font-size: 18px; line-height: 1.8; }
+  .letter a { color: var(--blue-deep); text-decoration: underline; text-underline-offset: 4px; }
+  .letter__sign { margin-top: 32px; }
+  .letter__sign span { font-family: var(--font-display); font-size: 18px; line-height: 1.4; }
+  .letter__sign p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+
+  .next { padding: 32px; border-radius: 24px; background: var(--cream-deep); }
+  h2 {
+    margin: 0 0 16px;
+    font-size: clamp(24px, 2.4vw, 30px);
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 1.25;
+  }
+  .dates { padding-top: 16px; }
+  h3 { margin: 0 0 20px; font-size: 16px; font-weight: 500; }
+  ol { margin: 0; padding: 0; list-style: none; }
+  li { position: relative; padding: 0 0 24px 20px; }
+  li::before {
+    content: ""; position: absolute; top: 7px; left: 0;
+    width: 6px; height: 6px; border-radius: 50%; background: var(--blue-deep);
+  }
+  li:first-child::after {
+    content: ""; position: absolute; top: 16px; bottom: 0; left: 2.5px;
+    width: 1px; background: var(--sand-deep);
+  }
+  time { color: var(--blue-deep); font-size: 14px; }
+  h4 { margin: 6px 0; font-size: 16px; font-weight: 500; }
+  li p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
+  .next__action { gap: 12px; width: 100%; min-height: 52px; padding: 14px 20px; font-size: 16px; }
+  .next__login {
+    display: block; margin-top: 16px; text-align: center; font-size: 14px;
+    text-decoration: underline; text-underline-offset: 4px;
+  }
+
+  @media (width <= 799px) {
+    .letter-layout { grid-template-columns: 1fr; gap: 36px; padding-block: 36px 48px; }
+    .letter { max-width: none; }
+    .next { padding: 24px; }
+    .letter > p:not(.letter__eyebrow) { font-size: 17px; }
+  }
+</style>

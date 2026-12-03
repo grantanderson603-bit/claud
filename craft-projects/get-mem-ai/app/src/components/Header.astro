@@ -1,0 +1,102 @@
+---
+import Brand from "./Brand.astro";
+import { features, useCases, audiences } from "../data/nav";
+---
+<aside class="notice" aria-label="Recall update notice">
+  <span>Recall 3.0 arrives for all on March 2, 2027.</span>
+  <a href="/">See what's new in Recall <span aria-hidden="true">→</span></a>
+</aside>
+<header class="header">
+  <nav class="nav" aria-label="Main navigation">
+    <Brand />
+    <div class="nav__links">
+      <div class="nav__group">
+        <button class="nav__link" type="button" aria-haspopup="true" aria-expanded="false" data-menu-button>
+          <span>Product</span><span class="nav__caret" aria-hidden="true"></span>
+        </button>
+        <div class="menu" data-menu>
+          <div class="menu__cards">
+            <a class="menu__card menu__card--cream" href="/product/workspace">
+              <span class="menu__card-label">Recall product</span>
+              <strong>Workspace</strong>
+              <p>One calm place for your notes, meetings and ideas.</p>
+              <span class="menu__card-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="menu__card menu__card--ink" href="/product/agent">
+              <span class="menu__card-label">Recall product</span>
+              <strong>Agent</strong>
+              <p>Notices what matters in your notes and nudges you at the right time.</p>
+              <span class="menu__card-arrow" aria-hidden="true">→</span>
+            </a>
+            <span class="menu__join" aria-hidden="true">
+              <svg viewBox="0 0 33 19" fill="currentColor"><path d="M0 16.4 9.6 2.6h5.2L5.2 16.4zM9.2 16.4 18.8 2.6H24l-9.6 13.8zM18.4 16.4 28 2.6h5l-9.6 13.8z" /></svg>
+            </span>
+          </div>
+          <div class="menu__columns">
+            <section class="menu__column" aria-label="Features">
+              <h2>Features</h2>
+              <div class="menu__list">{features.map((l) => <a href={l.href}>{l.label}</a>)}</div>
+            </section>
+            <section class="menu__column" aria-label="Use cases">
+              <h2>Use cases</h2>
+              <div class="menu__list">{useCases.map((l) => <a href={l.href}>{l.label}</a>)}</div>
+            </section>
+            <section class="menu__column" aria-label="For">
+              <h2>For</h2>
+              <div class="menu__list">{audiences.map((l) => <a href={l.href}>{l.label}</a>)}</div>
+            </section>
+          </div>
+          <a class="menu__cta" href="/"><span>Browse every guide</span><span class="menu__cta-arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <a class="nav__link" href="/">Log in</a>
+    </div>
+    <details class="mnav">
+      <summary class="mnav__icon" aria-label="Toggle navigation"><span></span><span></span></summary>
+      <div class="mnav__panel">
+        <details class="mnav__section">
+          <summary class="mnav__row"><span>Product</span><span class="mnav__caret" aria-hidden="true"></span></summary>
+          <div class="mnav__sub">
+            <div class="mnav__cards">
+              <a class="mnav__card mnav__card--cream" href="/product/workspace"><span>Workspace</span><span aria-hidden="true">→</span></a>
+              <a class="mnav__card mnav__card--ink" href="/product/agent"><span>Agent</span><span aria-hidden="true">→</span></a>
+            </div>
+            <section class="mnav__group"><h2>Features</h2><div class="mnav__list">{features.map((l) => <a href={l.href}>{l.label}</a>)}</div></section>
+            <section class="mnav__group"><h2>Use cases</h2><div class="mnav__list">{useCases.map((l) => <a href={l.href}>{l.label}</a>)}</div></section>
+            <section class="mnav__group"><h2>For</h2><div class="mnav__list">{audiences.map((l) => <a href={l.href}>{l.label}</a>)}</div></section>
+            <a class="mnav__cta" href="/">Browse every guide<span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="mnav__row" href="/"><span>See what's new in Recall</span></a>
+        <a class="mnav__row" href="/"><span>Log in</span></a>
+      </div>
+    </details>
+    <a class="btn btn--small nav__action" href="/">Try Recall free <span aria-hidden="true">→</span></a>
+  </nav>
+</header>
+
+<script>
+  // Keep aria-expanded in step with the hover/focus dropdown, and close
+  // the phone menu when a link inside it is followed or Escape is pressed.
+  const group = document.querySelector<HTMLElement>(".nav__group");
+  const button = document.querySelector<HTMLButtonElement>("[data-menu-button]");
+  if (group && button) {
+    const sync = () => {
+      const open = group.matches(":hover") || group.matches(":focus-within");
+      button.setAttribute("aria-expanded", String(open));
+    };
+    group.addEventListener("mouseenter", sync);
+    group.addEventListener("mouseleave", sync);
+    group.addEventListener("focusin", sync);
+    group.addEventListener("focusout", () => setTimeout(sync, 0));
+  }
+  const mnav = document.querySelector<HTMLDetailsElement>(".mnav");
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    if (mnav?.open) mnav.open = false;
+    if (document.activeElement instanceof HTMLElement && group?.contains(document.activeElement)) {
+      document.activeElement.blur();
+    }
+  });
+  mnav?.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => (mnav.open = false)));
+</script>

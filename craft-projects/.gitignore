@@ -1,2 +1,5 @@
 agent-session.jsonl
 *.lock
+node_modules/
+dist/
+*.har

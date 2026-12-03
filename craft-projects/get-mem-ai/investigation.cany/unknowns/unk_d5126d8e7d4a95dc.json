@@ -1,0 +1,14 @@
+{
+  "id": "unk_d5126d8e7d4a95dc",
+  "revision": 1,
+  "question": "The original's headline typeface (Ritual VF, Revolver Type Foundry) is a paid commercial font under an EULA; which free font gives the closest look and text widths?",
+  "severity": "medium",
+  "domain": "typography",
+  "status": "open",
+  "probes": [
+    "Measure advance widths of candidate free grotesques against Ritual VF for sample headlines",
+    "Ask the person whether they hold a Ritual licence"
+  ],
+  "evidence_for": [],
+  "evidence_against": []
+}

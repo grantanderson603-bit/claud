@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/product/workspace",
+    "slug": "product-workspace",
+    "url": "https://get.mem.ai/product/workspace"
+  },
+  {
+    "path": "/product/agent",
+    "slug": "product-agent",
+    "url": "https://get.mem.ai/product/agent"
+  },
+  {
+    "path": "/features/push-to-remember",
+    "slug": "features-push-to-remember",
+    "url": "https://get.mem.ai/features/push-to-remember"
+  },
+  {
+    "path": "/features/voice",
+    "slug": "features-voice",
+    "url": "https://get.mem.ai/features/voice"
+  }
+]
