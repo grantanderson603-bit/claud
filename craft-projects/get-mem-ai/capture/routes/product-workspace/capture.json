@@ -1,0 +1,3905 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "complementary": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "https://get.mem.ai/fonts/ritual-vf.woff2",
+      "https://get.mem.ai/fonts/inter-400.woff2"
+    ],
+    "images": [
+      {
+        "alt": "",
+        "h": 2682,
+        "src": "https://get.mem.ai/assets/pages/live/chat-draft-note-step.png",
+        "w": 3618
+      },
+      {
+        "alt": "Push-to-Remember capturing a spoken business idea from the desktop shortcut",
+        "h": 0,
+        "src": "",
+        "w": 0
+      },
+      {
+        "alt": "Push-to-Remember capturing a spoken business idea from the desktop shortcut",
+        "h": 378,
+        "src": "https://get.mem.ai/assets/pages/push-to-remember/push-to-remember-macos.png",
+        "w": 832
+      },
+      {
+        "alt": "Voice Mode turning a spoken brain dump into a structured note in Mem",
+        "h": 426,
+        "src": "https://get.mem.ai/assets/pages/live/voice-refine-step.png",
+        "w": 512
+      },
+      {
+        "alt": "Mem recording a meeting and writing notes",
+        "h": 759,
+        "src": "https://get.mem.ai/assets/pages/live/meetings-notes-step.png",
+        "w": 1024
+      },
+      {
+        "alt": "Calendar notification to join a meeting and let Mem take notes",
+        "h": 200,
+        "src": "https://get.mem.ai/assets/pages/live/calendar-step-notification.png",
+        "w": 1024
+      },
+      {
+        "alt": "Heads Up showing related notes, action items, and Collections",
+        "h": 1684,
+        "src": "https://get.mem.ai/assets/pages/live/heads-up-step-context.png",
+        "w": 728
+      },
+      {
+        "alt": "Claude using Mem notes through the Mem MCP connection",
+        "h": 885,
+        "src": "https://get.mem.ai/assets/imported/product-update-roundup-calendar-integration-claude-connector-referral-program-plus-experimental-features-for-pro-users-2.gif",
+        "w": 800
+      },
+      {
+        "alt": "",
+        "h": 508,
+        "src": "https://get.mem.ai/assets/home/band-top-divider.png",
+        "w": 5762
+      },
+      {
+        "alt": "",
+        "h": 2835,
+        "src": "https://get.mem.ai/assets/home/testimonial-background.png",
+        "w": 4083
+      },
+      {
+        "alt": "",
+        "h": 3088,
+        "src": "https://get.mem.ai/assets/home/avatar-zach.jpeg",
+        "w": 2316
+      },
+      {
+        "alt": "",
+        "h": 1706,
+        "src": "https://get.mem.ai/assets/home/avatar-schuyler.jpg",
+        "w": 1706
+      },
+      {
+        "alt": "",
+        "h": 843,
+        "src": "https://get.mem.ai/assets/home/avatar-martin.jpeg",
+        "w": 773
+      },
+      {
+        "alt": "",
+        "h": 800,
+        "src": "https://get.mem.ai/assets/home/avatar-pawel.jpeg",
+        "w": 800
+      }
+    ],
+    "inline_scripts": 8,
+    "requests": [
+      {
+        "bytes": 20794,
+        "type": "link",
+        "url": "https://get.mem.ai/_astro/workspace.DKbLmnSZ.css"
+      },
+      {
+        "bytes": 7745,
+        "type": "link",
+        "url": "https://get.mem.ai/_astro/testimonial-band.BgLTjI8P.css"
+      },
+      {
+        "bytes": 300,
+        "type": "link",
+        "url": "https://get.mem.ai/_astro/marketing-layout.BNKq773s.css"
+      },
+      {
+        "bytes": 6200,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/home/band-top-divider.png"
+      },
+      {
+        "bytes": 294920,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/pages/live/chat-draft-note-step.png"
+      },
+      {
+        "bytes": 27368,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/home/testimonial-background.png"
+      },
+      {
+        "bytes": 300,
+        "type": "script",
+        "url": "https://get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.googletagmanager.com/gtm.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://cdn.segment.com/analytics.js/v1/qfRy81madB32iuH3pnDnBH6uNKWk9xhG/analytics.min.js"
+      },
+      {
+        "bytes": 300,
+        "type": "video",
+        "url": "https://get.mem.ai/assets/home/collection-organizing.mp4"
+      },
+      {
+        "bytes": 300,
+        "type": "css",
+        "url": "https://get.mem.ai/fonts/ritual-vf.woff2"
+      },
+      {
+        "bytes": 300,
+        "type": "css",
+        "url": "https://get.mem.ai/fonts/inter-400.woff2"
+      },
+      {
+        "bytes": 11977,
+        "type": "video",
+        "url": "https://get.mem.ai/assets/home/collection-organizing.mp4"
+      },
+      {
+        "bytes": 473980,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/pages/push-to-remember/push-to-remember-macos.png"
+      },
+      {
+        "bytes": 33478,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/pages/live/meetings-notes-step.png"
+      },
+      {
+        "bytes": 14620,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/pages/live/calendar-step-notification.png"
+      },
+      {
+        "bytes": 32527,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/pages/live/voice-refine-step.png"
+      },
+      {
+        "bytes": 44001,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/pages/live/heads-up-step-context.png"
+      },
+      {
+        "bytes": 1754407,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/imported/product-update-roundup-calendar-integration-claude-connector-referral-program-plus-experimental-features-for-pro-users-2.gif"
+      },
+      {
+        "bytes": 1604405,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/home/avatar-zach.jpeg"
+      },
+      {
+        "bytes": 127120,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/home/avatar-pawel.jpeg"
+      },
+      {
+        "bytes": 206172,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/home/avatar-martin.jpeg"
+      },
+      {
+        "bytes": 479117,
+        "type": "img",
+        "url": "https://get.mem.ai/assets/home/avatar-schuyler.jpg"
+      }
+    ],
+    "scripts": [
+      "https://cdn.segment.com/analytics.js/v1/qfRy81madB32iuH3pnDnBH6uNKWk9xhG/analytics.min.js",
+      "https://www.googletagmanager.com/gtm.js?id=GTM-5HVFSFB",
+      "https://get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js"
+    ],
+    "stylesheets": [
+      "https://get.mem.ai/_astro/workspace.DKbLmnSZ.css",
+      "https://get.mem.ai/_astro/testimonial-band.BgLTjI8P.css",
+      "https://get.mem.ai/_astro/marketing-layout.BNKq773s.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 38,
+      "px": 799,
+      "query": "max-width 799px"
+    },
+    {
+      "count": 47,
+      "px": 800,
+      "query": "min-width 800px"
+    },
+    {
+      "count": 46,
+      "px": 1199,
+      "query": "max-width 1199px"
+    },
+    {
+      "count": 33,
+      "px": 1200,
+      "query": "min-width 1200px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 8,
+        "value": "#ffffff"
+      },
+      {
+        "count": 6,
+        "value": "#fcf8f1"
+      },
+      {
+        "count": 5,
+        "value": "#100f31"
+      },
+      {
+        "count": 4,
+        "value": "#ff5c45"
+      },
+      {
+        "count": 2,
+        "value": "#6792ff"
+      },
+      {
+        "count": 1,
+        "value": "#3d69d9"
+      },
+      {
+        "count": 1,
+        "value": "#f4edfd"
+      },
+      {
+        "count": 1,
+        "value": "#121235eb"
+      },
+      {
+        "count": 1,
+        "value": "#f8f7f2"
+      },
+      {
+        "count": 1,
+        "value": "#fffdf7"
+      },
+      {
+        "count": 1,
+        "value": "#ef644a1f"
+      },
+      {
+        "count": 1,
+        "value": "#f5f8f5"
+      },
+      {
+        "count": 1,
+        "value": "#259d731f"
+      },
+      {
+        "count": 1,
+        "value": "#272823"
+      }
+    ],
+    "css_variables": {
+      "--breakpoint-desktop-canvas": "1200px",
+      "--breakpoint-desktop-min": "1200px",
+      "--breakpoint-mobile-max": "799px",
+      "--breakpoint-phone-canvas": "390px",
+      "--breakpoint-tablet-canvas": "810px",
+      "--breakpoint-tablet-max": "1199px",
+      "--breakpoint-tablet-min": "800px",
+      "--color-blue": "#6792ff",
+      "--color-blue-deep": "#3d69d9",
+      "--color-coral": "#ff5c45",
+      "--color-coral-soft": "#ffe8e6",
+      "--color-cream": "#fcf8f1",
+      "--color-cream-deep": "#f9f1e4",
+      "--color-ink-soft": "#100f311f",
+      "--color-lavender": "#f4edfd",
+      "--color-line": "#d6d5e6",
+      "--color-muted": "#707070",
+      "--color-navy": "#100f31",
+      "--color-navy-muted": "#707070",
+      "--color-sand": "#f1e7d3",
+      "--color-sand-deep": "#e8dcc4",
+      "--color-white": "#fff",
+      "--container": "1320px",
+      "--container-narrow": "900px",
+      "--font-display": "\"Ritual VF Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+      "--font-mono": "\"Fragment Mono\", \"SFMono-Regular\", Consolas, monospace",
+      "--font-sans": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "--radius-lg": "28px",
+      "--radius-md": "16px",
+      "--radius-pill": "999px",
+      "--radius-sm": "10px",
+      "--radius-xl": "40px",
+      "--shadow-card": "0 16px 48px #100f311a",
+      "--shadow-soft": "0 24px 80px #100f311f",
+      "--space-1": ".25rem",
+      "--space-10": "2.5rem",
+      "--space-12": "3rem",
+      "--space-14": "3.5rem",
+      "--space-16": "4rem",
+      "--space-2": ".5rem",
+      "--space-20": "5rem",
+      "--space-24": "6rem",
+      "--space-28": "7rem",
+      "--space-3": ".75rem",
+      "--space-4": "1rem",
+      "--space-5": "1.25rem",
+      "--space-6": "1.5rem",
+      "--space-8": "2rem",
+      "--tracking-display-tight": "-.04em"
+    },
+    "font_faces": [
+      {
+        "family": "Ritual VF Variable",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "900"
+      },
+      {
+        "family": "Lato",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Lato",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Lato",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "900"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 31,
+        "value": "16px"
+      },
+      {
+        "count": 11,
+        "value": "12px"
+      },
+      {
+        "count": 10,
+        "value": "21px"
+      },
+      {
+        "count": 9,
+        "value": "18px"
+      },
+      {
+        "count": 6,
+        "value": "13px"
+      },
+      {
+        "count": 5,
+        "value": "53.28px"
+      },
+      {
+        "count": 4,
+        "value": "80px"
+      },
+      {
+        "count": 3,
+        "value": "17px"
+      },
+      {
+        "count": 3,
+        "value": "15px"
+      },
+      {
+        "count": 3,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "9px"
+      },
+      {
+        "count": 2,
+        "value": "23px"
+      },
+      {
+        "count": 2,
+        "value": "11px"
+      },
+      {
+        "count": 1,
+        "value": "106px"
+      },
+      {
+        "count": 1,
+        "value": "31px"
+      },
+      {
+        "count": 1,
+        "value": "70px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 94,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 95,
+        "value": "\"Ritual VF Variable\", Inter, ui-sans-serif, system-ui, sans-serif"
+      },
+      {
+        "count": 1,
+        "value": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 7,
+        "value": "760px"
+      },
+      {
+        "count": 5,
+        "value": "530px"
+      },
+      {
+        "count": 5,
+        "value": "520px"
+      },
+      {
+        "count": 2,
+        "value": "1120px"
+      },
+      {
+        "count": 1,
+        "value": "880px"
+      },
+      {
+        "count": 1,
+        "value": "980px"
+      },
+      {
+        "count": 1,
+        "value": "850px"
+      },
+      {
+        "count": 1,
+        "value": "500px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 11,
+        "value": "50%"
+      },
+      {
+        "count": 8,
+        "value": "999px"
+      },
+      {
+        "count": 5,
+        "value": "36px"
+      },
+      {
+        "count": 3,
+        "value": "60px"
+      },
+      {
+        "count": 2,
+        "value": "4px"
+      },
+      {
+        "count": 1,
+        "value": "28px"
+      },
+      {
+        "count": 1,
+        "value": "18px 18px 0px 0px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "28px 28px 0px 0px"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 1,
+        "value": "rgba(18, 18, 53, 0.16) 0px 30px 80px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(18, 18, 53, 0.18) 0px 8px 22px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(18, 18, 53, 0.14) 0px 20px 42px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.24) 0px 28px 70px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, 0.12) 0px 0px 0px 8px, rgba(16, 15, 49, 0.24) 0px 10px 30px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(18, 18, 53, 0.16) 0px 28px 70px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 18,
+        "value": "10px"
+      },
+      {
+        "count": 15,
+        "value": "24px"
+      },
+      {
+        "count": 14,
+        "value": "8px"
+      },
+      {
+        "count": 14,
+        "value": "18px"
+      },
+      {
+        "count": 13,
+        "value": "48px"
+      },
+      {
+        "count": 11,
+        "value": "12px"
+      },
+      {
+        "count": 10,
+        "value": "16px"
+      },
+      {
+        "count": 10,
+        "value": "20px"
+      },
+      {
+        "count": 8,
+        "value": "132px"
+      },
+      {
+        "count": 8,
+        "value": "7px"
+      },
+      {
+        "count": 7,
+        "value": "22px"
+      },
+      {
+        "count": 6,
+        "value": "2px"
+      },
+      {
+        "count": 6,
+        "value": "38px"
+      },
+      {
+        "count": 6,
+        "value": "26px"
+      },
+      {
+        "count": 5,
+        "value": "78px"
+      },
+      {
+        "count": 4,
+        "value": "28px"
+      },
+      {
+        "count": 4,
+        "value": "40px"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "5px"
+      },
+      {
+        "count": 4,
+        "value": "9px"
+      },
+      {
+        "count": 3,
+        "value": "25px"
+      },
+      {
+        "count": 3,
+        "value": "6px"
+      },
+      {
+        "count": 2,
+        "value": "70px"
+      },
+      {
+        "count": 2,
+        "value": "46px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 40,
+        "value": "#ffffff"
+      },
+      {
+        "count": 39,
+        "value": "#100f31"
+      },
+      {
+        "count": 7,
+        "value": "#707070"
+      },
+      {
+        "count": 3,
+        "value": "#100f31b8"
+      },
+      {
+        "count": 2,
+        "value": "#ffffffad"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff94"
+      },
+      {
+        "count": 1,
+        "value": "#bd513b"
+      },
+      {
+        "count": 1,
+        "value": "#23785c"
+      },
+      {
+        "count": 1,
+        "value": "#ffffffbf"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 2,
+      "text": ""
+    },
+    {
+      "level": 2,
+      "text": ""
+    },
+    {
+      "level": 2,
+      "text": ""
+    },
+    {
+      "level": 2,
+      "text": "FEATURES"
+    },
+    {
+      "level": 2,
+      "text": "USE CASES"
+    },
+    {
+      "level": 2,
+      "text": "FOR"
+    },
+    {
+      "level": 1,
+      "text": "Capture anything. Keep the whole picture."
+    },
+    {
+      "level": 2,
+      "text": "Start wherever the thought happens."
+    },
+    {
+      "level": 3,
+      "text": "Catch the thought without leaving the work."
+    },
+    {
+      "level": 3,
+      "text": "Think out loud. Get a note worth keeping."
+    },
+    {
+      "level": 3,
+      "text": "Walk into the meeting. Mem is ready."
+    },
+    {
+      "level": 2,
+      "text": "An editor that organizes your thoughts."
+    },
+    {
+      "level": 3,
+      "text": "Launch plan"
+    },
+    {
+      "level": 2,
+      "text": "No filing system to maintain."
+    },
+    {
+      "level": 3,
+      "text": "Let Mem sort the backlog."
+    },
+    {
+      "level": 3,
+      "text": "Follow what’s related."
+    },
+    {
+      "level": 2,
+      "text": "Bring your Mem context to Claude and ChatGPT."
+    },
+    {
+      "level": 2,
+      "text": "Your Workspace holds the context. Your Agent helps it move."
+    },
+    {
+      "level": 2,
+      "text": "A match for great minds"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": [
+      {
+        "error": "net::ERR_TUNNEL_CONNECTION_FAILED",
+        "type": "Script",
+        "url": "https://cdn.segment.com/analytics.js/v1/qfRy81madB32iuH3pnDnBH6uNKWk9xhG/analytics.min.js"
+      },
+      {
+        "error": "net::ERR_TUNNEL_CONNECTION_FAILED",
+        "type": "Script",
+        "url": "https://www.googletagmanager.com/gtm.js"
+      }
+    ]
+  },
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#3d69d9",
+          "gap": 24,
+          "h": 56,
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "per_row": 2,
+          "tag": "aside",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1425,
+          "y": 56
+        },
+        {
+          "gap": 24,
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 1329,
+          "y": 56
+        },
+        {
+          "column": {
+            "max_w": 1120,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1120,
+            "x": 153
+          },
+          "h": 7844,
+          "heading": "Capture anything. Keep the whole picture.",
+          "pad": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 1425,
+          "y": 128
+        },
+        {
+          "background": "#fcf8f1",
+          "column": {
+            "max_w": 1120,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1120,
+            "x": 153
+          },
+          "h": 1445,
+          "heading": "Capture anything. Keep the whole picture.",
+          "pad": [
+            142,
+            0,
+            108,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 132
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 880,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 880,
+            "x": 57
+          },
+          "h": 2004,
+          "heading": "Start wherever the thought happens.",
+          "pad": [
+            132,
+            0,
+            132,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1425,
+          "y": 1577
+        },
+        {
+          "background": "#f4edfd",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 416,
+            "x": 105
+          },
+          "h": 520,
+          "heading": "Catch the thought without leaving the work.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 1312,
+          "y": 2055
+        },
+        {
+          "background": "#100f31",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 530,
+            "x": 105
+          },
+          "h": 850,
+          "heading": "Think out loud. Get a note worth keeping.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 644,
+          "y": 2599
+        },
+        {
+          "background": "#fcf8f1",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 530,
+            "x": 773
+          },
+          "h": 850,
+          "heading": "Walk into the meeting. Mem is ready.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 644,
+          "y": 2599
+        },
+        {
+          "background": "#100f31",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 481,
+            "x": 57
+          },
+          "h": 785,
+          "heading": "An editor that organizes your thoughts.",
+          "pad": [
+            132,
+            0,
+            132,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1425,
+          "y": 3581
+        },
+        {
+          "background": "#fcf8f1",
+          "column": {
+            "max_w": 980,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 980,
+            "x": 57
+          },
+          "h": 1359,
+          "heading": "No filing system to maintain.",
+          "pad": [
+            132,
+            0,
+            132,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1425,
+          "y": 4366
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 530,
+            "x": 105
+          },
+          "h": 828,
+          "heading": "Let Mem sort the backlog.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 869,
+          "y": 4766
+        },
+        {
+          "background": "#6792ff",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 323,
+            "x": 998
+          },
+          "h": 828,
+          "heading": "Follow what’s related.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 419,
+          "y": 4766
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 555,
+            "x": 57
+          },
+          "h": 1009,
+          "heading": "Bring your Mem context to Claude and ChatGPT.",
+          "pad": [
+            132,
+            0,
+            132,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 5725
+        },
+        {
+          "background": "#ff5c45",
+          "column": {
+            "max_w": 850,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 850,
+            "x": 57
+          },
+          "h": 438,
+          "heading": "Your Workspace holds the context. Your Agent helps it move.",
+          "pad": [
+            96,
+            0,
+            96,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 6734
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 500,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 500,
+            "x": 64
+          },
+          "h": 799,
+          "heading": "A match for great minds",
+          "pad": [
+            98,
+            0,
+            353,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1425,
+          "y": 7173
+        },
+        {
+          "background": "#100f31",
+          "h": 289,
+          "pad": [
+            48,
+            0,
+            56,
+            0
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 1425,
+          "y": 7972
+        }
+      ],
+      "page_h": 8261,
+      "page_w": 1425,
+      "type": {
+        "body": 12,
+        "h1": 106,
+        "h2": 80,
+        "h3": 53
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#3d69d9",
+          "gap": 24,
+          "h": 56,
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "per_row": 2,
+          "tag": "aside",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 753,
+          "y": 56
+        },
+        {
+          "gap": 8,
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 705,
+          "y": 56
+        },
+        {
+          "column": {
+            "max_w": 1120,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 705,
+            "x": 24
+          },
+          "h": 9015,
+          "heading": "Capture anything. Keep the whole picture.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 753,
+          "y": 128
+        },
+        {
+          "background": "#fcf8f1",
+          "column": {
+            "max_w": 1120,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 705,
+            "x": 24
+          },
+          "h": 985,
+          "heading": "Capture anything. Keep the whole picture.",
+          "pad": [
+            106,
+            0,
+            72,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 128
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 880,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 705,
+            "x": 24
+          },
+          "h": 2767,
+          "heading": "Start wherever the thought happens.",
+          "pad": [
+            84,
+            0,
+            84,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 753,
+          "y": 1113
+        },
+        {
+          "background": "#f4edfd",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 530,
+            "x": 52
+          },
+          "h": 700,
+          "heading": "Catch the thought without leaving the work.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 705,
+          "y": 1436
+        },
+        {
+          "background": "#100f31",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 530,
+            "x": 52
+          },
+          "h": 757,
+          "heading": "Think out loud. Get a note worth keeping.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 705,
+          "y": 2160
+        },
+        {
+          "background": "#fcf8f1",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 530,
+            "x": 52
+          },
+          "h": 855,
+          "heading": "Walk into the meeting. Mem is ready.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 705,
+          "y": 2941
+        },
+        {
+          "background": "#100f31",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 744,
+            "x": 24
+          },
+          "h": 920,
+          "heading": "An editor that organizes your thoughts.",
+          "pad": [
+            84,
+            0,
+            84,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 753,
+          "y": 3880
+        },
+        {
+          "background": "#fcf8f1",
+          "column": {
+            "max_w": 980,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 705,
+            "x": 24
+          },
+          "h": 1704,
+          "heading": "No filing system to maintain.",
+          "pad": [
+            84,
+            0,
+            84,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 4801
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 530,
+            "x": 52
+          },
+          "h": 668,
+          "heading": "Let Mem sort the backlog.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 705,
+          "y": 5077
+        },
+        {
+          "background": "#6792ff",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 530,
+            "x": 52
+          },
+          "h": 652,
+          "heading": "Follow what’s related.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 705,
+          "y": 5769
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 744,
+            "x": 24
+          },
+          "h": 1320,
+          "heading": "Bring your Mem context to Claude and ChatGPT.",
+          "pad": [
+            84,
+            0,
+            84,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 6505
+        },
+        {
+          "background": "#ff5c45",
+          "column": {
+            "max_w": 850,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 705,
+            "x": 24
+          },
+          "h": 389,
+          "heading": "Your Workspace holds the context. Your Agent helps it move.",
+          "pad": [
+            72,
+            0,
+            72,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 7825
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 720,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 705,
+            "x": 24
+          },
+          "h": 930,
+          "heading": "A match for great minds",
+          "pad": [
+            82,
+            0,
+            341,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 8214
+        },
+        {
+          "background": "#100f31",
+          "h": 532,
+          "pad": [
+            48,
+            0,
+            56,
+            0
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 753,
+          "y": 9135
+        }
+      ],
+      "page_h": 9667,
+      "page_w": 753,
+      "type": {
+        "body": 12,
+        "h1": 54,
+        "h2": 48,
+        "h3": 38
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#3d69d9",
+          "gap": 24,
+          "h": 88,
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "per_row": 1,
+          "tag": "aside",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 390,
+          "y": 88
+        },
+        {
+          "gap": 8,
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 342,
+          "y": 88
+        },
+        {
+          "column": {
+            "max_w": 1120,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 342,
+            "x": 24
+          },
+          "h": 9378,
+          "heading": "Capture anything. Keep the whole picture.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "main",
+          "w": 390,
+          "y": 160
+        },
+        {
+          "background": "#fcf8f1",
+          "column": {
+            "max_w": 1120,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 342,
+            "x": 24
+          },
+          "h": 1140,
+          "heading": "Capture anything. Keep the whole picture.",
+          "pad": [
+            106,
+            0,
+            72,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 160
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 880,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 342,
+            "x": 24
+          },
+          "h": 2747,
+          "heading": "Start wherever the thought happens.",
+          "pad": [
+            84,
+            0,
+            84,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 390,
+          "y": 1300
+        },
+        {
+          "background": "#f4edfd",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 286,
+            "x": 52
+          },
+          "h": 732,
+          "heading": "Catch the thought without leaving the work.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 342,
+          "y": 1696
+        },
+        {
+          "background": "#100f31",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 286,
+            "x": 52
+          },
+          "h": 744,
+          "heading": "Think out loud. Get a note worth keeping.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 342,
+          "y": 2452
+        },
+        {
+          "background": "#fcf8f1",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 286,
+            "x": 52
+          },
+          "h": 744,
+          "heading": "Walk into the meeting. Mem is ready.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 342,
+          "y": 3219
+        },
+        {
+          "background": "#100f31",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 366,
+            "x": 24
+          },
+          "h": 1020,
+          "heading": "An editor that organizes your thoughts.",
+          "pad": [
+            84,
+            0,
+            84,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 390,
+          "y": 4047
+        },
+        {
+          "background": "#fcf8f1",
+          "column": {
+            "max_w": 980,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 342,
+            "x": 24
+          },
+          "h": 1851,
+          "heading": "No filing system to maintain.",
+          "pad": [
+            84,
+            0,
+            84,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 5067
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 286,
+            "x": 52
+          },
+          "h": 650,
+          "heading": "Let Mem sort the backlog.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 342,
+          "y": 5415
+        },
+        {
+          "background": "#6792ff",
+          "column": {
+            "max_w": 530,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 286,
+            "x": 52
+          },
+          "h": 744,
+          "heading": "Follow what’s related.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 342,
+          "y": 6089
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 366,
+            "x": 24
+          },
+          "h": 1028,
+          "heading": "Bring your Mem context to Claude and ChatGPT.",
+          "pad": [
+            84,
+            0,
+            84,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 390,
+          "y": 6917
+        },
+        {
+          "background": "#ff5c45",
+          "column": {
+            "max_w": 850,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 342,
+            "x": 24
+          },
+          "h": 530,
+          "heading": "Your Workspace holds the context. Your Agent helps it move.",
+          "pad": [
+            72,
+            0,
+            72,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 7945
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 720,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 342,
+            "x": 24
+          },
+          "h": 1064,
+          "heading": "A match for great minds",
+          "pad": [
+            82,
+            0,
+            341,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 8475
+        },
+        {
+          "background": "#100f31",
+          "h": 553,
+          "pad": [
+            48,
+            0,
+            56,
+            0
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 390,
+          "y": 9530
+        }
+      ],
+      "page_h": 10083,
+      "page_w": 390,
+      "type": {
+        "body": 12,
+        "h1": 54,
+        "h2": 48,
+        "h3": 38
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://get.mem.ai/product/workspace#content",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://help.mem.ai/migration",
+      "text": "Move your notes from Mem →"
+    },
+    {
+      "href": "https://get.mem.ai/",
+      "text": "Mem home"
+    },
+    {
+      "href": "https://get.mem.ai/product/workspace",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/product/agent",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/push-to-remember",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/voice",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/calendar",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/web-clipper",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/chat",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/heads-up",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/agent-use-cases",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/meetings",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/research",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/content-development",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/project-management",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/personas/founders",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/personas/consultants-advisors",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/personas/managers",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/personas/content-creators",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/guides",
+      "text": ""
+    },
+    {
+      "href": "https://mem.ai/login",
+      "text": "Log in"
+    },
+    {
+      "href": "https://get.mem.ai/product/workspace",
+      "text": "Workspace→"
+    },
+    {
+      "href": "https://get.mem.ai/product/agent",
+      "text": "Agent→"
+    },
+    {
+      "href": "https://get.mem.ai/features/push-to-remember",
+      "text": "Push-to-Remember"
+    },
+    {
+      "href": "https://get.mem.ai/features/voice",
+      "text": "Voice Mode"
+    },
+    {
+      "href": "https://get.mem.ai/features/calendar",
+      "text": "Calendar"
+    },
+    {
+      "href": "https://get.mem.ai/features/web-clipper",
+      "text": "Web Clipper"
+    },
+    {
+      "href": "https://get.mem.ai/features/chat",
+      "text": "Chat"
+    },
+    {
+      "href": "https://get.mem.ai/features/heads-up",
+      "text": "Heads Up"
+    },
+    {
+      "href": "https://get.mem.ai/agent-use-cases",
+      "text": "Agent use cases"
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/meetings",
+      "text": "Meetings"
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/research",
+      "text": "Research"
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/content-development",
+      "text": "Content Development"
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/project-management",
+      "text": "Project Management"
+    },
+    {
+      "href": "https://get.mem.ai/personas/founders",
+      "text": "Founders & Solopreneurs"
+    },
+    {
+      "href": "https://get.mem.ai/personas/consultants-advisors",
+      "text": "Consultants & Advisors"
+    },
+    {
+      "href": "https://get.mem.ai/personas/managers",
+      "text": "Executives & Managers"
+    },
+    {
+      "href": "https://get.mem.ai/personas/content-creators",
+      "text": "Content creators"
+    },
+    {
+      "href": "https://get.mem.ai/guides",
+      "text": "Explore all guides→"
+    },
+    {
+      "href": "https://help.mem.ai/migration",
+      "text": "Move your notes from Mem"
+    },
+    {
+      "href": "https://mem.ai/login",
+      "text": "Log in"
+    },
+    {
+      "href": "https://help.mem.ai/migration",
+      "text": "Move your notes →"
+    },
+    {
+      "href": "https://mem.ai/login",
+      "text": "Sign up"
+    },
+    {
+      "href": "https://get.mem.ai/product/workspace#capture",
+      "text": "Explore the workspace ↓"
+    },
+    {
+      "href": "https://get.mem.ai/features/push-to-remember",
+      "text": "Explore Push-to-Remember →"
+    },
+    {
+      "href": "https://get.mem.ai/features/voice",
+      "text": "Explore Voice Mode →"
+    },
+    {
+      "href": "https://get.mem.ai/features/calendar",
+      "text": "Explore Calendar →"
+    },
+    {
+      "href": "https://get.mem.ai/features/heads-up",
+      "text": "Explore Heads Up →"
+    },
+    {
+      "href": "https://get.mem.ai/product/agent",
+      "text": "Meet Mem Agent"
+    },
+    {
+      "href": "https://mem.ai/login",
+      "text": "Sign up"
+    },
+    {
+      "href": "https://get.mem.ai/",
+      "text": "Mem home"
+    },
+    {
+      "href": "https://help.mem.ai/migration",
+      "text": "Move your notes from Mem"
+    },
+    {
+      "href": "https://get.mem.ai/",
+      "text": "Home"
+    },
+    {
+      "href": "https://get.mem.ai/download",
+      "text": "Download"
+    },
+    {
+      "href": "https://get.mem.ai/blog",
+      "text": "Blog"
+    },
+    {
+      "href": "https://x.com/memdotai",
+      "text": "X"
+    },
+    {
+      "href": "https://www.youtube.com/@memdotai",
+      "text": "YouTube"
+    },
+    {
+      "href": "https://www.linkedin.com/company/memdotai/posts/?feedView=all",
+      "text": "LinkedIn"
+    },
+    {
+      "href": "https://get.mem.ai/compare/notion-vs-mem",
+      "text": "Notion"
+    },
+    {
+      "href": "https://get.mem.ai/compare/obsidian-vs-mem",
+      "text": "Obsidian"
+    },
+    {
+      "href": "https://get.mem.ai/compare/evernote-vs-mem",
+      "text": "Evernote"
+    },
+    {
+      "href": "https://get.mem.ai/compare/apple-notes-vs-mem",
+      "text": "Apple Notes"
+    },
+    {
+      "href": "https://get.mem.ai/compare/onenote-vs-mem",
+      "text": "OneNote"
+    },
+    {
+      "href": "https://help.mem.ai/",
+      "text": "Help & Support"
+    },
+    {
+      "href": "https://get.mem.ai/pages/privacy",
+      "text": "Privacy Policy"
+    },
+    {
+      "href": "https://get.mem.ai/pages/terms-of-service",
+      "text": "Terms of Service"
+    },
+    {
+      "href": "https://get.mem.ai/pages/security",
+      "text": "Security"
+    },
+    {
+      "href": "https://trust.mem.ai/",
+      "text": "Trust Center"
+    }
+  ],
+  "meta": {
+    "description": "Capture anything in Mem Workspace with Push-to-Remember, Voice Mode, calendar meeting capture, a flexible editor, Collections, Heads Up, and MCP connections.",
+    "icons": [
+      "https://get.mem.ai/assets/brand/mem-mark.png",
+      "https://get.mem.ai/assets/brand/apple-touch-icon.png"
+    ],
+    "og_image": "https://get.mem.ai/assets/pages/live/chat-draft-note-step.png",
+    "og_title": "Mem Workspace | Notes, meetings, and ideas in one place",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 148,
+        "x": 16,
+        "y": -52
+      },
+      "class": "skip-link",
+      "color": "#100f31",
+      "depth": 3,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/product/workspace#content",
+      "tag": "a",
+      "text": "Skip to content"
+    },
+    {
+      "background": "#3d69d9",
+      "box": {
+        "h": 56,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "shutdown-notice",
+      "color": "#ffffff",
+      "depth": 3,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 218,
+        "x": 771,
+        "y": 16
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "16px 400",
+      "href": "https://help.mem.ai/migration",
+      "tag": "a",
+      "text": "Move your notes from Mem →"
+    },
+    {
+      "box": {
+        "h": 72,
+        "w": 1425,
+        "x": 0,
+        "y": 56
+      },
+      "class": "site-header",
+      "color": "#100f31",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 72,
+        "w": 1329,
+        "x": 48,
+        "y": 56
+      },
+      "class": "site-nav container",
+      "color": "#100f31",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 48,
+        "y": 83
+      },
+      "class": "brand",
+      "color": "#100f31",
+      "depth": 5,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 48,
+        "y": 83
+      },
+      "color": "#100f31",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 85,
+        "x": 990,
+        "y": 80
+      },
+      "class": "site-nav__link site-nav__link--dropdown",
+      "color": "#100f31",
+      "depth": 7,
+      "font": "18px 400",
+      "tag": "button",
+      "text": "Product"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 49,
+        "x": 1100,
+        "y": 80
+      },
+      "class": "site-nav__link",
+      "color": "#100f31",
+      "depth": 6,
+      "font": "18px 400",
+      "href": "https://mem.ai/login",
+      "tag": "a",
+      "text": "Log in"
+    },
+    {
+      "box": {
+        "h": 47,
+        "w": 203,
+        "x": 1174,
+        "y": 69
+      },
+      "class": "button button--small button--ghost migration-nav-action",
+      "color": "#100f31",
+      "depth": 5,
+      "font": "18px 400",
+      "href": "https://help.mem.ai/migration",
+      "tag": "a",
+      "text": "Move your notes →"
+    },
+    {
+      "box": {
+        "h": 7844,
+        "w": 1425,
+        "x": 0,
+        "y": 128
+      },
+      "color": "#100f31",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "id": "content",
+      "tag": "main"
+    },
+    {
+      "background": "#fcf8f1",
+      "box": {
+        "h": 1445,
+        "w": 1425,
+        "x": 0,
+        "y": 132
+      },
+      "class": "workspace-hero",
+      "color": "#100f31",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 129,
+        "x": 648,
+        "y": 274
+      },
+      "class": "workspace-eyebrow",
+      "color": "#100f31",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "MEM WORKSPACE"
+    },
+    {
+      "box": {
+        "h": 195,
+        "w": 994,
+        "x": 216,
+        "y": 317
+      },
+      "color": "#100f31",
+      "depth": 6,
+      "font": "106px 400",
+      "tag": "h1",
+      "text": "Capture anything. Keep the whole picture."
+    },
+    {
+      "box": {
+        "h": 61,
+        "w": 760,
+        "x": 333,
+        "y": 536
+      },
+      "class": "workspace-hero__lead",
+      "color": "#707070",
+      "depth": 6,
+      "font": "21px 400",
+      "tag": "p",
+      "text": "Think out loud, write a note, or let Mem take the meeting. Everything stays organized, connected, and ready for you—and your AI tools."
+    },
+    {
+      "box": {
+        "h": 74,
+        "w": 232,
+        "x": 482,
+        "y": 627
+      },
+      "class": "button button--large button--ghost",
+      "color": "#100f31",
+      "depth": 7,
+      "font": "21px 400",
+      "href": "https://mem.ai/login",
+      "tag": "a",
+      "text": "Sign up"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 201,
+        "x": 742,
+        "y": 654
+      },
+      "class": "workspace-text-link",
+      "color": "#100f31",
+      "depth": 7,
+      "font": "17px 400",
+      "href": "https://get.mem.ai/product/workspace#capture",
+      "tag": "a",
+      "text": "Explore the workspace ↓"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 690,
+        "w": 1312,
+        "x": 57,
+        "y": 779
+      },
+      "color": "#100f31",
+      "depth": 6,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/pages/live/chat-draft-note-step.png",
+      "tag": "img"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 2004,
+        "w": 1425,
+        "x": 0,
+        "y": 1577
+      },
+      "class": "workspace-capture",
+      "color": "#100f31",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "id": "capture",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 880,
+        "x": 57,
+        "y": 1709
+      },
+      "class": "workspace-eyebrow",
+      "color": "#100f31",
+      "depth": 7,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "CAPTURE"
+    },
+    {
+      "box": {
+        "h": 157,
+        "w": 880,
+        "x": 57,
+        "y": 1747
+      },
+      "color": "#100f31",
+      "depth": 7,
+      "font": "80px 400",
+      "tag": "h2",
+      "text": "Start wherever the thought happens."
+    },
+    {
+      "box": {
+        "h": 61,
+        "w": 760,
+        "x": 57,
+        "y": 1924
+      },
+      "color": "#707070",
+      "depth": 7,
+      "font": "21px 400",
+      "tag": "p",
+      "text": "Push-to-Remember, Voice Mode, and calendar capture get the words down while you stay in the moment."
+    },
+    {
+      "background": "#f4edfd",
+      "box": {
+        "h": 520,
+        "w": 1312,
+        "x": 57,
+        "y": 2055
+      },
+      "class": "workspace-push-card",
+      "color": "#100f31",
+      "depth": 6,
+      "display": "grid",
+      "font": "16px 400",
+      "grid": "511.672px 800.328px",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 416,
+        "x": 105,
+        "y": 2135
+      },
+      "class": "workspace-feature-card__number",
+      "color": "#100f31",
+      "depth": 8,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "PUSH-TO-REMEMBER"
+    },
+    {
+      "box": {
+        "h": 160,
+        "w": 416,
+        "x": 105,
+        "y": 2172
+      },
+      "color": "#100f31",
+      "depth": 8,
+      "font": "53.28px 400",
+      "tag": "h3",
+      "text": "Catch the thought without leaving the work."
+    },
+    {
+      "box": {
+        "h": 108,
+        "w": 416,
+        "x": 105,
+        "y": 2349
+      },
+      "color": "#707070",
+      "depth": 8,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "From any app on Mac or Windows, hold your shortcut and speak. Release to send the thought to Mem Agent, where it can become context for the notes, lists, and Collections in your Workspace."
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 222,
+        "x": 105,
+        "y": 2475
+      },
+      "color": "#100f31",
+      "depth": 8,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/features/push-to-remember",
+      "tag": "a",
+      "text": "Explore Push-to-Remember →"
+    },
+    {
+      "alt": "Push-to-Remember capturing a spoken business idea from the desktop shortcut",
+      "box": {
+        "h": 327,
+        "w": 720,
+        "x": 608,
+        "y": 2151
+      },
+      "class": "controlled-animation__still",
+      "color": "#100f31",
+      "depth": 9,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/pages/push-to-remember/push-to-remember-macos.png",
+      "tag": "img"
+    },
+    {
+      "background": "#100f31",
+      "box": {
+        "h": 850,
+        "w": 644,
+        "x": 57,
+        "y": 2599
+      },
+      "class": "workspace-feature-card workspace-feature-card--voice",
+      "color": "#ffffff",
+      "depth": 7,
+      "display": "grid",
+      "font": "16px 400",
+      "grid": "644px",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 548,
+        "x": 105,
+        "y": 2645
+      },
+      "class": "workspace-feature-card__number",
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "01"
+    },
+    {
+      "box": {
+        "h": 107,
+        "w": 530,
+        "x": 105,
+        "y": 2681
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "53.28px 400",
+      "tag": "h3",
+      "text": "Think out loud. Get a note worth keeping."
+    },
+    {
+      "box": {
+        "h": 81,
+        "w": 520,
+        "x": 105,
+        "y": 2806
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Talk through an idea, add screenshots as you go, and let Voice Mode turn the whole stream into a structured note. The recording and transcript stay attached."
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 161,
+        "x": 105,
+        "y": 2905
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/features/voice",
+      "tag": "a",
+      "text": "Explore Voice Mode →"
+    },
+    {
+      "alt": "Voice Mode turning a spoken brain dump into a structured note in Mem",
+      "box": {
+        "h": 433,
+        "w": 520,
+        "x": 119,
+        "y": 3016
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/pages/live/voice-refine-step.png",
+      "tag": "img"
+    },
+    {
+      "background": "#fcf8f1",
+      "box": {
+        "h": 850,
+        "w": 644,
+        "x": 725,
+        "y": 2599
+      },
+      "class": "workspace-feature-card workspace-feature-card--calendar",
+      "color": "#100f31",
+      "depth": 7,
+      "display": "grid",
+      "font": "16px 400",
+      "grid": "644px",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 548,
+        "x": 773,
+        "y": 2645
+      },
+      "class": "workspace-feature-card__number",
+      "color": "#100f31",
+      "depth": 9,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "02"
+    },
+    {
+      "box": {
+        "h": 107,
+        "w": 530,
+        "x": 773,
+        "y": 2681
+      },
+      "color": "#100f31",
+      "depth": 9,
+      "font": "53.28px 400",
+      "tag": "h3",
+      "text": "Walk into the meeting. Mem is ready."
+    },
+    {
+      "box": {
+        "h": 81,
+        "w": 520,
+        "x": 773,
+        "y": 2806
+      },
+      "color": "#100f31",
+      "depth": 9,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Connect your calendar and Mem lets you know when a meeting starts. Record it, stay in the conversation, and come back to the transcript, summary, and next steps."
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 141,
+        "x": 773,
+        "y": 2905
+      },
+      "color": "#100f31",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/features/calendar",
+      "tag": "a",
+      "text": "Explore Calendar →"
+    },
+    {
+      "alt": "Mem recording a meeting and writing notes",
+      "box": {
+        "h": 439,
+        "w": 592,
+        "x": 751,
+        "y": 3010
+      },
+      "class": "workspace-feature-card__meeting",
+      "color": "#100f31",
+      "depth": 9,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/pages/live/meetings-notes-step.png",
+      "tag": "img"
+    },
+    {
+      "alt": "Calendar notification to join a meeting and let Mem take notes",
+      "box": {
+        "h": 113,
+        "w": 576,
+        "x": 759,
+        "y": 2960
+      },
+      "class": "workspace-feature-card__notification",
+      "color": "#100f31",
+      "depth": 9,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/pages/live/calendar-step-notification.png",
+      "tag": "img"
+    },
+    {
+      "background": "#100f31",
+      "box": {
+        "h": 785,
+        "w": 1425,
+        "x": 0,
+        "y": 3581
+      },
+      "class": "workspace-editor",
+      "color": "#ffffff",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 481,
+        "x": 57,
+        "y": 3762
+      },
+      "class": "workspace-eyebrow",
+      "color": "#ffffffad",
+      "depth": 7,
+      "font": "21px 400",
+      "tag": "p",
+      "text": "EDITOR"
+    },
+    {
+      "box": {
+        "h": 235,
+        "w": 481,
+        "x": 57,
+        "y": 3810
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "80px 400",
+      "tag": "h2",
+      "text": "An editor that organizes your thoughts."
+    },
+    {
+      "box": {
+        "h": 122,
+        "w": 481,
+        "x": 57,
+        "y": 4063
+      },
+      "color": "#ffffffad",
+      "depth": 7,
+      "font": "21px 400",
+      "tag": "p",
+      "text": "Markdown as you type. Collapse any header or bullet. Clean up rough notes in place when you want help—and keep writing normally when you don’t."
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 321,
+        "x": 645,
+        "y": 3786
+      },
+      "class": "cleanup-demo__scratch-start",
+      "color": "#100f31",
+      "depth": 12,
+      "font": "17px 400",
+      "tag": "p",
+      "text": "launch thoughts"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 321,
+        "x": 645,
+        "y": 3832
+      },
+      "color": "#100f31b8",
+      "depth": 12,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "launch email tuesday maybe — need final pricing from jordan first"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 321,
+        "x": 645,
+        "y": 3898
+      },
+      "color": "#100f31b8",
+      "depth": 12,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "maya has screenshots, check the mobile ones. use lois quote?"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 321,
+        "x": 645,
+        "y": 3963
+      },
+      "class": "cleanup-demo__optional",
+      "color": "#100f31b8",
+      "depth": 12,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "make sure support knows what’s changing + add faq links somewhere"
+    },
+    {
+      "box": {
+        "h": 31,
+        "w": 321,
+        "x": 1018,
+        "y": 3786
+      },
+      "color": "#100f31",
+      "depth": 13,
+      "font": "31px 400",
+      "tag": "h3",
+      "text": "Launch plan"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 321,
+        "x": 1018,
+        "y": 3838
+      },
+      "color": "#100f31",
+      "depth": 13,
+      "font": "12px 600",
+      "tag": "h4",
+      "text": "Before Tuesday"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 298,
+        "x": 1041,
+        "y": 3870
+      },
+      "color": "#100f31",
+      "depth": 14,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Confirm final pricing with Jordan"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 298,
+        "x": 1041,
+        "y": 3896
+      },
+      "color": "#100f31",
+      "depth": 14,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "Review Maya’s mobile screenshots"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 321,
+        "x": 1018,
+        "y": 3935
+      },
+      "color": "#100f31",
+      "depth": 13,
+      "font": "12px 600",
+      "tag": "h4",
+      "text": "Launch email"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 321,
+        "x": 1018,
+        "y": 3967
+      },
+      "color": "#100f31",
+      "depth": 13,
+      "display": "grid",
+      "font": "16px 400",
+      "grid": "304.375px",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 753,
+        "x": 616,
+        "y": 4217
+      },
+      "class": "cleanup-demo__hint",
+      "color": "#ffffff94",
+      "depth": 8,
+      "font": "11px 400",
+      "tag": "p",
+      "text": "↔ DRAG TO COMPARE"
+    },
+    {
+      "background": "#fcf8f1",
+      "box": {
+        "h": 1359,
+        "w": 1425,
+        "x": 0,
+        "y": 4366
+      },
+      "class": "workspace-organize",
+      "color": "#100f31",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 980,
+        "x": 57,
+        "y": 4498
+      },
+      "class": "workspace-eyebrow",
+      "color": "#100f31",
+      "depth": 7,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "ORGANIZE + NAVIGATE"
+    },
+    {
+      "box": {
+        "h": 78,
+        "w": 980,
+        "x": 57,
+        "y": 4536
+      },
+      "color": "#100f31",
+      "depth": 7,
+      "font": "80px 400",
+      "tag": "h2",
+      "text": "No filing system to maintain."
+    },
+    {
+      "box": {
+        "h": 61,
+        "w": 760,
+        "x": 57,
+        "y": 4635
+      },
+      "color": "#707070",
+      "depth": 7,
+      "font": "21px 400",
+      "tag": "p",
+      "text": "Mem organizes in the background, then puts the related work beside you before you have to search for it."
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 828,
+        "w": 869,
+        "x": 57,
+        "y": 4766
+      },
+      "class": "workspace-organize__card workspace-organize__card--collections",
+      "color": "#100f31",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 107,
+        "w": 530,
+        "x": 105,
+        "y": 4842
+      },
+      "color": "#100f31",
+      "depth": 9,
+      "font": "53.28px 400",
+      "tag": "h3",
+      "text": "Let Mem sort the backlog."
+    },
+    {
+      "box": {
+        "h": 54,
+        "w": 520,
+        "x": 105,
+        "y": 4966
+      },
+      "color": "#100f31",
+      "depth": 9,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Add a note to a Collection yourself, or ask Mem to organize a pile of notes at once. Your structure stays visible and editable."
+    },
+    {
+      "box": {
+        "h": 470,
+        "w": 821,
+        "x": 81,
+        "y": 5123
+      },
+      "color": "#100f31",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "video"
+    },
+    {
+      "background": "#6792ff",
+      "box": {
+        "h": 828,
+        "w": 419,
+        "x": 950,
+        "y": 4766
+      },
+      "class": "workspace-organize__card workspace-organize__card--heads-up",
+      "color": "#ffffff",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 107,
+        "w": 323,
+        "x": 998,
+        "y": 4842
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "53.28px 400",
+      "tag": "h3",
+      "text": "Follow what’s related."
+    },
+    {
+      "box": {
+        "h": 108,
+        "w": 323,
+        "x": 998,
+        "y": 4966
+      },
+      "color": "#ffffffbf",
+      "depth": 9,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Open Heads Up beside any note to move through related people, projects, decisions, timelines, and Collections without losing your place."
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 147,
+        "x": 998,
+        "y": 5092
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/features/heads-up",
+      "tag": "a",
+      "text": "Explore Heads Up →"
+    },
+    {
+      "alt": "Heads Up showing related notes, action items, and Collections",
+      "box": {
+        "h": 755,
+        "w": 327,
+        "x": 996,
+        "y": 5143
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/pages/live/heads-up-step-context.png",
+      "tag": "img"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 1009,
+        "w": 1425,
+        "x": 0,
+        "y": 5725
+      },
+      "class": "workspace-connections",
+      "color": "#100f31",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 555,
+        "x": 57,
+        "y": 5954
+      },
+      "class": "workspace-eyebrow",
+      "color": "#707070",
+      "depth": 7,
+      "font": "21px 400",
+      "tag": "p",
+      "text": "CONNECTED AI"
+    },
+    {
+      "box": {
+        "h": 314,
+        "w": 555,
+        "x": 57,
+        "y": 6007
+      },
+      "color": "#100f31",
+      "depth": 7,
+      "font": "80px 400",
+      "tag": "h2",
+      "text": "Bring your Mem context to Claude and ChatGPT."
+    },
+    {
+      "box": {
+        "h": 91,
+        "w": 555,
+        "x": 57,
+        "y": 6342
+      },
+      "color": "#707070",
+      "depth": 7,
+      "font": "21px 400",
+      "tag": "p",
+      "text": "Connect with MCP so the AI tools you already use can search your notes, create new ones, and build from what you know—without copy-pasting context into every chat."
+    },
+    {
+      "alt": "Claude using Mem notes through the Mem MCP connection",
+      "box": {
+        "h": 693,
+        "w": 627,
+        "x": 716,
+        "y": 5883
+      },
+      "color": "#100f31",
+      "depth": 7,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/imported/product-update-roundup-calendar-integration-claude-connector-referral-program-plus-experimental-features-for-pro-users-2.gif",
+      "tag": "img"
+    },
+    {
+      "background": "#ff5c45",
+      "box": {
+        "h": 438,
+        "w": 1425,
+        "x": 0,
+        "y": 6734
+      },
+      "class": "workspace-agent-bridge",
+      "color": "#ffffff",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 850,
+        "x": 57,
+        "y": 6830
+      },
+      "class": "workspace-eyebrow",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "WORKSPACE + AGENT"
+    },
+    {
+      "box": {
+        "h": 206,
+        "w": 850,
+        "x": 57,
+        "y": 6871
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "70px 400",
+      "tag": "h2",
+      "text": "Your Workspace holds the context. Your Agent helps it move."
+    },
+    {
+      "box": {
+        "h": 74,
+        "w": 247,
+        "x": 1121,
+        "y": 6917
+      },
+      "class": "button button--large button--ghost",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "21px 400",
+      "href": "https://get.mem.ai/product/agent",
+      "tag": "a",
+      "text": "Meet Mem Agent"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 799,
+        "w": 1425,
+        "x": 0,
+        "y": 7173
+      },
+      "class": "testimonial-band testimonial-band--white",
+      "color": "#100f31",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 127,
+        "w": 1425,
+        "x": 0,
+        "y": 7173
+      },
+      "class": "testimonial-band__divider",
+      "color": "#100f31",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/home/band-top-divider.png",
+      "tag": "img"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 672,
+        "w": 1425,
+        "x": 0,
+        "y": 7300
+      },
+      "class": "testimonial-band__background",
+      "color": "#100f31",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/home/testimonial-background.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 43,
+        "w": 76,
+        "x": 64,
+        "y": 7271
+      },
+      "color": "#ff5c45",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 153,
+        "w": 500,
+        "x": 64,
+        "y": 7334
+      },
+      "color": "#100f31",
+      "depth": 7,
+      "font": "90px 400",
+      "tag": "h2",
+      "text": "A match for great minds"
+    },
+    {
+      "box": {
+        "h": 74,
+        "w": 232,
+        "x": 64,
+        "y": 7507
+      },
+      "class": "button button--large button--ghost",
+      "color": "#100f31",
+      "depth": 7,
+      "font": "21px 400",
+      "href": "https://mem.ai/login",
+      "tag": "a",
+      "text": "Sign up"
+    },
+    {
+      "box": {
+        "h": 54,
+        "w": 54,
+        "x": 713,
+        "y": 7510
+      },
+      "class": "testimonial-avatar",
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 54,
+        "w": 54,
+        "x": 713,
+        "y": 7510
+      },
+      "color": "#000000",
+      "depth": 10,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/home/avatar-zach.jpeg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 54,
+        "w": 54,
+        "x": 775,
+        "y": 7510
+      },
+      "class": "testimonial-avatar",
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 54,
+        "w": 54,
+        "x": 775,
+        "y": 7510
+      },
+      "color": "#000000",
+      "depth": 10,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/home/avatar-schuyler.jpg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 54,
+        "w": 54,
+        "x": 837,
+        "y": 7510
+      },
+      "class": "testimonial-avatar",
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 54,
+        "w": 54,
+        "x": 837,
+        "y": 7510
+      },
+      "color": "#000000",
+      "depth": 10,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/home/avatar-martin.jpeg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 54,
+        "w": 54,
+        "x": 899,
+        "y": 7510
+      },
+      "class": "testimonial-avatar",
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 54,
+        "w": 54,
+        "x": 899,
+        "y": 7510
+      },
+      "color": "#000000",
+      "depth": 10,
+      "font": "16px 400",
+      "src": "https://get.mem.ai/assets/home/avatar-pawel.jpeg",
+      "tag": "img"
+    },
+    {
+      "background": "#100f31",
+      "box": {
+        "h": 289,
+        "w": 1425,
+        "x": 0,
+        "y": 7972
+      },
+      "class": "site-footer restored-footer",
+      "color": "#ffffff",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 64,
+        "y": 8020
+      },
+      "class": "brand brand--inverted",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 64,
+        "y": 8020
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 87,
+        "x": 487,
+        "y": 8020
+      },
+      "class": "site-footer__heading",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Quick Links"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 201,
+        "x": 487,
+        "y": 8053
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://help.mem.ai/migration",
+      "tag": "a",
+      "text": "Move your notes from Mem"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 45,
+        "x": 487,
+        "y": 8086
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 74,
+        "x": 487,
+        "y": 8118
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/download",
+      "tag": "a",
+      "text": "Download"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 33,
+        "x": 487,
+        "y": 8151
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/blog",
+      "tag": "a",
+      "text": "Blog"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 89,
+        "x": 711,
+        "y": 8020
+      },
+      "class": "site-footer__heading",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Community"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 10,
+        "x": 711,
+        "y": 8053
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://x.com/memdotai",
+      "tag": "a",
+      "text": "X"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 63,
+        "x": 711,
+        "y": 8086
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://www.youtube.com/@memdotai",
+      "tag": "a",
+      "text": "YouTube"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 62,
+        "x": 711,
+        "y": 8118
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://www.linkedin.com/company/memdotai/posts/?feedView=all",
+      "tag": "a",
+      "text": "LinkedIn"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 70,
+        "x": 936,
+        "y": 8020
+      },
+      "class": "site-footer__heading",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Compare"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 49,
+        "x": 936,
+        "y": 8053
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/compare/notion-vs-mem",
+      "tag": "a",
+      "text": "Notion"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 65,
+        "x": 936,
+        "y": 8086
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/compare/obsidian-vs-mem",
+      "tag": "a",
+      "text": "Obsidian"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 65,
+        "x": 936,
+        "y": 8118
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/compare/evernote-vs-mem",
+      "tag": "a",
+      "text": "Evernote"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 90,
+        "x": 936,
+        "y": 8151
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/compare/apple-notes-vs-mem",
+      "tag": "a",
+      "text": "Apple Notes"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 66,
+        "x": 936,
+        "y": 8184
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/compare/onenote-vs-mem",
+      "tag": "a",
+      "text": "OneNote"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 62,
+        "x": 1160,
+        "y": 8020
+      },
+      "class": "site-footer__heading",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Support"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 112,
+        "x": 1160,
+        "y": 8053
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://help.mem.ai/",
+      "tag": "a",
+      "text": "Help & Support"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 99,
+        "x": 1160,
+        "y": 8086
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/pages/privacy",
+      "tag": "a",
+      "text": "Privacy Policy"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 121,
+        "x": 1160,
+        "y": 8118
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/pages/terms-of-service",
+      "tag": "a",
+      "text": "Terms of Service"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 60,
+        "x": 1160,
+        "y": 8151
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/pages/security",
+      "tag": "a",
+      "text": "Security"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 90,
+        "x": 1160,
+        "y": 8184
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://trust.mem.ai/",
+      "tag": "a",
+      "text": "Trust Center"
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 8261,
+    "w": 1425
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "Skip to content Mem is shutting down on January 15, 2027. Move your notes from Mem → Product Log in Move your notes → MEM WORKSPACE Capture anything. Keep the whole picture. Think out loud, write a note, or let Mem take the meeting. Everything stays organized, connected, and ready for you—and your AI tools. Sign up Explore the workspace ↓ CAPTURE Start wherever the thought happens. Push-to-Remember, Voice Mode, and calendar capture get the words down while you stay in the moment. PUSH-TO-REMEMBER Catch the thought without leaving the work. From any app on Mac or Windows, hold your shortcut and speak. Release to send the thought to Mem Agent, where it can become context for the notes, lists, and Collections in your Workspace. Explore Push-to-Remember → ▶ Play demo 01 Think out loud. Get a note worth keeping. Talk through an idea, add screenshots as you go, and let Voice Mode turn the whole stream into a structured note. The recording and transcript stay attached. Explore Voice Mode → 02 Walk into the meeting. Mem is ready. Connect your calendar and Mem lets you know when a meeting starts. Record it, stay in the conversation, and come back to the transcript, summary, and next steps. Explore Calendar → EDITOR An editor that organizes your thoughts. Markdown as you type. Collapse any header or bullet. Clean up rough notes in place when you want help—and keep writing normally when you don’t. BEFORE CLEAN UP launch thoughts launch email tuesday maybe — need final pricing from jordan first maya has screenshots, check the mobile ones. use lois quote? make sure support knows what’s changing + add faq links somewhere AFTER CLEAN UP Launch plan Before Tuesday Confirm final pricing with Jordan Review Maya’s mobile screenshots Launch email Include Lois’s customer quote Link the updated support FAQ ‹ › ↔ DRAG TO COMPARE ORGANIZE + NAVIGATE No filing system to maintain. Mem organizes in the background, then puts the related work beside you before you have to search for it. COLLECTIONS Let Mem sort the backlog. Add a note to a Collection yourself, or ask Mem to organize a pile of notes at once. Your structure stays visible and editable. HEADS UP Follow what’s related. Open Heads Up beside any note to move through related people, projects, decisions, timelines, and Collections without losing your place. Explore Heads Up → CONNECTED AI Bring your Mem context to Claude and ChatGPT. Connect with MCP so the AI tools you already use can search your notes, create new ones, and build from what you know—without copy-pasting context into every chat. Claude ChatGPT via MCP WORKSPACE + AGENT Your Workspace holds the context. Your Agent helps it move. Meet Mem Agent A match for great minds Sign up I no longer worry about how I organize or segment notes into different apps—I toss it in Mem and know it will be there when I need it. So much weight off my shoulders. Zach Price Founder at Impulse to Impact Quick Links Move your notes from Mem Home Download Blog Community X YouTube LinkedIn Compare Notion Obsidian Evernote Apple Notes OneNote Support Help & Support Privacy Policy Terms of Service Security Trust Center",
+  "title": "Mem Workspace | Notes, meetings, and ideas in one place",
+  "unreadable_stylesheets": 0,
+  "url": "https://get.mem.ai/product/workspace",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "id": "ev_a766cccebaa1db082ed7b905d983760c664d2df115c94d74dd52a36b64611bf4",
+  "subject": {
+    "kind": "website",
+    "name": "https://get.mem.ai/"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": true,
+    "max_height": 12000,
+    "noise_pass": true,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 9,
+      "images": 0,
+      "links": 65,
+      "outline": 58
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 2,
+          "value": "#fcf8f1"
+        },
+        {
+          "count": 2,
+          "value": "#100f31"
+        },
+        {
+          "count": 1,
+          "value": "#ffffff"
+        },
+        {
+          "count": 1,
+          "value": "#3d69d9"
+        },
+        {
+          "count": 1,
+          "value": "#f9f1e4"
+        }
+      ],
+      "css_variables": {
+        "--breakpoint-desktop-canvas": "1200px",
+        "--breakpoint-desktop-min": "1200px",
+        "--breakpoint-mobile-max": "799px",
+        "--breakpoint-phone-canvas": "390px",
+        "--breakpoint-tablet-canvas": "810px",
+        "--breakpoint-tablet-max": "1199px",
+        "--breakpoint-tablet-min": "800px",
+        "--color-blue": "#6792ff",
+        "--color-blue-deep": "#3d69d9",
+        "--color-coral": "#ff5c45",
+        "--color-coral-soft": "#ffe8e6",
+        "--color-cream": "#fcf8f1",
+        "--color-cream-deep": "#f9f1e4",
+        "--color-ink-soft": "#100f311f",
+        "--color-lavender": "#f4edfd",
+        "--color-line": "#d6d5e6",
+        "--color-muted": "#707070",
+        "--color-navy": "#100f31",
+        "--color-navy-muted": "#707070",
+        "--color-sand": "#f1e7d3",
+        "--color-sand-deep": "#e8dcc4",
+        "--color-white": "#fff",
+        "--container": "1320px",
+        "--container-narrow": "900px",
+        "--font-display": "\"Ritual VF Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+        "--font-mono": "\"Fragment Mono\", \"SFMono-Regular\", Consolas, monospace",
+        "--font-sans": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "--radius-lg": "28px",
+        "--radius-md": "16px",
+        "--radius-pill": "999px",
+        "--radius-sm": "10px",
+        "--radius-xl": "40px",
+        "--shadow-card": "0 16px 48px #100f311a",
+        "--shadow-soft": "0 24px 80px #100f311f",
+        "--space-1": ".25rem",
+        "--space-10": "2.5rem",
+        "--space-12": "3rem",
+        "--space-14": "3.5rem",
+        "--space-16": "4rem",
+        "--space-2": ".5rem",
+        "--space-20": "5rem",
+        "--space-24": "6rem",
+        "--space-28": "7rem",
+        "--space-3": ".75rem",
+        "--space-4": "1rem",
+        "--space-5": "1.25rem",
+        "--space-6": "1.5rem",
+        "--space-8": "2rem",
+        "--tracking-display-tight": "-.04em"
+      },
+      "font_faces": [
+        {
+          "family": "Ritual VF Variable",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "900"
+        },
+        {
+          "family": "Lato",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Lato",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Lato",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "900"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 30,
+          "value": "16px"
+        },
+        {
+          "count": 10,
+          "value": "18px"
+        },
+        {
+          "count": 7,
+          "value": "14px"
+        },
+        {
+          "count": 2,
+          "value": "13px"
+        },
+        {
+          "count": 1,
+          "value": "48px"
+        },
+        {
+          "count": 1,
+          "value": "30px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 48,
+          "value": "400"
+        },
+        {
+          "count": 3,
+          "value": "500"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 36,
+          "value": "\"Ritual VF Variable\", Inter, ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "count": 15,
+          "value": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 1,
+          "value": "1200px"
+        },
+        {
+          "count": 1,
+          "value": "560px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 3,
+          "value": "999px"
+        },
+        {
+          "count": 1,
+          "value": "24px"
+        }
+      ],
+      "shadows": [],
+      "spacing": [
+        {
+          "count": 12,
+          "value": "12px"
+        },
+        {
+          "count": 12,
+          "value": "20px"
+        },
+        {
+          "count": 10,
+          "value": "24px"
+        },
+        {
+          "count": 7,
+          "value": "16px"
+        },
+        {
+          "count": 7,
+          "value": "32px"
+        },
+        {
+          "count": 4,
+          "value": "8px"
+        },
+        {
+          "count": 4,
+          "value": "2px"
+        },
+        {
+          "count": 4,
+          "value": "6px"
+        },
+        {
+          "count": 2,
+          "value": "25px"
+        },
+        {
+          "count": 2,
+          "value": "10px"
+        },
+        {
+          "count": 2,
+          "value": "4px"
+        },
+        {
+          "count": 2,
+          "value": "100.8px"
+        },
+        {
+          "count": 2,
+          "value": "14px"
+        },
+        {
+          "count": 2,
+          "value": "172.8px"
+        },
+        {
+          "count": 1,
+          "value": "72px"
+        },
+        {
+          "count": 1,
+          "value": "88px"
+        },
+        {
+          "count": 1,
+          "value": "48px"
+        },
+        {
+          "count": 1,
+          "value": "56px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 26,
+          "value": "#ffffff"
+        },
+        {
+          "count": 16,
+          "value": "#100f31"
+        },
+        {
+          "count": 4,
+          "value": "#3d69d9"
+        },
+        {
+          "count": 3,
+          "value": "#707070"
+        },
+        {
+          "count": 2,
+          "value": "#ffffffad"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 27319,
+    "output_directory": "/home/user/claud/craft-projects/get-mem-ai/capture",
+    "own_browser": false,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 1228,
+        "noise_tiles": 0,
+        "sha256": "1c40da598d19a13dc4bfacae6ab9815bf86f44571232e4bd43c26d3cde043792",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 1757,
+        "noise_tiles": 0,
+        "sha256": "38b896d18439b516af6b487029f2589bb5564429590316b9535ccdd72b33f30a",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 2082,
+        "noise_tiles": 0,
+        "sha256": "a4b5fcb2a360af0470bb02f944ae9886090002202a0225675977bd0f58012797",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Mem | Take your notes with you",
+    "url": "https://get.mem.ai/"
+  },
+  "summary": "Captured https://get.mem.ai/: 3 screenshot(s), 58 outline items, 9 headings, 0 images, 65 links, 0 forms → /home/user/claud/craft-projects/get-mem-ai/capture.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://get.mem.ai/"
+    },
+    {
+      "kind": "path",
+      "value": "/home/user/claud/craft-projects/get-mem-ai/capture"
+    }
+  ],
+  "links": []
+}

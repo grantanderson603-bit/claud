@@ -1,0 +1,76 @@
+{
+  "id": "ev_de0a1056dea0031be7d6fa8459675ca289284c1400005752ec56711bd2123632",
+  "subject": {
+    "kind": "website",
+    "name": "https://get.mem.ai/product/workspace"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "https://get.mem.ai/product/workspace",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.36",
+    "dialogs": [],
+    "facts": {
+      "elements": 343,
+      "forms": 0,
+      "height": 7977,
+      "images": 14,
+      "lang": "en",
+      "links": 69,
+      "ready": "complete",
+      "title": "Mem Workspace | Notes, meetings, and ideas in one place",
+      "url": "https://get.mem.ai/product/workspace",
+      "width": 1425
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": [
+        {
+          "error": "net::ERR_TUNNEL_CONNECTION_FAILED",
+          "type": "Script",
+          "url": "https://cdn.segment.com/analytics.js/v1/qfRy81madB32iuH3pnDnBH6uNKWk9xhG/analytics.min.js"
+        },
+        {
+          "error": "net::ERR_TUNNEL_CONNECTION_FAILED",
+          "type": "Script",
+          "url": "https://www.googletagmanager.com/gtm.js"
+        }
+      ]
+    },
+    "own_browser": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Mem Workspace | Notes, meetings, and ideas in one place",
+    "url": "https://get.mem.ai/product/workspace"
+  },
+  "summary": "Opened https://get.mem.ai/product/workspace: \"Mem Workspace | Notes, meetings, and ideas in one place\". While loading: 0 error(s), 2 failed request(s).",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://get.mem.ai/product/workspace"
+    }
+  ],
+  "links": []
+}

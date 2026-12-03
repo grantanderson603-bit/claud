@@ -1,0 +1,14 @@
+{
+  "states": [
+    {
+      "changed": [],
+      "file": "state-1.png",
+      "index": 0,
+      "kind": "menu",
+      "label": "Product",
+      "sha256": "dc72a61c4b5ba9798a1dd1760abfbf992184ea075615e5e9abb01d3e2bbe5358"
+    }
+  ],
+  "url": "https://get.mem.ai/",
+  "width": 1440
+}
