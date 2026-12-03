@@ -1,0 +1,32 @@
+{
+  "version": 7,
+  "name": "A one-page tip calculator in",
+  "request": "A one-page tip calculator in plain HTML, CSS and JavaScript: bill amount, tip percent buttons (10/15/20/custom), split between people, live totals",
+  "target": {
+    "kind": "none"
+  },
+  "stack": "Plain HTML and CSS",
+  "status": "ready",
+  "note": "Ready: all 1 checks pass. 1 question about the original is still open.",
+  "created_ms": 1796284367597,
+  "updated_ms": 1796284439234,
+  "checks": [
+    {
+      "round": 1,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Nothing to build: a static site.",
+      "artifacts": [],
+      "at_ms": 1796284432117
+    }
+  ],
+  "agent_session": "c0d31300-ddd1-4ed5-8a25-03f16b816700",
+  "agent_session_by": "claude-code",
+  "agent_session_deep": false,
+  "capture_deep": false,
+  "allowed_actions": [],
+  "last_reply": "Now building the page.All behaviour checks pass. Now running Craft Anything's own check.I built your tip calculator as a single page. You type in the bill, pick a tip of 10%, 15% or 20%, or choose Custom and enter your own percent, then use the plus and minus buttons to set how many people are splitting it. The tip and total per person update as you type, and below them you'll see the whole bill, the tip and the grand total. There's also a Reset button, and on a phone the layout stacks into one column.\n\nI ran an automatic test that tried a $100 bill, a 3-way split, a custom 18% tip, a negative amount and Reset, and every result was correct. Craft Anything's own check also passed. I couldn't look at screenshots of the page myself in this session, so it's worth opening it once to see whether you like how it looks. I also couldn't show you a live checklist because that tool wasn't available here.\n\nThere was no existing calculator to copy, so I chose US dollars and a teal-and-white design; those are still open questions for you. Next, you could ask for your own currency, a different colour scheme, or a \"round up the total\" button so the split comes out to whole amounts.",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false
+}

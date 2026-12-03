@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card__head">
+      <h1>Tip Calculator</h1>
+      <p class="subtitle">Work out the tip and split the bill in seconds.</p>
+    </header>
+
+    <div class="grid">
+      <section class="inputs" aria-label="Bill details">
+        <div class="field">
+          <label for="bill">Bill amount</label>
+          <div class="input-wrap">
+            <span class="prefix" aria-hidden="true">$</span>
+            <input id="bill" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0.00" autocomplete="off">
+          </div>
+          <p class="error" id="bill-error" role="alert" hidden>Please enter an amount of zero or more.</p>
+        </div>
+
+        <fieldset class="field">
+          <legend>Tip percent</legend>
+          <div class="tips" role="group">
+            <button type="button" class="tip" data-tip="10" aria-pressed="false">10%</button>
+            <button type="button" class="tip" data-tip="15" aria-pressed="true">15%</button>
+            <button type="button" class="tip" data-tip="20" aria-pressed="false">20%</button>
+            <button type="button" class="tip" data-tip="custom" aria-pressed="false" id="custom-btn">Custom</button>
+          </div>
+          <div class="input-wrap custom-wrap" id="custom-wrap" hidden>
+            <input id="custom" type="number" inputmode="decimal" min="0" max="100" step="0.5" placeholder="Enter tip %" aria-label="Custom tip percent" autocomplete="off">
+            <span class="suffix" aria-hidden="true">%</span>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="people">Split between</label>
+          <div class="stepper">
+            <button type="button" class="step" id="minus" aria-label="One fewer person">&minus;</button>
+            <input id="people" type="number" inputmode="numeric" min="1" step="1" value="1">
+            <button type="button" class="step" id="plus" aria-label="One more person">+</button>
+            <span class="people-label" id="people-label">person</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="results" aria-label="Totals" aria-live="polite">
+        <div class="row">
+          <div>
+            <p class="row__title">Tip</p>
+            <p class="row__note">per person</p>
+          </div>
+          <p class="amount" id="tip-pp">$0.00</p>
+        </div>
+        <div class="row">
+          <div>
+            <p class="row__title">Total</p>
+            <p class="row__note">per person</p>
+          </div>
+          <p class="amount amount--big" id="total-pp">$0.00</p>
+        </div>
+
+        <dl class="summary">
+          <div><dt>Bill</dt><dd id="sum-bill">$0.00</dd></div>
+          <div><dt>Tip (<span id="sum-rate">15</span>%)</dt><dd id="sum-tip">$0.00</dd></div>
+          <div class="summary__total"><dt>Grand total</dt><dd id="sum-total">$0.00</dd></div>
+        </dl>
+
+        <button type="button" class="reset" id="reset">Reset</button>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
