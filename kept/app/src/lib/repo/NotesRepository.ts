@@ -16,9 +16,14 @@ import type {
   SortKey,
   Template,
   VersionReason,
+  VoiceRecording,
 } from '../types';
 
+export type VoiceSegment = VoiceRecording['transcript_json']['segments'][number];
+
 export interface NewNoteInput {
+  /** Pre-assigned id (imports resolve links between notes before creating them). */
+  id?: string;
   title?: string;
   content_json?: JSONContent;
   source?: NoteSource;
@@ -120,6 +125,10 @@ export interface NotesRepository {
   // Search
   searchTitles(query: string, limit?: number): Promise<Note[]>;
   search(query: string, filters?: SearchFilters): Promise<SearchHit[]>;
+
+  // Voice transcripts (P1: imported from Mem exports; P2: Voice Mode)
+  addVoiceRecording(noteId: string, input: { transcript: VoiceSegment[]; storage_path?: string | null; duration_s?: number | null }): Promise<VoiceRecording>;
+  listVoiceRecordings(noteId: string): Promise<VoiceRecording[]>;
 
   // Sync status
   pendingChangeCount(): Promise<number>;

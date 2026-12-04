@@ -8,6 +8,7 @@ import type {
   PinKind,
   PinnedItem,
   TrashContents,
+  VoiceSegment,
 } from './NotesRepository';
 import type {
   Attachment,
@@ -23,6 +24,7 @@ import type {
   SyncTable,
   Template,
   VersionReason,
+  VoiceRecording,
 } from '../types';
 import {
   EMPTY_DOC,
@@ -105,7 +107,7 @@ export class DexieNotesRepository implements NotesRepository {
     const ts = nowIso();
     const content = input.content_json ?? structuredClone(EMPTY_DOC);
     const note: Note = {
-      id: uuid(),
+      id: input.id ?? uuid(),
       owner_id: this.owner,
       title: input.title ?? '',
       content_json: content,
@@ -668,6 +670,33 @@ export class DexieNotesRepository implements NotesRepository {
     }
     hits.sort((a, b) => Number(b.titleMatch) - Number(a.titleMatch) || b.note.updated_at.localeCompare(a.note.updated_at));
     return hits;
+  }
+
+  async addVoiceRecording(
+    noteId: string,
+    input: { transcript: VoiceSegment[]; storage_path?: string | null; duration_s?: number | null },
+  ): Promise<VoiceRecording> {
+    const ts = nowIso();
+    const rec: VoiceRecording = {
+      id: uuid(),
+      note_id: noteId,
+      owner_id: this.owner,
+      storage_path: input.storage_path ?? null,
+      duration_s: input.duration_s ?? null,
+      transcript_json: { segments: input.transcript },
+      status: 'ready',
+      created_at: ts,
+      updated_at: ts,
+    };
+    await this.db.transaction('rw', [this.db.voice_recordings, this.db.outbox], async () => {
+      await this.db.voice_recordings.add(rec);
+      await this.queue('voice_recordings', rec.id);
+    });
+    return rec;
+  }
+
+  async listVoiceRecordings(noteId: string): Promise<VoiceRecording[]> {
+    return this.db.voice_recordings.where('note_id').equals(noteId).toArray();
   }
 
   async pendingChangeCount(): Promise<number> {
