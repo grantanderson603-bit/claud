@@ -1,0 +1,13 @@
+{
+  "id": "unk_fc6858edbd241c0b",
+  "revision": 1,
+  "question": "In Mem's version history diff, is the red/blue diff computed against the current note or against the previous version?",
+  "severity": "low",
+  "domain": "version-history",
+  "status": "open",
+  "probes": [
+    "Owner opens version history on a Mem note with several edits and compares what is highlighted"
+  ],
+  "evidence_for": [],
+  "evidence_against": []
+}

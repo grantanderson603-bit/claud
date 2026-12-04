@@ -1,0 +1,14 @@
+{
+  "id": "unk_8963d329da285afb",
+  "revision": 1,
+  "question": "Exact file format of a Mem export ZIP (front-matter keys for dates/collections, how collection indexes link notes, where transcripts live)",
+  "severity": "high",
+  "domain": "import",
+  "status": "open",
+  "probes": [
+    "Owner shares one real Mem export ZIP (or a few sample files) from Settings → Exports",
+    "Import it in Kept and compare note count/collections with Mem"
+  ],
+  "evidence_for": [],
+  "evidence_against": []
+}
