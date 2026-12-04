@@ -58,6 +58,8 @@ function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
   const saveTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const versionTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const pending = useRef<{ title?: string; content_json?: JSONContent }>({});
+  /** Contents this view saved itself; their echoes from the store must not overwrite newer typing. */
+  const ownSaves = useRef<string[]>([]);
   const [initial] = useState<JSONContent>(note.content_json);
 
   // ───────── saving (debounced) + automatic versions on 2 s idle and blur ─────────
@@ -67,6 +69,9 @@ function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
     const patch = pending.current;
     pending.current = {};
     if (patch.title === undefined && patch.content_json === undefined) return;
+    if (patch.content_json !== undefined) {
+      ownSaves.current = [...ownSaves.current.slice(-19), JSON.stringify(patch.content_json)];
+    }
     try {
       await repo.updateNote(id, patch);
     } catch {
@@ -104,7 +109,7 @@ function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
   useEffect(() => {
     if (!editor) return;
     const incoming = JSON.stringify(note.content_json);
-    if (incoming !== lastJson.current && !pending.current.content_json) {
+    if (incoming !== lastJson.current && !pending.current.content_json && !ownSaves.current.includes(incoming)) {
       lastJson.current = incoming;
       editor.commands.setContent(note.content_json, { emitUpdate: false });
     }

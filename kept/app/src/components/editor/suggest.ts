@@ -61,17 +61,32 @@ export function hoverSuggestion(i: number): void {
 export function suggestionRenderer<T>(kind: '@' | '#' | '/', toItems: (items: T[], props: SuggestionProps<T>) => SuggestItem[]) {
   return () => {
     let latest: SuggestionProps<T> | null = null;
+    /** Enter/Tab pressed while the newest items were still loading: choose once they arrive. */
+    let chooseWhenLoaded = false;
     const update = (props: SuggestionProps<T>) => {
       latest = props;
-      const items = toItems(props.items, props);
+      // While the next query's items load, keep showing the last list so the
+      // popup doesn't flicker shut and swallow an Enter typed right away.
+      if (props.loading && state.open && state.kind === kind) {
+        set({ rect: props.clientRect?.() ?? state.rect });
+        return;
+      }
+      // Run commands against the newest range, not the one these items were built for.
+      const live = { ...props, command: (attrs: Parameters<typeof props.command>[0]) => (latest ?? props).command(attrs) };
+      const items = toItems(props.items, live);
       set({
         open: items.length > 0,
         kind,
         items,
-        index: Math.min(state.kind === kind ? state.index : 0, Math.max(0, items.length - 1)),
+        // A new query starts at its best match; otherwise keep the arrow-key position.
+        index: state.kind === kind && state.query === props.query ? Math.min(state.index, Math.max(0, items.length - 1)) : 0,
         rect: props.clientRect?.() ?? null,
         query: props.query,
       });
+      if (chooseWhenLoaded && !props.loading) {
+        chooseWhenLoaded = false;
+        if (items.length) chooseSuggestion(state.index);
+      }
     };
     return {
       onStart: (props: SuggestionProps<T>) => {
@@ -90,6 +105,10 @@ export function suggestionRenderer<T>(kind: '@' | '#' | '/', toItems: (items: T[
           return true;
         }
         if (event.key === 'Enter' || event.key === 'Tab') {
+          if (latest.loading) {
+            chooseWhenLoaded = true;
+            return true;
+          }
           chooseSuggestion(state.index);
           return true;
         }
@@ -101,6 +120,7 @@ export function suggestionRenderer<T>(kind: '@' | '#' | '/', toItems: (items: T[
       },
       onExit: () => {
         latest = null;
+        chooseWhenLoaded = false;
         set({ open: false, items: [], kind: null, rect: null });
       },
     };
