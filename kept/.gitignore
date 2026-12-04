@@ -8,3 +8,7 @@ agent-session.jsonl
 .env.local
 test-results/
 playwright-report/
+feed.json
+usage.json
+inbox/
+investigation.cany/journal/
