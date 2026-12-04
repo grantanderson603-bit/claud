@@ -6,17 +6,27 @@
     "kind": "none"
   },
   "stack": "Next.js + TypeScript",
-  "status": "building",
-  "note": "The builder checked its work: all 1 checks pass.",
+  "status": "ready",
+  "note": "Ready: all 1 checks pass. 2 questions about the original are still open.",
   "created_ms": 1796341382544,
-  "updated_ms": 1796351433353,
-  "checks": [],
+  "updated_ms": 1796351447820,
+  "checks": [
+    {
+      "round": 1,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1796351433347
+    }
+  ],
   "agent_session": "970e6123-9e85-4e4d-b409-86aaf1e70420",
   "agent_session_by": "claude-code",
   "agent_session_deep": true,
   "capture_deep": true,
   "allowed_actions": [],
-  "last_reply": "",
+  "last_reply": "Picking up: the database migrations and sign-in client are done; I'm now writing the sync engine, then import/export, then the screens.Now the sync tests (two simulated devices sharing one in-memory server).Sync works (5 tests pass). Now import/export, including Mem export ZIPs.Now the app's runtime: shared state for dialogs/toasts, the full keyboard-shortcut table, and the app context.Now the editor itself: suggestion menus (@, #, /), find-in-note, image/file handling and the formatting bar.The note screen is written (editor, find bar, version history, collections, backlinks). Now building the notes list with multi-select and keyboard navigation.Screens are mostly written; now the start-up gate (setup screen when keys are missing, email sign-in, or a clearly labelled \"this device only\" mode), then the styling.Now the styling (warm off-white, deep navy, one teal accent).Typecheck is clean. Now the install-as-app pieces: icons, manifest, offline service worker.Build succeeds. Now a tiny static server for testing and the Playwright setup.Now the end-to-end tests covering each P1 \"Accept\" line plus the main flows.Editor tests all pass. Now the tests for collections, pins, tabs/split, history, templates, search, trash, bulk actions, import/export and the setup screen.The app behaves correctly here — the oldest version really is the empty one (saved when the title was typed). Fixing the test to pick the \"first draft\" version.Now the full end-to-end suite on both desktop and iPhone viewports.All 52 end-to-end checks pass on desktop and iPhone sizes. Now unit tests for the data layer, templates, shortcuts and tabs.Unit tests (27) and typecheck pass. Setting up lint.Fixing the lint findings properly (mostly React \"don't read refs during render\" rules) by splitting the note and template screens into a loader plus an editor part.Everything passes: lint, typecheck, build, 27 unit tests and 52 end-to-end checks. Let me look at the actual screens.Screens look right on desktop, split view and iPhone. Writing the README with setup steps.Checking the database migration matches every field the app syncs (a mismatch would only show up against a real Supabase project).Migration matches. Running the Craft Anything check.The check passes. Recording what I did for the two open questions.I finished phase 1 of Kept, and the build passes. It includes the editor with Markdown shortcuts, the `/` menu, `@` note links and `#` collections, plus notes lists, collections, pins, tabs and split view, bulk actions, Trash with 30-day auto-delete, and version history with red/blue changes and restore. Templates, search, every keyboard shortcut, Markdown and Mem-ZIP import, ZIP export, offline storage with Supabase sync, a setup screen and install-as-app are in too. Lint and typecheck are clean, 27 unit tests pass, and 52 end-to-end checks pass on desktop and iPhone sizes (2 are skipped on iPhone because they only apply to desktop).\n\nWhat's not verified yet:\n- **Mem ZIP import:** I only tested it on a sample ZIP I made myself. Mem's exact export layout isn't fully documented, so one real export from you would confirm it.\n- **Supabase sync and email sign-in:** these are tested against a simulated server, not your actual project.\n- **Version colours:** whether Mem compares a version with the current note (what I built) or with the previous version is a guess.\n\nWithout Supabase keys the app opens the setup screen. I added a clearly labelled \"Use Kept on this device only\" option there so it can be tried right away; notes then stay in that browser only. The AI buttons (Chat, Heads Up, Clean Up, Voice) are in place but just say they arrive in phase 2.\n\nNext, you could send me a real Mem export ZIP to check the import, or ask me to start phase 2 (the AI features).",
   "asset_budget_usd": 5.0,
   "generate_assets": false,
   "start_files": [

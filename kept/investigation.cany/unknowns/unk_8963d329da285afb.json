@@ -1,6 +1,6 @@
 {
   "id": "unk_8963d329da285afb",
-  "revision": 1,
+  "revision": 2,
   "question": "Exact file format of a Mem export ZIP (front-matter keys for dates/collections, how collection indexes link notes, where transcripts live)",
   "severity": "high",
   "domain": "import",
@@ -10,5 +10,6 @@
     "Import it in Kept and compare note count/collections with Mem"
   ],
   "evidence_for": [],
-  "evidence_against": []
+  "evidence_against": [],
+  "resolution": "Estimated, not settled: the importer is tolerant — finds notes/ at the ZIP root or one folder down, reads front-matter title/created/updated (several key spellings), links collections via relative Markdown links, URL-encoded names and [[wiki links]], attaches files from attachments/, turns '## Transcript' sections or '<note> transcript.md' files into recordings, and returns export-report.md. Tested only against a hand-made sample ZIP; needs one real Mem export from the owner to confirm."
 }

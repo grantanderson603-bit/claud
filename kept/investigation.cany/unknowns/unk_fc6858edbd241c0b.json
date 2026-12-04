@@ -1,6 +1,6 @@
 {
   "id": "unk_fc6858edbd241c0b",
-  "revision": 1,
+  "revision": 2,
   "question": "In Mem's version history diff, is the red/blue diff computed against the current note or against the previous version?",
   "severity": "low",
   "domain": "version-history",
@@ -9,5 +9,6 @@
     "Owner opens version history on a Mem note with several edits and compares what is highlighted"
   ],
   "evidence_for": [],
-  "evidence_against": []
+  "evidence_against": [],
+  "resolution": "Estimated: Kept diffs the selected version against the current note (blue = text restoring would bring back, red struck-through = text restoring would remove), matching the help doc's description of the Restore step. Owner can confirm against Mem before it shuts down."
 }
