@@ -7,7 +7,7 @@ import { SyncEngine } from '@/lib/sync/syncEngine';
 import { SupabaseSyncAdapter } from '@/lib/sync/supabaseAdapter';
 import { getSupabase, onAuth, sendMagicLink, signOut } from '@/lib/supabase';
 import { UnconfiguredAiService } from '@/lib/ai/AiService';
-import { RuntimeProvider, type Runtime } from '@/lib/runtime';
+import { RuntimeProvider, setRuntime, type Runtime } from '@/lib/runtime';
 import { loadWorkspace } from '@/state/workspace';
 import { Workspace } from './Workspace';
 
@@ -32,6 +32,8 @@ export function KeptApp() {
     registerServiceWorker();
     const cfg = checkConfig();
     if (!cfg.ok) {
+      // localStorage is only readable in the browser, so the gate is decided after mount.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setGate(localStorage.getItem(LOCAL_KEY) === '1' ? { kind: 'ready', mode: 'local', session: null } : { kind: 'setup', missing: cfg.missing });
       return;
     }
@@ -69,7 +71,7 @@ function Ready({ mode, session, leaveLocal }: { mode: 'local' | 'cloud'; session
     const repo = new DexieNotesRepository(userId ? `kept-${userId}` : 'kept-local');
     const sb = mode === 'cloud' ? getSupabase() : null;
     const sync = new SyncEngine(repo, sb ? new SupabaseSyncAdapter(sb) : null);
-    return {
+    return setRuntime({
       repo,
       sync,
       ai: new UnconfiguredAiService(),
@@ -80,7 +82,7 @@ function Ready({ mode, session, leaveLocal }: { mode: 'local' | 'cloud'; session
         await signOut();
       },
       leaveLocalMode: leaveLocal,
-    };
+    });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [mode, userId]);
   const [ready, setReady] = useState(false);

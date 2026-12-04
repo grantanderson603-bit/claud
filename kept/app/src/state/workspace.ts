@@ -151,6 +151,7 @@ export function useWorkspace(): WorkspaceState {
 }
 
 export function resetWorkspaceForTests(): void {
+  loaded = false;
   state = initial();
   emit();
 }

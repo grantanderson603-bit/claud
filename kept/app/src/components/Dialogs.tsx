@@ -87,7 +87,6 @@ function SearchPalette({ initial }: { initial: string }) {
   const [index, setIndex] = useState(0);
   const results = useLive((r) => r.searchTitles(q, 8), [q], []);
   const rows = q.trim() ? [{ kind: 'all' as const }, ...results.map((n) => ({ kind: 'note' as const, n }))] : results.map((n) => ({ kind: 'note' as const, n }));
-  useEffect(() => setIndex(0), [q]);
   const choose = (i: number, split: boolean) => {
     const row = rows[i];
     dismissDialog();
@@ -109,7 +108,10 @@ function SearchPalette({ initial }: { initial: string }) {
           placeholder="Search notes by title… Enter for all results"
           aria-label="Search"
           data-testid="search-palette-input"
-          onChange={(e) => setQ(e.target.value)}
+          onChange={(e) => {
+            setQ(e.target.value);
+            setIndex(0);
+          }}
           onKeyDown={(e) => {
             if (e.key === 'ArrowDown') {
               e.preventDefault();
@@ -180,7 +182,6 @@ function OrganizeDialog({ noteIds }: { noteIds: string[] }) {
   const filtered = cols.filter((c) => c.name.toLowerCase().includes(q.trim().toLowerCase()));
   const canCreate = q.trim() && !cols.some((c) => c.name.toLowerCase() === q.trim().toLowerCase());
   const rows = [...filtered.map((c) => ({ kind: 'col' as const, c })), ...(canCreate ? [{ kind: 'new' as const }] : [])];
-  useEffect(() => setIndex(0), [q]);
   const toggle = async (i: number) => {
     const row = rows[i];
     if (!row) return;
@@ -204,7 +205,10 @@ function OrganizeDialog({ noteIds }: { noteIds: string[] }) {
           placeholder="Type to find or create a collection"
           aria-label="Collection"
           data-testid="organize-input"
-          onChange={(e) => setQ(e.target.value)}
+          onChange={(e) => {
+            setQ(e.target.value);
+            setIndex(0);
+          }}
           onKeyDown={(e) => {
             if (e.key === 'ArrowDown') {
               e.preventDefault();

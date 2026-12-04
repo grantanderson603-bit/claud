@@ -18,8 +18,13 @@ export interface Runtime {
 const Ctx = createContext<Runtime | null>(null);
 let current: Runtime | null = null;
 
-export function RuntimeProvider({ value, children }: { value: Runtime; children: ReactNode }) {
+/** Called once when the runtime is created (before any child renders). */
+export function setRuntime(value: Runtime): Runtime {
   current = value;
+  return value;
+}
+
+export function RuntimeProvider({ value, children }: { value: Runtime; children: ReactNode }) {
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 

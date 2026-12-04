@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Editor } from '@tiptap/react';
 import type { JSONContent } from '@tiptap/core';
+import type { Note } from '@/lib/types';
 import { useLive, useLiveMaybe, useRepo } from '@/lib/runtime';
 import { copyNoteLink, open, organize, startNoteWithTemplate, togglePin, trashNotes } from '@/lib/actions';
 import { isDocEmpty } from '@/lib/content';
@@ -21,8 +22,24 @@ const SAVE_DEBOUNCE = 300;
 const VERSION_IDLE = 2000;
 
 export function NoteView({ id, tabId }: { id: string; tabId: string }) {
-  const repo = useRepo();
   const note = useLiveMaybe((r) => r.getNote(id), [id]);
+  if (note === undefined) return <div className="view-loading" aria-busy="true" />;
+  if (!note) {
+    return (
+      <div className="empty-state">
+        <p>This note no longer exists.</p>
+        <button type="button" className="btn" onClick={() => closeViewsFor('note', [id])}>
+          Close tab
+        </button>
+      </div>
+    );
+  }
+  return <NoteBody note={note} tabId={tabId} />;
+}
+
+function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
+  const repo = useRepo();
+  const id = note.id;
   const collections = useLive((r) => r.collectionsForNote(id), [id], []);
   const backlinks = useLive((r) => r.backlinks(id), [id], []);
   const [historyOpen, setHistoryOpen] = useState(false);
@@ -35,13 +52,13 @@ export function NoteView({ id, tabId }: { id: string; tabId: string }) {
 
   const editorRef = useRef<Editor | null>(null);
   const [editor, setEditor] = useState<Editor | null>(null);
-  const lastJson = useRef<string | null>(null);
-  const [title, setTitle] = useState<string | null>(null);
+  const lastJson = useRef<string>(JSON.stringify(note.content_json));
+  const [title, setTitle] = useState<string>(note.title);
   const titleRef = useRef<HTMLTextAreaElement>(null);
   const saveTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const versionTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const pending = useRef<{ title?: string; content_json?: JSONContent }>({});
-  const initialRef = useRef<JSONContent | null>(null);
+  const [initial] = useState<JSONContent>(note.content_json);
 
   // ───────── saving (debounced) + automatic versions on 2 s idle and blur ─────────
   const flush = useCallback(async () => {
@@ -83,28 +100,20 @@ export function NoteView({ id, tabId }: { id: string; tabId: string }) {
     [snapshot],
   );
 
-  // First load: seed editor content and title.
-  if (note && initialRef.current === null) {
-    initialRef.current = note.content_json;
-    lastJson.current = JSON.stringify(note.content_json);
-  }
-  useEffect(() => {
-    if (note && title === null) setTitle(note.title);
-  }, [note, title]);
-
   // Changes from elsewhere (restore, sync, template): update the editor.
   useEffect(() => {
-    if (!note || !editor) return;
+    if (!editor) return;
     const incoming = JSON.stringify(note.content_json);
     if (incoming !== lastJson.current && !pending.current.content_json) {
       lastJson.current = incoming;
       editor.commands.setContent(note.content_json, { emitUpdate: false });
     }
-    if (title !== null && note.title !== title && pending.current.title === undefined && document.activeElement !== titleRef.current) {
+    if (note.title !== title && pending.current.title === undefined && document.activeElement !== titleRef.current) {
+      // Syncing an external change (restore, sync, template) into the local title box.
       setTitle(note.title);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [note?.updated_at, editor]);
+  }, [note.updated_at, editor]);
 
   // Auto-size the title box.
   useEffect(() => {
@@ -196,18 +205,6 @@ export function NoteView({ id, tabId }: { id: string; tabId: string }) {
     setHistoryOpen(false);
     toast(`Restored the version from ${formatWhen(viewing.created_at)}. The previous text is still in version history.`);
   };
-
-  if (note === undefined) return <div className="view-loading" aria-busy="true" />;
-  if (note === null || !note) {
-    return (
-      <div className="empty-state">
-        <p>This note no longer exists.</p>
-        <button type="button" className="btn" onClick={() => closeViewsFor('note', [id])}>
-          Close tab
-        </button>
-      </div>
-    );
-  }
 
   const trashed = !!note.trashed_at;
   const pinned = !!note.pinned_at;
@@ -347,7 +344,7 @@ export function NoteView({ id, tabId }: { id: string; tabId: string }) {
                 placeholder="Untitled"
                 aria-label="Title"
                 data-testid="note-title"
-                value={title ?? note.title}
+                value={title}
                 readOnly={trashed}
                 onChange={(e) => {
                   const v = e.target.value.replace(/\n/g, ' ');
@@ -362,11 +359,11 @@ export function NoteView({ id, tabId }: { id: string; tabId: string }) {
                 }}
                 onBlur={() => void snapshot()}
               />
-              {initialRef.current && (
+              {(
                 <KeptEditor
                   key={id}
                   noteId={id}
-                  initial={initialRef.current}
+                  initial={initial}
                   editable={!trashed}
                   testId="note-body"
                   onReady={(ed) => {

@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { JSONContent } from '@tiptap/core';
 import { useLive, useLiveMaybe, useRepo, useRuntime } from '@/lib/runtime';
-import type { NoteSource, SearchFilters, SortKey } from '@/lib/types';
+import type { NoteSource, SearchFilters, SortKey, Template } from '@/lib/types';
 import { createNote, exportAll, importAndReport, lastImport, onImport, open, togglePin, trashCollections } from '@/lib/actions';
 import { confirmDialog, notYet, prompt, toast } from '@/state/ui';
 import { closeViewsFor, openView } from '@/state/workspace';
@@ -243,10 +243,6 @@ export function CollectionView({ id, tabId }: { id: string; tabId: string }) {
   const templates = useLive((r) => r.listTemplates(), [], []);
   const [name, setName] = useState<string | null>(null);
   const [desc, setDesc] = useState<string | null>(null);
-  useEffect(() => {
-    setName(null);
-    setDesc(null);
-  }, [id]);
   if (col === undefined) return <div className="view-loading" aria-busy="true" />;
   if (!col) return <div className="empty-state">This collection no longer exists.</div>;
   const associated = templates.filter((t) => t.collection_ids.includes(id));
@@ -543,15 +539,19 @@ export function TemplatesView() {
 }
 
 export function TemplateView({ id }: { id: string }) {
-  const repo = useRepo();
   const t = useLiveMaybe((r) => r.getTemplate(id), [id]);
+  if (t === undefined) return <div className="view-loading" aria-busy="true" />;
+  if (!t) return <div className="empty-state">This template was deleted.</div>;
+  return <TemplateBody t={t} />;
+}
+
+function TemplateBody({ t }: { t: Template }) {
+  const repo = useRepo();
+  const id = t.id;
   const cols = useLive((r) => r.listCollections(), [], []);
   const [name, setName] = useState<string | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const initial = useRef<JSONContent | null>(null);
-  if (t && !initial.current) initial.current = t.content_json;
-  if (t === undefined) return <div className="view-loading" aria-busy="true" />;
-  if (!t) return <div className="empty-state">This template was deleted.</div>;
+  const [initial] = useState<JSONContent>(t.content_json);
   return (
     <article className="note-view">
       <header className="view-toolbar">
@@ -626,11 +626,11 @@ export function TemplateView({ id }: { id: string }) {
             })}
             {!cols.length && <span className="muted small">Create collections to associate this template with them.</span>}
           </div>
-          {initial.current && (
+          {(
             <KeptEditor
               key={id}
               noteId={null}
-              initial={initial.current}
+              initial={initial}
               placeholder="Write the template. Use {{date}} and {{name}} for variables."
               onChange={(doc) => {
                 if (timer.current) clearTimeout(timer.current);

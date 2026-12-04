@@ -67,7 +67,6 @@ export class AiNotConfiguredError extends Error {
 /** The P1 implementation: every call throws a clear, user-visible error. */
 export class UnconfiguredAiService implements AiService {
   readonly available = false;
-  // eslint-disable-next-line require-yield
   async *chat(): AsyncIterable<ChatMessagePart> {
     throw new AiNotConfiguredError('Chat');
   }

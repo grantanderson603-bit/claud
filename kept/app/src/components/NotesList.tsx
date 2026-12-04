@@ -35,8 +35,7 @@ export function NotesList({
   removeFromCollection?: (ids: string[]) => void;
 }) {
   const repo = useRepo();
-  const [selected, setSelected] = useState<Set<string>>(new Set());
-  const [cursor, setCursor] = useState(0);
+  const [rawSelected, setSelected] = useState<Set<string>>(new Set());
   const anchor = useRef<number | null>(null);
   const listRef = useRef<HTMLDivElement>(null);
   const colsByNote = useLive(
@@ -53,15 +52,14 @@ export function NotesList({
     {} as Record<string, string[]>,
   );
 
-  // Drop selections for notes no longer shown.
+  // Selections only count for notes still shown.
   const ids = useMemo(() => notes.map((n) => n.id), [notes]);
-  useEffect(() => {
-    setSelected((s) => {
-      const next = new Set([...s].filter((id) => ids.includes(id)));
-      return next.size === s.size ? s : next;
-    });
-    setCursor((c) => Math.min(c, Math.max(0, ids.length - 1)));
-  }, [ids]);
+  const selected = useMemo(() => {
+    const shown = new Set(ids);
+    return new Set([...rawSelected].filter((id) => shown.has(id)));
+  }, [rawSelected, ids]);
+  const [rawCursor, setCursor] = useState(0);
+  const cursor = Math.min(rawCursor, Math.max(0, ids.length - 1));
 
   const toggle = useCallback(
     (index: number, range: boolean) => {
