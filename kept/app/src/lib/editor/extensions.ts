@@ -9,6 +9,7 @@ import Mention from '@tiptap/extension-mention';
 import Image from '@tiptap/extension-image';
 import { TaskList, TaskItem } from '@tiptap/extension-list';
 import { TableKit } from '@tiptap/extension-table';
+import HorizontalRule from '@tiptap/extension-horizontal-rule';
 import { PluginKey } from '@tiptap/pm/state';
 import type { SuggestionOptions } from '@tiptap/suggestion';
 
@@ -129,7 +130,10 @@ export function baseExtensions(hooks: EditorHooks = {}): AnyExtension[] {
       heading: { levels: [1, 2, 3, 4, 5, 6] },
       link: { openOnClick: false, autolink: true, protocols: ['kept'] },
       trailingNode: false,
+      horizontalRule: false,
     }),
+    // Mem's divider is `--- ` (with the space); Kept's own rule below handles it.
+    HorizontalRule.extend({ addInputRules: () => [] }),
     TaskList,
     TaskItem.configure({ nested: true }),
     TableKit.configure({ table: { resizable: false } }),
