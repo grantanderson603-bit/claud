@@ -6,10 +6,10 @@
     "kind": "none"
   },
   "stack": "Next.js + TypeScript",
-  "status": "needs_you",
-  "note": "Claude Code stopped: You've hit your 5-hour limit · resets 1:50am (UTC). Your Claude plan's 5-hour limit is used up, so the build stopped instead of trying again. It resets in about 118 minutes. Press Try again once it has reset, or choose another AI to build in Settings → AI.",
+  "status": "building",
+  "note": "Carrying on with the build…",
   "created_ms": 1796341382544,
-  "updated_ms": 1796341962264,
+  "updated_ms": 1796349873592,
   "checks": [],
   "agent_session": "970e6123-9e85-4e4d-b409-86aaf1e70420",
   "agent_session_by": "claude-code",
