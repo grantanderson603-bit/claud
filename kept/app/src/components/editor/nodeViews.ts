@@ -66,14 +66,25 @@ export function imageText(extracted: string | null): string {
   return text === '(no text)' ? '' : text;
 }
 
-function insertTextAround(editor: Editor, getPos: () => number | undefined, nodeSize: number, where: 'above' | 'below', text: string) {
-  const pos = getPos();
+function insertTextAround(editor: Editor, getPos: () => number | undefined, src: string, where: 'above' | 'below', text: string) {
+  // Find the image by its src (positions can shift if the note changed since this view was drawn).
+  let pos: number | undefined;
+  let size = 1;
+  editor.state.doc.descendants((n, p) => {
+    if (pos !== undefined) return false;
+    if (n.type.name === 'image' && n.attrs.src === src) {
+      pos = p;
+      size = n.nodeSize;
+    }
+    return true;
+  });
+  pos ??= getPos();
   if (pos === undefined) return;
   const doc = fromMarkdown(text);
   editor
     .chain()
     .focus()
-    .insertContentAt(where === 'above' ? pos : pos + nodeSize, doc.content ?? [])
+    .insertContentAt(where === 'above' ? pos : pos + size, doc.content ?? [])
     .run();
 }
 
@@ -121,7 +132,7 @@ export const KeptImage = Image.extend({
         b.addEventListener('mousedown', (e) => e.preventDefault());
         b.addEventListener('click', () => {
           menu.hidden = true;
-          insertTextAround(editor, getPos as () => number | undefined, node.nodeSize, where, imageText(current?.extracted_text ?? null));
+          insertTextAround(editor, getPos as () => number | undefined, src, where, imageText(current?.extracted_text ?? null));
         });
       }
 

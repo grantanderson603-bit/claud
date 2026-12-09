@@ -205,11 +205,11 @@ test.describe('AI features', () => {
       const doc = (t) => ({ type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: t }] }] });
       await r.createNote({ title: '1:1 with Sam — Nov 2', content_json: doc('Sam roadmap hiring plan'), created_at: '2026-11-02T10:00:00Z' });
       await r.createNote({ title: '1:1 with Sam — Nov 30', content_json: doc('Sam roadmap launch'), created_at: '2026-11-30T10:00:00Z' });
-      await r.createNote({ title: 'Roadmap draft', content_json: doc('roadmap launch hiring plan quarterly roadmap launch hiring plan') });
+      await r.createNote({ title: 'Roadmap draft', content_json: doc('roadmap launch hiring plan quarterly roadmap launch hiring plan quarterly') });
       await window.__kept.indexer.drain();
       return null;`);
     await newNote(page, '1:1 with Sam — Dec 9');
-    await typeInBody(page, 'roadmap launch hiring plan quarterly');
+    await typeInBody(page, 'roadmap launch hiring plan quarterly roadmap launch hiring plan quarterly');
     await openPanel(page, 'headsup');
     const timeline = page.getByTestId('headsup-timeline');
     await expect(timeline.locator('.hu-title')).toHaveText(['1:1 with Sam — Nov 30', '1:1 with Sam — Nov 2']);

@@ -1,6 +1,6 @@
 'use client';
 import { useEffect } from 'react';
-import { useLiveMaybe, runtime } from '@/lib/runtime';
+import { runtime } from '@/lib/runtime';
 import { copyNoteLink, createNote, createNoteFromText, openPinned, organize, togglePin, trashNotes } from '@/lib/actions';
 import { matchShortcut, isEditableTarget } from '@/lib/shortcuts';
 import { getHandle } from '@/state/handles';

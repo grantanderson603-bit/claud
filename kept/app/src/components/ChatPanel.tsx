@@ -52,7 +52,8 @@ export function ChatPanel() {
   const [model, setModel] = useState<string>(DEFAULT_CHAT_MODEL);
   const [draft, setDraft] = useState('');
   const [chips, setChips] = useState<Chip[]>([]);
-  const [dropOpenNote, setDropOpenNote] = useState(false);
+  /** The open note's chip was removed (remembered per note, so a newly opened note rides along again). */
+  const [droppedNoteId, setDroppedNoteId] = useState<string | null>(null);
   const [streaming, setStreaming] = useState<Streaming | null>(null);
   const [historyOpen, setHistoryOpen] = useState(false);
   const abort = useRef<AbortController | null>(null);
@@ -63,7 +64,7 @@ export function ChatPanel() {
   const ctx = ws.context;
   const openNote = useLiveMaybe((r) => (ctx?.kind === 'note' ? r.getNote(ctx.id) : Promise.resolve(undefined)), [ctx?.kind, ctx && 'id' in ctx ? ctx.id : '']);
   const openNoteId = openNote && !openNote.trashed_at ? openNote.id : null;
-  useEffect(() => setDropOpenNote(false), [openNoteId]);
+  const dropOpenNote = !!openNoteId && droppedNoteId === openNoteId;
 
   const locked = messages.length > 0 || !!streaming;
   const effectiveModel = chat?.model ?? model;
@@ -73,6 +74,8 @@ export function ChatPanel() {
     const req = consumeChatRequest();
     if (!req) return;
     setChatId(null);
+    // Applying a one-off request from another part of the app (bulk "Chat").
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setChips([...req.notes.map((n) => ({ kind: 'note' as const, id: n.id, label: n.title })), ...req.collections.map((c) => ({ kind: 'collection' as const, id: c.id, label: c.name }))]);
     setTimeout(() => input.current?.focus(), 50);
   }, [ui.request]);
@@ -297,7 +300,7 @@ export function ChatPanel() {
                   type="button"
                   className="chip-x"
                   aria-label={`Remove ${c.label}`}
-                  onClick={() => (c.id === openNoteId && !chips.some((x) => x.id === c.id) ? setDropOpenNote(true) : setChips((cs) => cs.filter((x) => x.id !== c.id)))}
+                  onClick={() => (c.id === openNoteId && !chips.some((x) => x.id === c.id) ? setDroppedNoteId(c.id) : setChips((cs) => cs.filter((x) => x.id !== c.id)))}
                 >
                   <IconX size={12} />
                 </button>

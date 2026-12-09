@@ -150,7 +150,7 @@ export function NotesList({
       }
       return false;
     },
-    [ids, cursor, toggle, selected, mode, selection, bulkTrash],
+    [ids, cursor, toggle, selected, mode, selection, bulkTrash, notes],
   );
 
   useEffect(() => registerHandle(tabId, { kind: 'list', selectedIds: selection, onKey }), [tabId, selection, onKey]);

@@ -306,7 +306,7 @@ export function KeptEditor({ noteId, initial, editable = true, placeholder, auto
   }, [editor]);
 
   useEffect(() => {
-    if (editor && editor.isEditable !== editable) editor.setEditable(editable);
+    if (editor && editor.isEditable !== editable) editor.setEditable(editable, false); // no update event: toggling edit mode must not re-save old content
   }, [editor, editable]);
 
   return (
