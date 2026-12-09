@@ -9,11 +9,12 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "playwright test",
+    "test:e2e": "npm run build:e2e && playwright test",
     "serve": "NODE_USE_ENV_PROXY=1 next start -p ${PORT:-3210}",
     "icons": "node scripts/make-icons.mjs",
     "start": "NODE_USE_ENV_PROXY=1 next start -p ${PORT:-3210}",
-    "test:ai-live": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 vitest run --config vitest.live.config.ts"
+    "test:ai-live": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 vitest run --config vitest.live.config.ts",
+    "build:e2e": "KEPT_DIST_DIR=.next-e2e NEXT_PUBLIC_SUPABASE_URL= NEXT_PUBLIC_SUPABASE_ANON_KEY= next build"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",

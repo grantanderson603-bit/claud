@@ -84,11 +84,12 @@ export function isMeetingLike(n: Pick<Note, 'title' | 'content_md' | 'source'>):
 export function seriesKey(title: string): string {
   return title
     .toLowerCase()
+    .replace(/\b1\s*[:-]\s*1\b/g, '\u0001') // keep "1:1" through the number stripping
     .replace(/\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*\b/g, ' ')
     .replace(/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\b/g, ' ')
     .replace(/\b\d{1,4}([/.-]\d{1,4}){0,2}(st|nd|rd|th)?\b/g, ' ')
-    .replace(/(?<=\b1):(?=1\b)/g, ':')
     .replace(/[—–\-,|•()[\]]+/g, ' ')
+    .replace(/\u0001/g, '1:1')
     .replace(/\s+/g, ' ')
     .trim();
 }

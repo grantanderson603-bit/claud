@@ -5,6 +5,10 @@ import { useLive, useLiveMaybe, useRepo, useRuntime } from '@/lib/runtime';
 import type { NoteSource, SearchFilters, SortKey, Template } from '@/lib/types';
 import { createNote, exportAll, importAndReport, lastImport, onImport, open, togglePin, trashCollections } from '@/lib/actions';
 import { confirmDialog, notYet, prompt, toast } from '@/state/ui';
+import { chatWith } from '@/state/chat';
+import { deepSearch, type SemanticHit } from '@/lib/ai/semantic';
+import { MODELS } from '@/lib/ai/config';
+import { openDialog } from '@/state/ui';
 import { closeViewsFor, openView } from '@/state/workspace';
 import { modLabel } from '@/lib/shortcuts';
 import { NotesList } from './NotesList';
@@ -139,7 +143,7 @@ export function CollectionsView() {
             <strong>{sel.length}</strong> selected
           </span>
           <span className="spacer" />
-          <button type="button" className="btn small" onClick={() => notYet('Chat with collections')}>
+          <button type="button" className="btn small" onClick={() => chatWith([], cols.filter((c) => selected.has(c.id)).map((c) => ({ id: c.id, name: c.name })))}>
             Chat
           </button>
           <button
@@ -405,11 +409,12 @@ export function SearchView({ q, filters: initialFilters, tabId }: { q: string; f
           );
         }}
       />
+      {filters.deep && <DeepResults query={query} filters={filters} />}
       <div className="deep-search">
-        <label className="switch" title="Semantic search arrives with AI in phase 2">
-          <input type="checkbox" disabled /> <span>Deep Search</span>
+        <label className="switch">
+          <input type="checkbox" checked={!!filters.deep} onChange={(e) => set({ deep: e.target.checked })} data-testid="deep-toggle" /> <span>Deep Search</span>
         </label>
-        <span className="muted small">Finds notes by meaning, including PDFs and images — arrives with AI (phase 2).</span>
+        <span className="muted small">Finds notes by meaning — even without the exact words — including text inside PDFs and images.</span>
       </div>
     </section>
   );
@@ -743,12 +748,7 @@ export function SettingsView() {
         </button>
       </div>
       <h2 className="section-label">AI</h2>
-      <div className="setting-row">
-        <div>
-          <strong>Not set up yet</strong>
-          <p className="muted small">Chat, Heads Up, Clean Up, Voice Mode and Deep Search arrive in phase 2 and use AI_GATEWAY_API_KEY.</p>
-        </div>
-      </div>
+      <AiSettings />
       <h2 className="section-label">Your data</h2>
       <div className="setting-row">
         <div>
@@ -760,5 +760,168 @@ export function SettingsView() {
         </button>
       </div>
     </section>
+  );
+}
+
+// ───────────────────────────── Deep Search results ─────────────────────────────
+
+function DeepResults({ query, filters }: { query: string; filters: SearchFilters }) {
+  const rt = useRuntime();
+  const [hits, setHits] = useState<SemanticHit[] | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  useEffect(() => {
+    let alive = true;
+    const t = setTimeout(async () => {
+      if (!query.trim()) {
+        if (alive) setHits([]);
+        return;
+      }
+      if (!rt.ai.available) {
+        if (alive) setError(rt.ai.message);
+        return;
+      }
+      try {
+        const r = await deepSearch(rt.repo, rt.ai, rt.vectors, query, { collectionId: filters.collectionId, from: filters.from, to: filters.to, limit: 12, perNote: 2 });
+        if (alive) {
+          setHits(r);
+          setError(null);
+        }
+      } catch (e) {
+        if (alive) setError(e instanceof Error ? e.message : String(e));
+      }
+    }, 450);
+    return () => {
+      alive = false;
+      clearTimeout(t);
+    };
+  }, [query, filters.collectionId, filters.from, filters.to, rt]);
+  return (
+    <section className="deep-results" data-testid="deep-results">
+      <h2 className="section-label">Deep Search matches</h2>
+      {error ? (
+        <div className="ai-error" role="alert">
+          <p>{error}</p>
+        </div>
+      ) : hits === null ? (
+        <div className="ai-working">
+          <span className="spinner" aria-hidden="true" /> Searching by meaning…
+        </div>
+      ) : hits.length === 0 ? (
+        <p className="muted small">No matches by meaning{query.trim() ? '' : ' — type what you’re looking for'}.</p>
+      ) : (
+        <div className="deep-grid">
+          {hits.map((h) => (
+            <DeepCard key={h.chunk.id} hit={h} />
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
+function DeepCard({ hit }: { hit: SemanticHit }) {
+  const [thumb, setThumb] = useState<string | null>(null);
+  const a = hit.attachment;
+  useEffect(() => {
+    if (a?.kind !== 'image') return;
+    let alive = true;
+    void import('./editor/nodeViews').then(({ attachmentUrl }) => attachmentUrl(a.id).then((u) => alive && setThumb(u)));
+    return () => {
+      alive = false;
+    };
+  }, [a?.id, a?.kind]);
+  const preview = hit.chunk.text.split('\n').slice(1).join(' ').slice(0, 220) || hit.chunk.text.slice(0, 220);
+  return (
+    <button
+      type="button"
+      className="deep-card"
+      data-testid="deep-card"
+      onClick={(e) => (a ? openDialog({ kind: 'lightbox', attachmentId: a.id, page: hit.chunk.page }) : open({ kind: 'note', id: hit.note.id }, e))}
+    >
+      <span className="deep-title">
+        {a ? (a.kind === 'pdf' ? '📄' : '🖼') : <IconNewNote size={13} />} {a ? a.name : hit.note.title || 'Untitled'}
+        {hit.chunk.page ? <span className="pill">p. {hit.chunk.page}</span> : null}
+      </span>
+      {a && <span className="muted small">in “{hit.note.title || 'Untitled'}”</span>}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      {thumb && <img src={thumb} alt="" className="deep-thumb" />}
+      <span className="deep-snippet">{preview}</span>
+    </button>
+  );
+}
+
+// ───────────────────────────── Settings → AI ─────────────────────────────
+
+function AiSettings() {
+  const rt = useRuntime();
+  const repo = useRepo();
+  const [status, setStatus] = useState(rt.indexer.status);
+  useEffect(() => rt.indexer.subscribe(setStatus), [rt.indexer]);
+  const about = useLiveMaybe((r) => r.getAboutMe(), []);
+  const chunks = useLive((r) => r.db.chunks.filter((c) => !c.deleted).count(), [status.state, status.pending], 0);
+  const [draft, setDraft] = useState<string | null>(null);
+  const value = draft ?? about?.content_md ?? '';
+  return (
+    <>
+      <div className="setting-row" data-testid="ai-settings">
+        <div>
+          <strong>{rt.ai.available ? 'Connected to the Vercel AI Gateway' : 'Not set up'}</strong>
+          <p className="muted small">
+            {rt.ai.available
+              ? `Chat: ${MODELS.chat} · Clean Up & Auto-organize: ${MODELS.text} · Search: ${MODELS.embedding}. Pick stronger chat models in Chat (they need AI Gateway credit).`
+              : rt.ai.message}
+          </p>
+        </div>
+      </div>
+      <div className="setting-row">
+        <div>
+          <strong>Search index</strong>
+          <p className="muted small" data-testid="index-status">
+            {chunks} passages indexed
+            {status.pending ? ` · ${status.pending} notes or files waiting` : ''}
+            {status.message ? ` · ${status.message}` : ''}
+          </p>
+        </div>
+        <button type="button" className="btn small" disabled={!rt.ai.available} onClick={() => void rt.indexer.runOnce()}>
+          Index now
+        </button>
+      </div>
+      <div className="setting-row column">
+        <div>
+          <strong>About me</strong>
+          <p className="muted small">
+            Context Kept uses in every chat — goals, projects, people, preferences. Tip: ask another AI assistant for a summary of what it knows about you, review it, and paste it here.
+          </p>
+        </div>
+        <textarea
+          className="about-me"
+          rows={6}
+          value={value}
+          placeholder={'Goals:\n- …\nProjects:\n- …\nPeople & organizations:\n- …\nPreferences:\n- …'}
+          aria-label="About me"
+          data-testid="about-me"
+          onChange={(e) => setDraft(e.target.value)}
+        />
+        <div>
+          <button
+            type="button"
+            className="btn small primary"
+            disabled={draft === null}
+            onClick={async () => {
+              await repo.setAboutMe(draft ?? '');
+              setDraft(null);
+              toast('Saved. Chat will use this as context.');
+            }}
+          >
+            Save
+          </button>
+          {about && (
+            <button type="button" className="btn small ghost" onClick={() => openView({ kind: 'note', id: about.id })}>
+              Open as note
+            </button>
+          )}
+        </div>
+      </div>
+    </>
   );
 }

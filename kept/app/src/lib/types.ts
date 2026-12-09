@@ -159,6 +159,8 @@ export interface SearchFilters {
   to?: string | null;
   source?: NoteSource | null;
   hasAttachment?: boolean;
+  /** Deep Search (semantic matches) switched on. */
+  deep?: boolean;
 }
 
 export interface SearchHit {

@@ -29,9 +29,11 @@ export default defineConfig({
   // tests; the server itself is started WITHOUT the proxy setting, so it could
   // not reach the AI Gateway even if a mock were missing.
   webServer: {
+    // Uses the build made by `npm run build:e2e` (no Supabase keys → "this device only" mode).
     command: `npx next start -p ${PORT}`,
     port: PORT,
     reuseExistingServer: false,
-    env: { AI_GATEWAY_API_KEY: 'e2e-not-a-key', NODE_USE_ENV_PROXY: '' },
+    timeout: 120_000,
+    env: { KEPT_DIST_DIR: '.next-e2e', AI_GATEWAY_API_KEY: 'e2e-not-a-key', NODE_USE_ENV_PROXY: '' },
   },
 });

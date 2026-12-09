@@ -4,7 +4,9 @@ import type { Note } from '@/lib/types';
 import { useLive, useRepo } from '@/lib/runtime';
 import { excerpt, docText } from '@/lib/content';
 import { open, organize, togglePin, trashNotes } from '@/lib/actions';
-import { confirmDialog, notYet, openDialog } from '@/state/ui';
+import { confirmDialog, openDialog } from '@/state/ui';
+import { chatWith } from '@/state/chat';
+import { aiUnavailable, autoOrganize } from '@/lib/aiActions';
 import { registerHandle } from '@/state/handles';
 import { closeViewsFor, openInOtherPane } from '@/state/workspace';
 import { formatWhen } from './VersionHistory';
@@ -139,7 +141,11 @@ export function NotesList({
         return true;
       }
       if (mod && (k === 'j' || k === 'J') && selected.size) {
-        notYet('Chat with selected notes');
+        chatWith(notes.filter((n) => selected.has(n.id)).map((n) => ({ id: n.id, title: n.title || 'Untitled' })));
+        return true;
+      }
+      if (mode === 'notes' && ((mod && e.shiftKey && (k === 'o' || k === 'O')) || (e.altKey && !mod && (e.code === 'KeyO')))) {
+        if (!aiUnavailable()) void autoOrganize(selection());
         return true;
       }
       return false;
@@ -171,10 +177,15 @@ export function NotesList({
               <button type="button" className="btn small" onClick={() => organize(sel)}>
                 <IconCollections /> Organize
               </button>
-              <button type="button" className="btn small" onClick={() => notYet('Auto-organize')} title="Arrives with AI (phase 2)">
+              <button type="button" className="btn small" onClick={() => !aiUnavailable() && void autoOrganize(sel)} data-testid="bulk-auto-organize">
                 <IconSparkle /> Auto-organize
               </button>
-              <button type="button" className="btn small" onClick={() => notYet('Chat with selected notes')} title="Arrives with AI (phase 2)">
+              <button
+                type="button"
+                className="btn small"
+                data-testid="bulk-chat"
+                onClick={() => chatWith(notes.filter((n) => selected.has(n.id)).map((n) => ({ id: n.id, title: n.title || 'Untitled' })))}
+              >
                 <IconChat /> Chat
               </button>
               {removeFromCollection && (

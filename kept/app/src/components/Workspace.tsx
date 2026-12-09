@@ -4,7 +4,7 @@ import { useLiveMaybe, runtime } from '@/lib/runtime';
 import { copyNoteLink, createNote, createNoteFromText, openPinned, organize, togglePin, trashNotes } from '@/lib/actions';
 import { matchShortcut, isEditableTarget } from '@/lib/shortcuts';
 import { getHandle } from '@/state/handles';
-import { closeDialog, getUi, notYet, openDialog, setMobileSidebar, useUi } from '@/state/ui';
+import { closeDialog, getUi, openDialog, setMobileSidebar, useUi } from '@/state/ui';
 import {
   activateTabIndex, activeView, closeActiveTab, createOrSwitchPane, getWorkspace, goBack, goForward, moveActiveToOtherPane, openView, setRightPanelTab,
   toggleFocused, toggleRightPanel, toggleSidebar, useWorkspace,
@@ -12,6 +12,10 @@ import {
 import { Sidebar } from './Sidebar';
 import { Pane } from './Pane';
 import { DialogHost } from './Dialogs';
+import { ChatPanel } from './ChatPanel';
+import { HeadsUpPanel } from './HeadsUpPanel';
+import { chatWith, focusChat } from '@/state/chat';
+import { aiUnavailable, autoOrganize, getReview, acceptReview, rejectReview, startCleanUp, startVoice } from '@/lib/aiActions';
 import { SuggestionPopup } from './editor/SuggestionPopup';
 import { IconChat, IconPanelRight, IconSparkle, IconX } from './Icons';
 
@@ -19,6 +23,15 @@ function activeTabId(): string | undefined {
   const ws = getWorkspace();
   const pane = ws.panes[ws.activePane];
   return pane?.activeTabId;
+}
+
+async function withFlush(handle: ReturnType<typeof getHandle>): Promise<void> {
+  if (handle?.kind === 'note') await handle.flush();
+}
+
+async function chatWithNotes(ids: string[]): Promise<void> {
+  const notes = await runtime().repo.listNotes({ ids });
+  chatWith(notes.map((n) => ({ id: n.id, title: n.title || 'Untitled' })));
 }
 
 function handleShortcut(e: KeyboardEvent): void {
@@ -57,14 +70,14 @@ function handleShortcut(e: KeyboardEvent): void {
       void createNote();
       break;
     case 'voiceNote':
-      notYet('Voice notes');
+      if (!aiUnavailable()) void createNote({ inCollection: false }).then((id) => startVoice(id, 'new'));
       break;
     case 'search':
       openDialog({ kind: 'search' });
       break;
     case 'chat':
-      if (listSel.length) notYet('Chat with selected notes');
-      else setRightPanelTab('chat');
+      if (listSel.length && handle?.kind === 'list') void chatWithNotes(listSel);
+      else focusChat();
       break;
     case 'headsUp':
       toggleRightPanel('headsup');
@@ -77,9 +90,12 @@ function handleShortcut(e: KeyboardEvent): void {
       else if (listSel.length) organize(listSel);
       else handled = false;
       break;
-    case 'autoOrganize':
-      notYet('Auto-organize');
+    case 'autoOrganize': {
+      const ids = noteId ? [noteId] : listSel;
+      if (!ids.length) handled = false;
+      else if (!aiUnavailable()) void withFlush(handle).then(() => autoOrganize(ids));
       break;
+    }
     case 'trash':
       if (noteId) void trashNotes([noteId]);
       else handled = false;
@@ -125,9 +141,17 @@ function handleShortcut(e: KeyboardEvent): void {
       break;
     case 'cleanUp':
     case 'cleanUpOrganize':
+      if (!noteId) handled = false;
+      else if (!aiUnavailable()) void withFlush(handle).then(() => startCleanUp(noteId, { organizeAfter: m.action === 'cleanUpOrganize' }));
+      break;
     case 'toggleVoicePanel':
+      if (!noteId) handled = false;
+      else if (getReview(noteId)) rejectReview(noteId);
+      else if (!aiUnavailable()) void withFlush(handle).then(() => startVoice(noteId));
+      break;
     case 'acceptChanges':
-      notYet(m.action === 'cleanUpOrganize' ? 'Clean Up + Auto-organize' : m.action === 'toggleVoicePanel' ? 'The Voice / Clean Up panel' : 'Clean Up');
+      if (!noteId || getReview(noteId)?.phase !== 'review') handled = false;
+      else void acceptReview(noteId);
       break;
     case 'copyLink':
       if (noteId) void copyNoteLink(noteId);
@@ -161,23 +185,14 @@ function handleShortcut(e: KeyboardEvent): void {
 
 function RightPanel() {
   const ws = useWorkspace();
-  const ctx = ws.context;
-  const title = useLiveMaybe(
-    async (r) => {
-      if (ctx?.kind === 'note') return (await r.getNote(ctx.id))?.title || 'Untitled';
-      if (ctx?.kind === 'collection') return (await r.getCollection(ctx.id))?.name ?? null;
-      return null;
-    },
-    [ctx?.kind, ctx && 'id' in ctx ? ctx.id : ''],
-  );
   return (
     <aside className="right-panel" aria-label="Kept panel" data-testid="right-panel">
       <header className="rp-head">
         <div className="seg">
-          <button type="button" className={ws.rightPanelTab === 'headsup' ? 'on' : ''} onClick={() => setRightPanelTab('headsup')}>
+          <button type="button" className={ws.rightPanelTab === 'headsup' ? 'on' : ''} onClick={() => setRightPanelTab('headsup')} data-testid="tab-headsup">
             <IconSparkle size={14} /> Heads Up
           </button>
-          <button type="button" className={ws.rightPanelTab === 'chat' ? 'on' : ''} onClick={() => setRightPanelTab('chat')}>
+          <button type="button" className={ws.rightPanelTab === 'chat' ? 'on' : ''} onClick={() => setRightPanelTab('chat')} data-testid="tab-chat">
             <IconChat size={14} /> Chat
           </button>
         </div>
@@ -185,23 +200,16 @@ function RightPanel() {
           <IconX />
         </button>
       </header>
-      <div className="rp-body">
-        {title && <div className="context-chip">{ctx?.kind === 'collection' ? '#' : '↗'} {title}</div>}
-        <div className="rp-empty">
-          <IconSparkle size={22} />
-          <p>
-            <strong>{ws.rightPanelTab === 'headsup' ? 'Heads Up' : 'Chat with your notes'}</strong>
-          </p>
-          <p className="muted small">
-            {ws.rightPanelTab === 'headsup'
-              ? 'Related notes, meeting timelines and collections for the open note arrive with AI in phase 2.'
-              : 'Ask Kept about your notes, create and edit them by chat — arrives with AI in phase 2.'}
-          </p>
+      {ws.rightPanelTab === 'chat' ? (
+        <ChatPanel />
+      ) : (
+        <div className="rp-body">
+          <HeadsUpPanel />
+          <button type="button" className="rp-ask" onClick={() => focusChat()}>
+            Tell or ask Kept something
+          </button>
         </div>
-      </div>
-      <div className="rp-input">
-        <input disabled placeholder="Tell or ask Kept something" aria-label="Tell or ask Kept something" title="Needs AI (phase 2)" />
-      </div>
+      )}
     </aside>
   );
 }

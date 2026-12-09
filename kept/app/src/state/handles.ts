@@ -12,6 +12,8 @@ export interface NoteHandle {
   closeFind(): boolean;
   closeHistory(): boolean;
   hasTextSelection(): boolean;
+  /** Save pending edits now (before AI reads the note). */
+  flush(): Promise<void>;
 }
 
 export interface ListHandle {

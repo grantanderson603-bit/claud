@@ -192,8 +192,9 @@ function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
           return true;
         },
         hasTextSelection: () => !!editorRef.current && !editorRef.current.state.selection.empty && editorRef.current.isFocused,
+        flush,
       }),
-    [tabId, id, openFind, stepFind, closeFind, historyOpen],
+    [tabId, id, openFind, stepFind, closeFind, historyOpen, flush],
   );
 
   // ───────── version history ─────────
