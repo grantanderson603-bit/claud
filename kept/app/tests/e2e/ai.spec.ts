@@ -172,7 +172,7 @@ test.describe('AI features', () => {
     await expect(page.getByTestId('chat-chip')).toHaveCount(3);
     await page.getByTestId('chat-send').click();
     await expect.poll(() => calls.chat.length).toBe(1);
-    const c = calls.chat[0].context as { notes: { title: string }[]; collections: { name: string; noteTitles: { title: string }[] }[] };
+    const c = calls.chat[0].context as unknown as { notes: { title: string }[]; collections: { name: string; noteTitles: { title: string }[] }[] };
     expect(c.notes.map((n) => n.title).sort()).toEqual(['Budget', 'Packing list']);
     expect(c.collections[0].name).toBe('Trips');
     expect(c.collections[0].noteTitles[0].title).toBe('Packing list');

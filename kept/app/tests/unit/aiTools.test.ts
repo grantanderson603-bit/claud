@@ -111,7 +111,7 @@ describe('chat turn', () => {
     const n = await repo.createNote({ title: 'Maui trip', content_json: fromMarkdown('Flight confirmation code: QX7P2L') });
     ai.steps.push(() => ({ text: '', finishReason: 'tool-calls', toolCalls: [{ toolCallId: 't1', toolName: 'search_notes', input: { query: 'Maui flight confirmation', mode: 'keyword' } }] }));
     ai.steps.push((req) => {
-      const toolMsg = req.messages.at(-1) as { role: string; content: { output: { value: { results: { id: string }[] } } }[] };
+      const toolMsg = req.messages.at(-1) as unknown as { role: string; content: { output: { value: { results: { id: string }[] } } }[] };
       expect(toolMsg.role).toBe('tool');
       const id = toolMsg.content[0].output.value.results[0].id;
       return { text: `Your code is **QX7P2L** ([Maui trip](kept:note/${id})).`, finishReason: 'stop', toolCalls: [] };
