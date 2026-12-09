@@ -6,10 +6,10 @@
     "kind": "none"
   },
   "stack": "Next.js + TypeScript",
-  "status": "ready",
-  "note": "Ready: all 1 checks pass. 2 questions about the original are still open.",
+  "status": "building",
+  "note": "Improving the build…",
   "created_ms": 1796341382544,
-  "updated_ms": 1796351447820,
+  "updated_ms": 1796823656254,
   "checks": [
     {
       "round": 1,
