@@ -1,5 +1,8 @@
 import Dexie, { type Table } from 'dexie';
 import type {
+  Chat,
+  ChatMessage,
+  Chunk,
   Attachment,
   AttachmentBlob,
   Collection,
@@ -32,6 +35,9 @@ export class KeptDB extends Dexie {
   tombstones!: Table<Tombstone, string>;
   outbox!: Table<OutboxEntry, number>;
   meta!: Table<MetaRow, string>;
+  chunks!: Table<Chunk, string>;
+  chats!: Table<Chat, string>;
+  chat_messages!: Table<ChatMessage, string>;
 
   constructor(name = 'kept') {
     super(name);
@@ -48,6 +54,12 @@ export class KeptDB extends Dexie {
       tombstones: 'id, table_name',
       outbox: '++seq, [table+key]',
       meta: 'key',
+    });
+    // Phase 2: embeddings and chat history.
+    this.version(2).stores({
+      chunks: 'id, note_id, attachment_id',
+      chats: 'id, updated_at',
+      chat_messages: 'id, chat_id, created_at',
     });
   }
 }

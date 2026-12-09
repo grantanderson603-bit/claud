@@ -131,6 +131,9 @@ export interface Tombstone {
 }
 
 export type SyncTable =
+  | 'chunks'
+  | 'chats'
+  | 'chat_messages'
   | 'notes'
   | 'note_versions'
   | 'collections'
@@ -163,4 +166,52 @@ export interface SearchHit {
   /** Short excerpt around the first body match, with the match bounds. */
   excerpt: { before: string; match: string; after: string } | null;
   titleMatch: boolean;
+}
+
+/** An embedded piece of a note or of a file's extracted text (Deep Search, Heads Up, Chat). */
+export interface Chunk {
+  id: string;
+  note_id: string;
+  attachment_id: string | null;
+  owner_id: string | null;
+  ordinal: number;
+  text: string;
+  embedding: number[];
+  page: number | null;
+  content_hash: string;
+  created_at: ISODate;
+  updated_at: ISODate;
+  deleted: boolean;
+}
+
+export interface Chat {
+  id: string;
+  owner_id: string | null;
+  title: string;
+  model: string;
+  created_at: ISODate;
+  updated_at: ISODate;
+  deleted: boolean;
+}
+
+/** UI parts of a chat message (also hold the model-format messages for replay). */
+export type ChatPart =
+  | { type: 'text'; text: string }
+  | { type: 'context'; notes: { id: string; title: string }[]; collections: { id: string; name: string }[] }
+  | { type: 'tool'; toolCallId: string; toolName: string; input: unknown; output: unknown; label: string }
+  | { type: 'model-messages'; messages: unknown[] }
+  | { type: 'error'; code: string; message: string }
+  | { type: 'notice'; text: string };
+
+export interface ChatMessage {
+  id: string;
+  chat_id: string;
+  owner_id: string | null;
+  role: 'user' | 'assistant';
+  parts: ChatPart[];
+  feedback: 'up' | 'down' | null;
+  feedback_text: string | null;
+  model: string | null;
+  created_at: ISODate;
+  updated_at: ISODate;
 }

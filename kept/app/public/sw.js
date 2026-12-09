@@ -1,6 +1,6 @@
 /* Kept service worker: caches the app shell so Kept opens offline.
    Notes themselves live in IndexedDB, not here. */
-const CACHE = 'kept-shell-v1';
+const CACHE = 'kept-shell-v2';
 const SHELL = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
@@ -18,6 +18,7 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // Supabase and other APIs go straight to the network
+  if (url.pathname.startsWith('/api/')) return; // Kept's AI routes are never cached
 
   // Pages: network first, fall back to the cached shell when offline.
   if (req.mode === 'navigate') {

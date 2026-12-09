@@ -40,6 +40,9 @@ export const SYNC_TABLES: SyncTable[] = [
   'note_links',
   'attachments',
   'voice_recordings',
+  'chunks',
+  'chats',
+  'chat_messages',
   'tombstones',
 ];
 
@@ -54,6 +57,9 @@ export const PRIMARY_KEYS: Record<SyncTable, string[]> = {
   templates: ['id'],
   voice_recordings: ['id'],
   tombstones: ['id'],
+  chunks: ['id'],
+  chats: ['id'],
+  chat_messages: ['id'],
 };
 
 /** Columns that exist only on the device and are never sent to the server. */

@@ -3,10 +3,10 @@ import { useEffect, useMemo, useRef } from 'react';
 import { EditorContent, useEditor, type Editor } from '@tiptap/react';
 import { BubbleMenu } from '@tiptap/react/menus';
 import { Extension, type AnyExtension, type JSONContent, type Range } from '@tiptap/core';
-import Image from '@tiptap/extension-image';
 import Suggestion from '@tiptap/suggestion';
 import { Placeholder } from '@tiptap/extensions';
-import { baseExtensions, FileAttachment, FILE_ATTACHMENT, slashPluginKey } from '@/lib/editor/extensions';
+import { baseExtensions, FILE_ATTACHMENT, slashPluginKey } from '@/lib/editor/extensions';
+import { FileChip, KeptImage } from './nodeViews';
 import { runtime } from '@/lib/runtime';
 import { resolveTemplate } from '@/lib/actions';
 import { prompt, toast } from '@/state/ui';
@@ -17,76 +17,7 @@ import { IconClearFormat, IconLink } from '../Icons';
 const MAX_BYTES = 25 * 1024 * 1024;
 
 // ───────────────────── attachments (images + file chips) ─────────────────────
-
-const objectUrls = new Map<string, string>();
-
-async function attachmentUrl(id: string): Promise<string | null> {
-  const cached = objectUrls.get(id);
-  if (cached) return cached;
-  const { repo, sync } = runtime();
-  const blob = (await repo.getAttachmentBlob(id)) ?? (await sync.ensureBlob(id).catch(() => undefined));
-  if (!blob) return null;
-  const url = URL.createObjectURL(blob);
-  objectUrls.set(id, url);
-  return url;
-}
-
-const KeptImage = Image.extend({
-  addNodeView() {
-    return ({ node }) => {
-      const dom = document.createElement('figure');
-      dom.className = 'kept-image';
-      const img = document.createElement('img');
-      img.alt = node.attrs.alt ?? '';
-      dom.appendChild(img);
-      const src = String(node.attrs.src ?? '');
-      if (src.startsWith('attachment:')) {
-        dom.classList.add('loading');
-        void attachmentUrl(src.slice('attachment:'.length)).then((url) => {
-          dom.classList.remove('loading');
-          if (url) img.src = url;
-          else dom.classList.add('missing');
-        });
-      } else {
-        img.src = src;
-      }
-      return { dom };
-    };
-  },
-}).configure({ allowBase64: true });
-
-function formatBytes(n: number): string {
-  if (!n) return '';
-  if (n < 1024) return `${n} B`;
-  if (n < 1024 * 1024) return `${(n / 1024).toFixed(0)} KB`;
-  return `${(n / 1024 / 1024).toFixed(1)} MB`;
-}
-
-const FileChip = FileAttachment.extend({
-  addNodeView() {
-    return ({ node }) => {
-      const dom = document.createElement('div');
-      dom.className = 'file-chip';
-      dom.contentEditable = 'false';
-      dom.setAttribute('data-type', FILE_ATTACHMENT);
-      const name = String(node.attrs.name ?? 'file');
-      dom.innerHTML = `<span class="file-chip-icon">📎</span><span class="file-chip-name"></span><span class="file-chip-size"></span>`;
-      dom.querySelector('.file-chip-name')!.textContent = name;
-      dom.querySelector('.file-chip-size')!.textContent = formatBytes(Number(node.attrs.bytes ?? 0));
-      dom.title = 'Download';
-      dom.addEventListener('click', async () => {
-        const id = String(node.attrs.attachmentId ?? '');
-        const url = await attachmentUrl(id);
-        if (!url) return toast('This file is not available on this device yet.');
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = name;
-        a.click();
-      });
-      return { dom };
-    };
-  },
-});
+// Node views live in ./nodeViews (status badges, OCR "Insert text", PDF embed).
 
 export async function insertFiles(editor: Editor, noteId: string | null, files: File[], pos?: number): Promise<void> {
   if (!noteId) {

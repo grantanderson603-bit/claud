@@ -4,11 +4,15 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import type { DexieNotesRepository } from './repo/dexieRepository';
 import type { SyncEngine } from './sync/syncEngine';
 import type { AiService } from './ai/AiService';
+import type { Indexer, VectorCache } from './ai/indexer';
 
 export interface Runtime {
   repo: DexieNotesRepository;
   sync: SyncEngine;
+  /** Set at start-up from /api/ai/status: the gateway client, or the "not configured" service. */
   ai: AiService;
+  indexer: Indexer;
+  vectors: VectorCache;
   mode: 'local' | 'cloud';
   userEmail: string | null;
   signOut: () => Promise<void>;

@@ -10,6 +10,8 @@ import { confirmDialog, notYet, toast } from '@/state/ui';
 import { registerHandle } from '@/state/handles';
 import { closeViewsFor } from '@/state/workspace';
 import { KeptEditor } from './editor/KeptEditor';
+import { AiPanel, VoiceRecordings } from './AiPanel';
+import { aiUnavailable, autoOrganize, startCleanUp, startVoice, useReview } from '@/lib/aiActions';
 import { findKey, getFindState } from './editor/find';
 import { VersionDiff, VersionList, formatWhen } from './VersionHistory';
 import { Menu } from './Menu';
@@ -45,6 +47,8 @@ function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
   const [historyOpen, setHistoryOpen] = useState(false);
   const [viewingId, setViewingId] = useState<string | null>(null);
   const versions = useLive((r) => (historyOpen ? r.listVersions(id) : Promise.resolve([])), [id, historyOpen], []);
+  const review = useReview(note.id);
+  const reviewing = !!review && review.phase !== 'error';
   const [findOpen, setFindOpen] = useState(false);
   const [findQuery, setFindQuery] = useState('');
   const [findInfo, setFindInfo] = useState({ count: 0, index: 0 });
@@ -229,10 +233,33 @@ function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
         <div className="toolbar-actions">
           {!trashed && (
             <>
-              <button type="button" className="icon-btn" aria-label="Voice Mode" title="Voice Mode (arrives with AI in phase 2)" onClick={() => notYet('Voice Mode')}>
+              <button
+                type="button"
+                className={`icon-btn${review?.kind === 'voice' ? ' on' : ''}`}
+                aria-label="Voice Mode"
+                title="Voice Mode — record into this note (⌃⇧N for a new voice note)"
+                data-testid="voice-button"
+                onClick={async () => {
+                  if (aiUnavailable()) return;
+                  await flush();
+                  startVoice(id);
+                }}
+              >
                 <IconMic />
               </button>
-              <button type="button" className="icon-btn" aria-label="Clean Up" title="Clean Up (arrives with AI in phase 2)" onClick={() => notYet('Clean Up')}>
+              <button
+                type="button"
+                className={`icon-btn${review?.kind === 'cleanup' ? ' on' : ''}`}
+                aria-label="Clean Up"
+                title="Clean Up (⌘⇧U)"
+                data-testid="cleanup-button"
+                disabled={empty}
+                onClick={async () => {
+                  if (aiUnavailable()) return;
+                  await flush();
+                  void startCleanUp(id);
+                }}
+              >
                 <IconBroom />
               </button>
               <button type="button" className="btn ghost" onClick={() => organize([id])} data-testid="organize-button">
@@ -257,7 +284,17 @@ function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
             trigger={<IconMore />}
             items={[
               { label: 'Organize', icon: <IconCollections />, shortcut: '⌘O', onSelect: () => organize([id]) },
-              { label: 'Auto-organize', icon: <IconSparkle />, onSelect: () => notYet('Auto-organize'), hint: 'Arrives with AI (phase 2)' },
+              {
+                label: 'Auto-organize',
+                icon: <IconSparkle />,
+                shortcut: '⌃⇧O',
+                testId: 'menu-auto-organize',
+                onSelect: async () => {
+                  if (aiUnavailable()) return;
+                  await flush();
+                  void autoOrganize([id]);
+                },
+              },
               { label: pinned ? 'Unpin' : 'Pin', icon: <IconPin />, shortcut: '⌘⇧P', onSelect: () => void togglePin('note', id) },
               { label: 'Share', icon: <IconShare />, onSelect: () => notYet('Sharing', 'the sharing update (phase 4)'), hint: 'Arrives in phase 4' },
               { label: 'View version history', icon: <IconHistory />, onSelect: () => void openHistory(), testId: 'menu-version-history' },
@@ -327,6 +364,8 @@ function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
             </div>
           )}
 
+          <AiPanel noteId={id} />
+
           {historyOpen && (
             <VersionList
               versions={versions}
@@ -369,7 +408,7 @@ function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
                   key={id}
                   noteId={id}
                   initial={initial}
-                  editable={!trashed}
+                  editable={!trashed && !reviewing}
                   testId="note-body"
                   onReady={(ed) => {
                     editorRef.current = ed;
@@ -406,6 +445,7 @@ function NoteBody({ note, tabId }: { note: Note; tabId: string }) {
           </div>
 
           <footer className="note-footer">
+            <VoiceRecordings noteId={id} />
             <div className="chip-row" aria-label="Collections">
               {collections.map((c) => (
                 <span key={c.id} className="chip" data-testid="note-collection-chip">

@@ -17,6 +17,9 @@ import type {
   Template,
   VersionReason,
   VoiceRecording,
+  Chat,
+  ChatMessage,
+  Chunk,
 } from '../types';
 
 export type VoiceSegment = VoiceRecording['transcript_json']['segments'][number];
@@ -129,6 +132,25 @@ export interface NotesRepository {
   // Voice transcripts (P1: imported from Mem exports; P2: Voice Mode)
   addVoiceRecording(noteId: string, input: { transcript: VoiceSegment[]; storage_path?: string | null; duration_s?: number | null }): Promise<VoiceRecording>;
   listVoiceRecordings(noteId: string): Promise<VoiceRecording[]>;
+
+  // Phase 2: file understanding, embeddings, chat history, "About me"
+  updateAttachment(id: string, patch: Partial<Pick<Attachment, 'status' | 'extracted_text' | 'page_count' | 'error'>>): Promise<void>;
+  replaceChunks(
+    noteId: string,
+    attachmentId: string | null,
+    chunks: { id: string; ordinal: number; text: string; page: number | null; content_hash: string; embedding: number[] }[],
+  ): Promise<void>;
+  liveChunks(): Promise<Chunk[]>;
+  chunksForNote(noteId: string): Promise<Chunk[]>;
+  createChat(model: string, title?: string): Promise<Chat>;
+  getChat(id: string): Promise<Chat | undefined>;
+  listChats(): Promise<Chat[]>;
+  updateChat(id: string, patch: Partial<Pick<Chat, 'title' | 'model'>>): Promise<void>;
+  deleteChat(id: string): Promise<void>;
+  listChatMessages(chatId: string): Promise<ChatMessage[]>;
+  putChatMessage(msg: Omit<ChatMessage, 'owner_id' | 'created_at' | 'updated_at'> & { created_at?: string }): Promise<ChatMessage>;
+  getAboutMe(): Promise<Note | undefined>;
+  setAboutMe(markdown: string): Promise<Note>;
 
   // Sync status
   pendingChangeCount(): Promise<number>;

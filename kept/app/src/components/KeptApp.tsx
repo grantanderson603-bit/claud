@@ -6,7 +6,10 @@ import { DexieNotesRepository } from '@/lib/repo/dexieRepository';
 import { SyncEngine } from '@/lib/sync/syncEngine';
 import { SupabaseSyncAdapter } from '@/lib/sync/supabaseAdapter';
 import { getSupabase, onAuth, sendMagicLink, signOut } from '@/lib/supabase';
-import { UnconfiguredAiService } from '@/lib/ai/AiService';
+import { UnconfiguredAiService, type AiService } from '@/lib/ai/AiService';
+import { GatewayAiService, fetchAiStatus } from '@/lib/ai/gatewayClient';
+import { Indexer, VectorCache } from '@/lib/ai/indexer';
+import type { Attachment } from '@/lib/types';
 import { RuntimeProvider, setRuntime, type Runtime } from '@/lib/runtime';
 import { loadWorkspace } from '@/state/workspace';
 import { Workspace } from './Workspace';
@@ -71,10 +74,14 @@ function Ready({ mode, session, leaveLocal }: { mode: 'local' | 'cloud'; session
     const repo = new DexieNotesRepository(userId ? `kept-${userId}` : 'kept-local');
     const sb = mode === 'cloud' ? getSupabase() : null;
     const sync = new SyncEngine(repo, sb ? new SupabaseSyncAdapter(sb) : null);
+    const ai: AiService = new UnconfiguredAiService();
+    const indexer = new Indexer(repo, ai);
     return setRuntime({
       repo,
       sync,
-      ai: new UnconfiguredAiService(),
+      ai,
+      indexer,
+      vectors: new VectorCache(repo, indexer),
       mode,
       userEmail: session?.user.email ?? null,
       signOut: async () => {
@@ -94,16 +101,19 @@ function Ready({ mode, session, leaveLocal }: { mode: 'local' | 'cloud'; session
       await rt.repo.setOwner(userId, session?.user.email ?? null);
       await rt.repo.ensureStarterTemplates();
       await rt.repo.purgeExpiredTrash();
+      await setUpAi(rt);
       if (cancelled) return;
       (window as unknown as { __kept?: Runtime }).__kept = rt;
       setReady(true);
       rt.sync.start();
+      rt.indexer.start();
     })();
     const hourly = setInterval(() => void rt.repo.purgeExpiredTrash(), 60 * 60 * 1000);
     return () => {
       cancelled = true;
       clearInterval(hourly);
       rt.sync.stop();
+      rt.indexer.stop();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [rt]);
@@ -114,6 +124,25 @@ function Ready({ mode, session, leaveLocal }: { mode: 'local' | 'cloud'; session
       <Workspace />
     </RuntimeProvider>
   );
+}
+
+/**
+ * Ask the server whether AI is configured. Configured (or server unreachable,
+ * e.g. offline) → gateway client, which reports "offline" per call. Missing key →
+ * the not-configured service, whose every call explains the setup.
+ */
+async function setUpAi(rt: Runtime): Promise<void> {
+  const status = await Promise.race([fetchAiStatus(), new Promise<null>((r) => setTimeout(() => r(null), 4000))]);
+  const ai: AiService = status && !status.configured ? new UnconfiguredAiService() : new GatewayAiService();
+  const sb = rt.mode === 'cloud' ? getSupabase() : null;
+  const signedUrl = async (a: Attachment) => {
+    if (!sb || !a.storage_path) return null;
+    const { data } = await sb.storage.from('attachments').createSignedUrl(a.storage_path, 600);
+    return data?.signedUrl ?? null;
+  };
+  rt.ai = ai;
+  rt.indexer = new Indexer(rt.repo, ai, signedUrl);
+  rt.vectors = new VectorCache(rt.repo, rt.indexer);
 }
 
 function BrandHeader() {

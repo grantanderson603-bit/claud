@@ -25,6 +25,9 @@ import type {
   Template,
   VersionReason,
   VoiceRecording,
+  Chat,
+  ChatMessage,
+  Chunk,
 } from '../types';
 import {
   EMPTY_DOC,
@@ -205,7 +208,7 @@ export class DexieNotesRepository implements NotesRepository {
 
   async deleteNotesForever(ids: string[]): Promise<void> {
     const d = this.db;
-    await d.transaction('rw', [d.notes, d.note_versions, d.note_collections, d.note_links, d.attachments, d.blobs, d.voice_recordings, d.tombstones, d.outbox], async () => {
+    await d.transaction('rw', [d.notes, d.note_versions, d.note_collections, d.note_links, d.attachments, d.blobs, d.voice_recordings, d.chunks, d.tombstones, d.outbox], async () => {
       for (const id of ids) {
         await d.note_versions.where('note_id').equals(id).delete();
         await d.note_collections.where('note_id').equals(id).delete();
@@ -215,6 +218,7 @@ export class DexieNotesRepository implements NotesRepository {
         await d.blobs.bulkDelete(atts.map((a) => a.id));
         await d.attachments.bulkDelete(atts.map((a) => a.id));
         await d.voice_recordings.where('note_id').equals(id).delete();
+        await d.chunks.where('note_id').equals(id).delete();
         await d.notes.delete(id);
         await this.tombstone('notes', id);
       }
@@ -583,16 +587,18 @@ export class DexieNotesRepository implements NotesRepository {
   async addAttachment(noteId: string, file: Blob, name: string, kind?: AttachmentKind): Promise<Attachment> {
     const ts = nowIso();
     const mime = file.type || guessMime(name);
+    const kindOf = kind ?? kindFromMime(mime);
     const a: Attachment = {
       id: uuid(),
       note_id: noteId,
       owner_id: this.owner,
-      kind: kind ?? kindFromMime(mime),
+      kind: kindOf,
       name,
       storage_path: null,
       mime,
       bytes: file.size,
-      status: 'external',
+      // Images and PDFs get read by the AI in the background (phase 2).
+      status: kindOf === 'image' || kindOf === 'pdf' ? 'processing' : 'external',
       page_count: null,
       extracted_text: null,
       error: null,
@@ -697,6 +703,137 @@ export class DexieNotesRepository implements NotesRepository {
 
   async listVoiceRecordings(noteId: string): Promise<VoiceRecording[]> {
     return this.db.voice_recordings.where('note_id').equals(noteId).toArray();
+  }
+
+  // ───────────────────────────── Attachments (phase 2) ─────────────────────────────
+
+  async updateAttachment(id: string, patch: Partial<Pick<Attachment, 'status' | 'extracted_text' | 'page_count' | 'error'>>): Promise<void> {
+    await this.db.transaction('rw', [this.db.attachments, this.db.outbox], async () => {
+      const a = await this.db.attachments.get(id);
+      if (!a) return;
+      await this.db.attachments.put({ ...a, ...patch, updated_at: nowIso() });
+      await this.queue('attachments', id);
+    });
+  }
+
+  // ───────────────────────────── Chunks (embeddings) ─────────────────────────────
+
+  /**
+   * Replace the chunks for one note (attachmentId null) or one of its files.
+   * Ids are deterministic per slot, so re-embedding updates rows in place and
+   * surplus old slots are soft-deleted (so the deletion syncs too).
+   */
+  async replaceChunks(
+    noteId: string,
+    attachmentId: string | null,
+    chunks: { id: string; ordinal: number; text: string; page: number | null; content_hash: string; embedding: number[] }[],
+  ): Promise<void> {
+    const ts = nowIso();
+    await this.db.transaction('rw', [this.db.chunks, this.db.outbox], async () => {
+      const existing = (await this.db.chunks.where('note_id').equals(noteId).toArray()).filter((c) => (c.attachment_id ?? null) === attachmentId);
+      const keep = new Set(chunks.map((c) => c.id));
+      for (const c of chunks) {
+        const prev = existing.find((e) => e.id === c.id);
+        const row: Chunk = {
+          ...c,
+          note_id: noteId,
+          attachment_id: attachmentId,
+          owner_id: this.owner,
+          created_at: prev?.created_at ?? ts,
+          updated_at: ts,
+          deleted: false,
+        };
+        await this.db.chunks.put(row);
+        await this.queue('chunks', c.id);
+      }
+      for (const old of existing) {
+        if (keep.has(old.id) || old.deleted) continue;
+        await this.db.chunks.put({ ...old, deleted: true, text: '', embedding: [], updated_at: ts });
+        await this.queue('chunks', old.id);
+      }
+    });
+  }
+
+  async liveChunks(): Promise<Chunk[]> {
+    return this.db.chunks.filter((c) => !c.deleted && c.embedding.length > 0).toArray();
+  }
+
+  async chunksForNote(noteId: string): Promise<Chunk[]> {
+    return (await this.db.chunks.where('note_id').equals(noteId).toArray()).filter((c) => !c.deleted);
+  }
+
+  // ───────────────────────────── Chats ─────────────────────────────
+
+  async createChat(model: string, title = ''): Promise<Chat> {
+    const ts = nowIso();
+    const chat: Chat = { id: uuid(), owner_id: this.owner, title, model, created_at: ts, updated_at: ts, deleted: false };
+    await this.db.transaction('rw', [this.db.chats, this.db.outbox], async () => {
+      await this.db.chats.add(chat);
+      await this.queue('chats', chat.id);
+    });
+    return chat;
+  }
+
+  async getChat(id: string): Promise<Chat | undefined> {
+    const c = await this.db.chats.get(id);
+    return c && !c.deleted ? c : undefined;
+  }
+
+  async listChats(): Promise<Chat[]> {
+    const rows = await this.db.chats.filter((c) => !c.deleted).toArray();
+    return rows.sort((a, b) => b.updated_at.localeCompare(a.updated_at));
+  }
+
+  async updateChat(id: string, patch: Partial<Pick<Chat, 'title' | 'model'>>): Promise<void> {
+    await this.db.transaction('rw', [this.db.chats, this.db.outbox], async () => {
+      const c = await this.db.chats.get(id);
+      if (!c) return;
+      await this.db.chats.put({ ...c, ...patch, updated_at: nowIso() });
+      await this.queue('chats', id);
+    });
+  }
+
+  async deleteChat(id: string): Promise<void> {
+    await this.db.transaction('rw', [this.db.chats, this.db.chat_messages, this.db.tombstones, this.db.outbox], async () => {
+      await this.db.chat_messages.where('chat_id').equals(id).delete();
+      await this.db.chats.delete(id);
+      await this.tombstone('chats', id);
+    });
+  }
+
+  async listChatMessages(chatId: string): Promise<ChatMessage[]> {
+    const rows = await this.db.chat_messages.where('chat_id').equals(chatId).toArray();
+    return rows.sort((a, b) => a.created_at.localeCompare(b.created_at));
+  }
+
+  async putChatMessage(msg: Omit<ChatMessage, 'owner_id' | 'created_at' | 'updated_at'> & { created_at?: string }): Promise<ChatMessage> {
+    const ts = nowIso();
+    let out: ChatMessage | undefined;
+    await this.db.transaction('rw', [this.db.chat_messages, this.db.chats, this.db.outbox], async () => {
+      const prev = await this.db.chat_messages.get(msg.id);
+      out = { ...msg, owner_id: this.owner, created_at: prev?.created_at ?? msg.created_at ?? ts, updated_at: ts };
+      await this.db.chat_messages.put(out);
+      await this.queue('chat_messages', msg.id);
+      const chat = await this.db.chats.get(msg.chat_id);
+      if (chat) {
+        await this.db.chats.put({ ...chat, updated_at: ts });
+        await this.queue('chats', chat.id);
+      }
+    });
+    return out!;
+  }
+
+  // ───────────────────────────── "About me" context note ─────────────────────────────
+
+  async getAboutMe(): Promise<Note | undefined> {
+    return this.db.notes.filter((n) => !n.trashed_at && (n.source_meta as { aboutMe?: boolean })?.aboutMe === true).first();
+  }
+
+  async setAboutMe(markdown: string): Promise<Note> {
+    const existing = await this.getAboutMe();
+    const content = fromMarkdown(markdown);
+    if (existing) return this.updateNote(existing.id, { content_json: content });
+    return this.createNote({ title: 'About me', content_json: content, source: 'chat', source_meta: { aboutMe: true }, versionReason: 'edit' });
   }
 
   async pendingChangeCount(): Promise<number> {

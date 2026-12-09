@@ -49,7 +49,7 @@ export class SupabaseSyncAdapter implements SyncAdapter {
   async applyTombstones(tombstones: Tombstone[]): Promise<PushResult> {
     const accepted: string[] = [];
     for (const t of tombstones) {
-      if (t.table_name === 'notes' || t.table_name === 'collections' || t.table_name === 'templates') {
+      if (t.table_name === 'notes' || t.table_name === 'collections' || t.table_name === 'templates' || t.table_name === 'chats') {
         const { error } = await this.sb.from(t.table_name).delete().eq('id', t.row_id);
         if (error) throw new Error(`Sync delete failed: ${error.message}`);
       }

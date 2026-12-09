@@ -9,7 +9,9 @@ export type Dialog =
   | { kind: 'preview'; noteId: string }
   | { kind: 'prompt'; title: string; label: string; placeholder?: string; initial?: string; confirm: string; resolve: (v: string | null) => void }
   | { kind: 'confirm'; title: string; body: string; confirm: string; danger?: boolean; resolve: (ok: boolean) => void }
-  | { kind: 'templatePicker'; resolve: (templateId: string | null) => void };
+  | { kind: 'templatePicker'; resolve: (templateId: string | null) => void }
+  | { kind: 'lightbox'; attachmentId: string; page?: number | null }
+  | { kind: 'attach'; resolve: (picked: { notes: { id: string; title: string }[]; collections: { id: string; name: string }[] } | null) => void };
 
 export interface Toast {
   id: number;
@@ -55,6 +57,7 @@ export function closeDialog(): void {
   if (d?.kind === 'prompt') d.resolve(null);
   if (d?.kind === 'confirm') d.resolve(false);
   if (d?.kind === 'templatePicker') d.resolve(null);
+  if (d?.kind === 'attach') d.resolve(null);
 }
 
 /** Close without resolving (the dialog already resolved itself). */

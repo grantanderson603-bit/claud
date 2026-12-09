@@ -1,88 +1,80 @@
 /**
- * Every AI feature goes through this interface. P1 ships no AI; the app uses
- * `UnconfiguredAiService`, which fails loudly (never fakes output). P2 adds a
- * gateway-backed implementation (Vercel AI Gateway via the `ai` package, called
- * from Next.js route handlers) and tests use a scripted double.
+ * Every AI feature goes through this interface.
+ *  - GatewayAiService (gatewayClient.ts) calls Kept's /api/ai routes, which call
+ *    the Vercel AI Gateway.
+ *  - UnconfiguredAiService is used when the server has no AI_GATEWAY_API_KEY:
+ *    every call fails with a clear setup message. There is never fake output.
+ * Tests replace the HTTP layer (route mocks) rather than this interface, so no
+ * test double ships in production code.
  */
-import type { JSONContent } from '@tiptap/core';
-import type { Collection, Note } from '../types';
+import type {
+  ChatStepRequest, ChatStreamEvent, CleanUpRequest, CleanUpResponse, OrganizeRequest, OrganizeResponse, UnderstandResponse, VoiceRequestMeta,
+  VoiceResponse,
+} from './protocol';
+import { AiError, NOT_CONFIGURED_MESSAGE } from './errors';
 
-export interface ChatMessagePart {
-  type: 'text' | 'tool-call' | 'tool-result' | 'citation';
-  text?: string;
-  data?: unknown;
+export type AiState = 'ready' | 'not-configured' | 'offline' | 'checking';
+
+export interface ChatStepResult {
+  text: string;
+  toolCalls: { toolCallId: string; toolName: string; input: unknown }[];
+  finishReason: string;
 }
 
-export interface ChatTurn {
-  role: 'user' | 'assistant' | 'system';
-  parts: ChatMessagePart[];
-}
-
-export interface ChatRequest {
-  chatId: string;
-  model: string;
-  messages: ChatTurn[];
-  context: { noteIds: string[]; collectionIds: string[] };
-}
-
-export interface AutoOrganizeResult {
-  collectionIds: string[];
-  newCollectionNames: string[];
-}
-
-export interface CleanUpResult {
-  content: JSONContent;
-}
-
-export interface VoiceResult {
-  intent: 'brain-dump' | 'meeting' | 'edit';
-  content: JSONContent;
-  transcript: { speaker: string; start: number; end: number; text: string }[];
-}
-
-export interface RelatedResult {
-  meetingTimeline: Note[];
-  related: Note[];
-  collections: Collection[];
+export interface UnderstandInput {
+  name: string;
+  mime: string;
+  /** Small files are uploaded directly… */
+  blob?: Blob;
+  /** …large ones are fetched by the server from a short-lived signed Storage URL. */
+  url?: string;
 }
 
 export interface AiService {
+  readonly state: AiState;
   readonly available: boolean;
-  /** Streams assistant parts for a chat turn (P2). */
-  chat(req: ChatRequest, signal?: AbortSignal): AsyncIterable<ChatMessagePart>;
-  autoOrganize(noteIds: string[]): Promise<AutoOrganizeResult[]>;
-  cleanUp(note: Note, instructions?: string, previous?: JSONContent): Promise<CleanUpResult>;
-  transcribeAndApply(audio: Blob, note: Note | null, instructions?: string): Promise<VoiceResult>;
-  headsUp(note: Note): Promise<RelatedResult>;
-  embed(texts: string[]): Promise<number[][]>;
+  /** Why AI is unavailable, in plain words (null when ready). */
+  readonly message: string | null;
+  /** One model step of a chat turn; streams text through onEvent. Tools run in the browser. */
+  chatStep(req: ChatStepRequest, onEvent: (e: ChatStreamEvent) => void, signal?: AbortSignal): Promise<ChatStepResult>;
+  embed(texts: string[], signal?: AbortSignal): Promise<number[][]>;
+  cleanUp(req: CleanUpRequest): Promise<CleanUpResponse>;
+  autoOrganize(req: OrganizeRequest): Promise<OrganizeResponse>;
+  voice(audio: Blob | null, meta: VoiceRequestMeta): Promise<VoiceResponse>;
+  understand(input: UnderstandInput): Promise<UnderstandResponse>;
 }
 
-export class AiNotConfiguredError extends Error {
-  constructor(feature: string) {
-    super(`${feature} needs AI, which arrives in phase 2. Set AI_GATEWAY_API_KEY when it ships.`);
+export { AiError };
+
+/** Kept-specific alias kept for older imports. */
+export class AiNotConfiguredError extends AiError {
+  constructor(feature = 'AI') {
+    super('not-configured', `${feature}: ${NOT_CONFIGURED_MESSAGE}`);
     this.name = 'AiNotConfiguredError';
   }
 }
 
-/** The P1 implementation: every call throws a clear, user-visible error. */
+/** Used when the server has no AI_GATEWAY_API_KEY: every call fails loudly. */
 export class UnconfiguredAiService implements AiService {
+  readonly state: AiState = 'not-configured';
   readonly available = false;
-  async *chat(): AsyncIterable<ChatMessagePart> {
+  readonly message = NOT_CONFIGURED_MESSAGE;
+  async chatStep(): Promise<ChatStepResult> {
     throw new AiNotConfiguredError('Chat');
-  }
-  async autoOrganize(): Promise<AutoOrganizeResult[]> {
-    throw new AiNotConfiguredError('Auto-organize');
-  }
-  async cleanUp(): Promise<CleanUpResult> {
-    throw new AiNotConfiguredError('Clean Up');
-  }
-  async transcribeAndApply(): Promise<VoiceResult> {
-    throw new AiNotConfiguredError('Voice Mode');
-  }
-  async headsUp(): Promise<RelatedResult> {
-    throw new AiNotConfiguredError('Heads Up');
   }
   async embed(): Promise<number[][]> {
     throw new AiNotConfiguredError('Deep Search');
+  }
+  async cleanUp(): Promise<CleanUpResponse> {
+    throw new AiNotConfiguredError('Clean Up');
+  }
+  async autoOrganize(): Promise<OrganizeResponse> {
+    throw new AiNotConfiguredError('Auto-organize');
+  }
+  async voice(): Promise<VoiceResponse> {
+    throw new AiNotConfiguredError('Voice Mode');
+  }
+  async understand(): Promise<UnderstandResponse> {
+    throw new AiNotConfiguredError('PDF & image understanding');
   }
 }

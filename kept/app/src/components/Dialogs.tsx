@@ -56,6 +56,10 @@ function DialogSwitch({ dialog }: { dialog: Dialog }) {
       return <ConfirmDialog d={dialog} />;
     case 'templatePicker':
       return <TemplatePicker d={dialog} />;
+    case 'lightbox':
+      return <Lightbox attachmentId={dialog.attachmentId} page={dialog.page ?? null} />;
+    case 'attach':
+      return <AttachPicker d={dialog} />;
   }
 }
 
@@ -457,6 +461,120 @@ function TemplatePicker({ d }: { d: Extract<Dialog, { kind: 'templatePicker' }> 
           </button>
         ))}
         {!list.length && <p className="muted small pad">No templates match.</p>}
+      </div>
+    </Modal>
+  );
+}
+
+// ───────────────────────────── Lightbox (images & PDFs) ─────────────────────────────
+
+function Lightbox({ attachmentId, page }: { attachmentId: string; page: number | null }) {
+  const att = useLiveMaybe((r) => r.getAttachment(attachmentId), [attachmentId]);
+  const [url, setUrl] = useState<string | null>(null);
+  const [missing, setMissing] = useState(false);
+  useEffect(() => {
+    let alive = true;
+    void import('./editor/nodeViews').then(({ attachmentUrl }) =>
+      attachmentUrl(attachmentId).then((u) => {
+        if (!alive) return;
+        if (u) setUrl(u);
+        else setMissing(true);
+      }),
+    );
+    return () => {
+      alive = false;
+    };
+  }, [attachmentId]);
+  const isPdf = att?.kind === 'pdf';
+  return (
+    <Modal label="File" className="lightbox">
+      <header className="modal-head">
+        <h2>
+          {att?.name ?? 'File'}
+          {page ? <span className="muted small"> · page {page}</span> : null}
+        </h2>
+        {att && (
+          <button
+            type="button"
+            className="btn small"
+            onClick={() => {
+              dismissDialog();
+              openView({ kind: 'note', id: att.note_id });
+            }}
+          >
+            Open note
+          </button>
+        )}
+        <button type="button" className="icon-btn" aria-label="Close" onClick={closeDialog}>
+          <IconX />
+        </button>
+      </header>
+      <div className="lightbox-body" data-testid="lightbox">
+        {missing ? (
+          <p className="muted pad">This file isn’t available on this device yet.</p>
+        ) : !url ? (
+          <div className="view-loading" aria-busy="true" />
+        ) : isPdf ? (
+          <iframe title={att?.name ?? 'PDF'} src={`${url}#page=${page ?? 1}`} className="lightbox-pdf" />
+        ) : (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={url} alt={att?.name ?? ''} className="lightbox-img" />
+        )}
+      </div>
+    </Modal>
+  );
+}
+
+// ───────────────────────────── Chat: attach notes / collections ─────────────────────────────
+
+function AttachPicker({ d }: { d: Extract<Dialog, { kind: 'attach' }> }) {
+  const [q, setQ] = useState('');
+  const notes = useLive((r) => r.searchTitles(q, 8), [q], []);
+  const cols = useLive((r) => r.listCollections('title'), [], []);
+  const [picked, setPicked] = useState<{ notes: { id: string; title: string }[]; collections: { id: string; name: string }[] }>({ notes: [], collections: [] });
+  const matchingCols = cols.filter((c) => c.name.toLowerCase().includes(q.toLowerCase())).slice(0, 6);
+  const has = (kind: 'notes' | 'collections', id: string) => (picked[kind] as { id: string }[]).some((x) => x.id === id);
+  const toggleNote = (id: string, title: string) =>
+    setPicked((p) => ({ ...p, notes: has('notes', id) ? p.notes.filter((n) => n.id !== id) : [...p.notes, { id, title }] }));
+  const toggleCol = (id: string, name: string) =>
+    setPicked((p) => ({ ...p, collections: has('collections', id) ? p.collections.filter((c) => c.id !== id) : [...p.collections, { id, name }] }));
+  return (
+    <Modal label="Add context" className="palette">
+      <div className="search-input">
+        <IconPlus />
+        <input autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder="Find notes or collections to add to the chat" aria-label="Find notes or collections" />
+      </div>
+      <div className="palette-results" data-testid="attach-picker">
+        {notes.length > 0 && <div className="suggest-group">Notes</div>}
+        {notes.map((n) => (
+          <button key={n.id} type="button" className="suggest-item" onClick={() => toggleNote(n.id, n.title || 'Untitled')}>
+            <span className={`box ${has('notes', n.id) ? 'on' : 'off'}`}>{has('notes', n.id) ? <IconCheck size={12} /> : ''}</span>
+            <span className="suggest-label">{n.title || 'Untitled'}</span>
+          </button>
+        ))}
+        {matchingCols.length > 0 && <div className="suggest-group">Collections</div>}
+        {matchingCols.map((c) => (
+          <button key={c.id} type="button" className="suggest-item" onClick={() => toggleCol(c.id, c.name)}>
+            <span className={`box ${has('collections', c.id) ? 'on' : 'off'}`}>{has('collections', c.id) ? <IconCheck size={12} /> : ''}</span>
+            <span className="suggest-label">#{c.name}</span>
+          </button>
+        ))}
+      </div>
+      <div className="modal-foot">
+        <button type="button" className="btn ghost" onClick={closeDialog}>
+          Cancel
+        </button>
+        <button
+          type="button"
+          className="btn primary"
+          data-testid="attach-done"
+          onClick={() => {
+            dismissDialog();
+            d.resolve(picked);
+          }}
+        >
+          Add {picked.notes.length + picked.collections.length || ''}
+        </button>
       </div>
     </Modal>
   );

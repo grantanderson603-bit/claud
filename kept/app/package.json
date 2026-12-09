@@ -4,14 +4,16 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "next dev",
+    "dev": "NODE_USE_ENV_PROXY=1 next dev",
     "build": "next build",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "serve": "node scripts/serve-static.mjs out 3210",
-    "icons": "node scripts/make-icons.mjs"
+    "serve": "NODE_USE_ENV_PROXY=1 next start -p ${PORT:-3210}",
+    "icons": "node scripts/make-icons.mjs",
+    "start": "NODE_USE_ENV_PROXY=1 next start -p ${PORT:-3210}",
+    "test:ai-live": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 vitest run --config vitest.live.config.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",

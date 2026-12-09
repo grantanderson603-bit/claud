@@ -10,6 +10,7 @@ import { DexieNotesRepository, keyOf, nowIso } from '../repo/dexieRepository';
 import { uuid } from '../repo/db';
 import type { Attachment, Note, NoteVersion, OutboxEntry, SyncTable, Tombstone } from '../types';
 import { SYNC_TABLES, type Row, type SyncAdapter } from './SyncAdapter';
+import { parseEmbedding } from '../ai/vector';
 
 export type SyncState = 'local-only' | 'offline' | 'syncing' | 'up-to-date' | 'waiting' | 'error';
 
@@ -254,7 +255,12 @@ export class SyncEngine {
         }
       }
       if (pending) await db.outbox.where('[table+key]').equals([table, key]).delete();
-      const next: Row = table === 'attachments' ? { ...remote, uploaded: true } : remote;
+      const next: Row =
+        table === 'attachments'
+          ? { ...remote, uploaded: true }
+          : table === 'chunks'
+            ? { ...remote, embedding: parseEmbedding(remote.embedding) }
+            : remote;
       await t.put(next);
     });
   }
@@ -262,8 +268,9 @@ export class SyncEngine {
   private async applyTombstoneLocally(t: Tombstone): Promise<void> {
     const d = this.repo.db;
     const id = t.row_id;
-    await d.transaction('rw', [d.notes, d.note_versions, d.note_collections, d.note_links, d.attachments, d.blobs, d.voice_recordings, d.collections, d.templates, d.outbox], async () => {
+    await d.transaction('rw', [d.notes, d.note_versions, d.note_collections, d.note_links, d.attachments, d.blobs, d.voice_recordings, d.collections, d.templates, d.chats, d.chat_messages, d.chunks, d.outbox], async () => {
       if (t.table_name === 'notes') {
+        await d.chunks.where('note_id').equals(id).delete();
         await d.note_versions.where('note_id').equals(id).delete();
         await d.note_collections.where('note_id').equals(id).delete();
         await d.note_links.where('from_note').equals(id).delete();
@@ -278,6 +285,9 @@ export class SyncEngine {
         await d.collections.delete(id);
       } else if (t.table_name === 'templates') {
         await d.templates.delete(id);
+      } else if (t.table_name === 'chats') {
+        await d.chat_messages.where('chat_id').equals(id).delete();
+        await d.chats.delete(id);
       }
       await d.outbox.where('[table+key]').equals([t.table_name, id]).delete();
     });
