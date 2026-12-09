@@ -190,9 +190,11 @@ function OrganizeDialog({ noteIds }: { noteIds: string[] }) {
     const row = rows[i];
     if (!row) return;
     if (row.kind === 'new') {
-      const c = await repo.createCollection(q.trim());
+      const name = q.trim();
+      const c = (await repo.findCollectionByName(name)) ?? (await repo.createCollection(name));
       await repo.addToCollection(noteIds, c.id);
-      setQ('');
+      // Only clear the box if the user hasn't typed something new meanwhile.
+      setQ((cur) => (cur.trim() === name ? '' : cur));
       return;
     }
     const all = (membership[row.c.id] ?? 0) === noteIds.length;

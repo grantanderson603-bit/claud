@@ -10,6 +10,8 @@ function clean(table: SyncTable, row: Row): Row {
   const out: Row = { ...row };
   for (const c of LOCAL_ONLY_COLUMNS[table] ?? []) delete out[c];
   for (const c of SERVER_ONLY_COLUMNS) delete out[c];
+  // pgvector can't store an empty vector: soft-deleted chunks carry null.
+  if (table === 'chunks' && Array.isArray(out.embedding) && out.embedding.length === 0) out.embedding = null;
   return out;
 }
 

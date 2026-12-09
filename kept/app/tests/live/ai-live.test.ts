@@ -139,10 +139,13 @@ describe('AI Gateway (live, free-tier models)', () => {
 
   it('Voice Mode transcribes a recording and writes the note', async () => {
     const res = await ai.voice(new Blob([fixture('voice-memo.mp3')], { type: 'audio/mpeg' }), { mode: 'new', note: null });
-    const transcript = res.transcript.map((s) => s.text).join(' ').toLowerCase();
-    expect(transcript).toContain('oat milk');
-    expect(transcript).toContain('dentist');
-    expect(res.markdown.toLowerCase()).toContain('dentist');
+    // Speech recognition may write "oat milk", "oat-milk" or "oatmilk" — compare without punctuation/spaces.
+    const flat = (s: string) => s.toLowerCase().replace(/[^a-z]/g, '');
+    const transcript = res.transcript.map((s) => s.text).join(' ');
+    const said = `transcript: ${JSON.stringify(res.transcript)} | note: ${res.markdown}`;
+    expect(flat(transcript), said).toContain('oatmilk');
+    expect(flat(transcript), said).toContain('dentist');
+    expect(flat(res.markdown), said).toContain('dentist');
     expect(['brain-dump', 'meeting', 'edit']).toContain(res.intent);
   });
 });

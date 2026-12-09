@@ -1,0 +1,14 @@
+{
+  "id": "unk_b5dc1050b8c44361",
+  "revision": 1,
+  "question": "Does syncing embeddings (chunks) and chat history to the owner's real Supabase project work end to end (pgvector arrays over REST, new RLS policies)?",
+  "severity": "medium",
+  "domain": "sync",
+  "status": "open",
+  "probes": [
+    "Owner runs supabase/migrations/0002_ai.sql in the SQL Editor (read-only check showed 0001 is applied, 0002 is not)",
+    "Sign in with the magic link, add a note, confirm rows appear in chunks/chats in Supabase"
+  ],
+  "evidence_for": [],
+  "evidence_against": []
+}

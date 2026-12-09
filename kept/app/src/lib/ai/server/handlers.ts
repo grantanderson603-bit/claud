@@ -3,7 +3,7 @@
  * test suite calls them directly. All model calls go through the Vercel AI
  * Gateway using plain "provider/model" strings.
  */
-import { embedMany, generateText, jsonSchema, Output, streamText, type ModelMessage, type Tool } from 'ai';
+import { embedMany, generateText, jsonSchema, NoObjectGeneratedError, Output, streamText, type ModelMessage, type Tool } from 'ai';
 import { EMBEDDING_DIMENSIONS, LIMITS, MODELS, chatModel } from '../config';
 import { AiError, NOT_CONFIGURED_MESSAGE, classifyGatewayError } from '../errors';
 import { chatInstructions, cleanUpPrompt, organizePrompt, understandPrompt, voicePrompt } from '../prompts';
@@ -25,6 +25,28 @@ export function aiStatus(): StatusResponse {
 
 export function requireConfigured(): void {
   if (!process.env.AI_GATEWAY_API_KEY) throw new AiError('not-configured', NOT_CONFIGURED_MESSAGE);
+}
+
+/**
+ * Structured output, leniently: the schema guides the model, but if its JSON
+ * doesn't match exactly (a missing field, an extra word around it) we still
+ * parse what it wrote and let the normalizers fill gaps — rather than failing.
+ */
+async function lenientObject<T>(run: () => Promise<T>): Promise<unknown> {
+  try {
+    return await run();
+  } catch (e) {
+    if (!NoObjectGeneratedError.isInstance(e) || !e.text) throw e;
+    const raw = e.text.replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '');
+    const start = raw.indexOf('{');
+    const end = raw.lastIndexOf('}');
+    if (start < 0 || end <= start) throw e;
+    try {
+      return JSON.parse(raw.slice(start, end + 1));
+    } catch {
+      throw e;
+    }
+  }
 }
 
 async function guard<T>(fn: () => Promise<T>): Promise<T> {
@@ -103,7 +125,7 @@ export async function cleanUp(req: CleanUpRequest): Promise<CleanUpResponse> {
   if (!req.markdown.trim()) throw new AiError('bad-request', 'Clean Up needs a note with some content.');
   return guard(async () => {
     const { instructions, prompt } = cleanUpPrompt(req);
-    const { text } = await generateText({ model: MODELS.text, instructions, prompt, maxRetries: 1, temperature: 0.2 });
+    const { text } = await generateText({ model: MODELS.text, instructions, prompt, maxRetries: 2, temperature: 0.2 });
     return { markdown: parseCleanUp(text, req.title) };
   });
 }
@@ -129,7 +151,9 @@ export async function organize(req: OrganizeRequest): Promise<OrganizeResponse> 
   if (!req.notes.length) return { assignments: [] };
   return guard(async () => {
     const { instructions, prompt } = organizePrompt(req);
-    const { output } = await generateText({ model: MODELS.text, instructions, prompt, output: Output.object({ schema: organizeSchema }), maxRetries: 1, temperature: 0 });
+    const output = await lenientObject(
+      async () => (await generateText({ model: MODELS.text, instructions, prompt, output: Output.object({ schema: organizeSchema }), maxRetries: 2, temperature: 0 })).output,
+    );
     return { assignments: normalizeAssignments(output, req.notes) };
   });
 }
@@ -160,14 +184,19 @@ export async function voice(audio: { data: Uint8Array; mediaType: string } | nul
     const { instructions, prompt } = voicePrompt(meta, !!audio);
     const content: Exclude<ModelMessage['content'], string> = [{ type: 'text', text: prompt }];
     if (audio) (content as unknown[]).push({ type: 'file', mediaType: audio.mediaType.split(';')[0] || 'audio/webm', data: audio.data });
-    const { output } = await generateText({
-      model: MODELS.audio,
-      instructions,
-      messages: [{ role: 'user', content } as ModelMessage],
-      output: Output.object({ schema: voiceSchema }),
-      maxRetries: 1,
-      temperature: 0.2,
-    });
+    const output = await lenientObject(
+      async () =>
+        (
+          await generateText({
+            model: MODELS.audio,
+            instructions,
+            messages: [{ role: 'user', content } as ModelMessage],
+            output: Output.object({ schema: voiceSchema }),
+            maxRetries: 2,
+            temperature: 0.2,
+          })
+        ).output,
+    );
     return normalizeVoice(output, meta.note?.title ?? '', audio ? undefined : meta.transcript);
   });
 }
@@ -189,7 +218,7 @@ export async function understand(file: { data: Uint8Array | URL; mediaType: stri
           ],
         } as ModelMessage,
       ],
-      maxRetries: 1,
+      maxRetries: 2,
       temperature: 0,
     });
     return parseUnderstanding(kind, text);
