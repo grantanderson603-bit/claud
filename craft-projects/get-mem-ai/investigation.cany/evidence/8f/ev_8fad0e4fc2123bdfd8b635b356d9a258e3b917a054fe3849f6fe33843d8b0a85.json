@@ -1,0 +1,647 @@
+{
+  "id": "ev_8fad0e4fc2123bdfd8b635b356d9a258e3b917a054fe3849f6fe33843d8b0a85",
+  "subject": {
+    "kind": "website",
+    "name": "https://get.mem.ai/product/agent"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": true,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 24,
+      "images": 3,
+      "links": 70,
+      "outline": 152
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 18,
+          "value": "#f1e7d3"
+        },
+        {
+          "count": 13,
+          "value": "#ff5c45"
+        },
+        {
+          "count": 10,
+          "value": "#100f31"
+        },
+        {
+          "count": 9,
+          "value": "#ffffff"
+        },
+        {
+          "count": 7,
+          "value": "#f6f6f6"
+        },
+        {
+          "count": 5,
+          "value": "#fcf8f1"
+        },
+        {
+          "count": 5,
+          "value": "#ffffff1f"
+        },
+        {
+          "count": 4,
+          "value": "#6792ff29"
+        },
+        {
+          "count": 3,
+          "value": "#23b688"
+        },
+        {
+          "count": 3,
+          "value": "#bdbdbd"
+        },
+        {
+          "count": 3,
+          "value": "#6792ff"
+        },
+        {
+          "count": 3,
+          "value": "#f6f8ff"
+        },
+        {
+          "count": 2,
+          "value": "#ffffff0a"
+        },
+        {
+          "count": 2,
+          "value": "#ffffff59"
+        },
+        {
+          "count": 2,
+          "value": "#ffffff14"
+        },
+        {
+          "count": 1,
+          "value": "#3d69d9"
+        }
+      ],
+      "css_variables": {
+        "--breakpoint-desktop-canvas": "1200px",
+        "--breakpoint-desktop-min": "1200px",
+        "--breakpoint-mobile-max": "799px",
+        "--breakpoint-phone-canvas": "390px",
+        "--breakpoint-tablet-canvas": "810px",
+        "--breakpoint-tablet-max": "1199px",
+        "--breakpoint-tablet-min": "800px",
+        "--color-blue": "#6792ff",
+        "--color-blue-deep": "#3d69d9",
+        "--color-coral": "#ff5c45",
+        "--color-coral-soft": "#ffe8e6",
+        "--color-cream": "#fcf8f1",
+        "--color-cream-deep": "#f9f1e4",
+        "--color-ink-soft": "#100f311f",
+        "--color-lavender": "#f4edfd",
+        "--color-line": "#d6d5e6",
+        "--color-muted": "#707070",
+        "--color-navy": "#100f31",
+        "--color-navy-muted": "#707070",
+        "--color-sand": "#f1e7d3",
+        "--color-sand-deep": "#e8dcc4",
+        "--color-white": "#fff",
+        "--container": "1320px",
+        "--container-narrow": "900px",
+        "--font-display": "\"Ritual VF Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+        "--font-mono": "\"Fragment Mono\", \"SFMono-Regular\", Consolas, monospace",
+        "--font-sans": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "--radius-lg": "28px",
+        "--radius-md": "16px",
+        "--radius-pill": "999px",
+        "--radius-sm": "10px",
+        "--radius-xl": "40px",
+        "--shadow-card": "0 16px 48px #100f311a",
+        "--shadow-soft": "0 24px 80px #100f311f",
+        "--space-1": ".25rem",
+        "--space-10": "2.5rem",
+        "--space-12": "3rem",
+        "--space-14": "3.5rem",
+        "--space-16": "4rem",
+        "--space-2": ".5rem",
+        "--space-20": "5rem",
+        "--space-24": "6rem",
+        "--space-28": "7rem",
+        "--space-3": ".75rem",
+        "--space-4": "1rem",
+        "--space-5": "1.25rem",
+        "--space-6": "1.5rem",
+        "--space-8": "2rem",
+        "--tracking-display-tight": "-.04em"
+      },
+      "font_faces": [
+        {
+          "family": "Ritual VF Variable",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Inter",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "900"
+        },
+        {
+          "family": "Lato",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Lato",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Lato",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "900"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 35,
+          "value": "14.5px"
+        },
+        {
+          "count": 33,
+          "value": "16px"
+        },
+        {
+          "count": 23,
+          "value": "13px"
+        },
+        {
+          "count": 13,
+          "value": "15px"
+        },
+        {
+          "count": 12,
+          "value": "18px"
+        },
+        {
+          "count": 10,
+          "value": "13.5px"
+        },
+        {
+          "count": 9,
+          "value": "72px"
+        },
+        {
+          "count": 9,
+          "value": "11.5px"
+        },
+        {
+          "count": 9,
+          "value": "15.5px"
+        },
+        {
+          "count": 5,
+          "value": "9.5px"
+        },
+        {
+          "count": 5,
+          "value": "16.5px"
+        },
+        {
+          "count": 5,
+          "value": "23px"
+        },
+        {
+          "count": 4,
+          "value": "19px"
+        },
+        {
+          "count": 4,
+          "value": "56px"
+        },
+        {
+          "count": 4,
+          "value": "11px"
+        },
+        {
+          "count": 4,
+          "value": "14px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 139,
+          "value": "400"
+        },
+        {
+          "count": 35,
+          "value": "700"
+        },
+        {
+          "count": 19,
+          "value": "900"
+        },
+        {
+          "count": 12,
+          "value": "600"
+        },
+        {
+          "count": 1,
+          "value": "500"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 139,
+          "value": "\"Ritual VF Variable\", Inter, ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "count": 62,
+          "value": "Lato, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+        },
+        {
+          "count": 4,
+          "value": "ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, monospace"
+        },
+        {
+          "count": 1,
+          "value": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 8,
+          "value": "1440px"
+        },
+        {
+          "count": 4,
+          "value": "460px"
+        },
+        {
+          "count": 3,
+          "value": "520px"
+        },
+        {
+          "count": 3,
+          "value": "820px"
+        },
+        {
+          "count": 2,
+          "value": "760px"
+        },
+        {
+          "count": 2,
+          "value": "420px"
+        },
+        {
+          "count": 1,
+          "value": "560px"
+        },
+        {
+          "count": 1,
+          "value": "430px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 22,
+          "value": "999px"
+        },
+        {
+          "count": 17,
+          "value": "8px"
+        },
+        {
+          "count": 7,
+          "value": "9px"
+        },
+        {
+          "count": 5,
+          "value": "3px"
+        },
+        {
+          "count": 4,
+          "value": "10px"
+        },
+        {
+          "count": 4,
+          "value": "14px"
+        },
+        {
+          "count": 3,
+          "value": "13px"
+        },
+        {
+          "count": 3,
+          "value": "6px"
+        },
+        {
+          "count": 3,
+          "value": "11px"
+        },
+        {
+          "count": 3,
+          "value": "24px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 12,
+          "value": "rgba(16, 15, 49, 0.06) 0px 0px 0px 1px inset"
+        },
+        {
+          "count": 1,
+          "value": "rgba(16, 15, 49, 0.45) 0px 40px 80px -40px, rgba(16, 15, 49, 0.18) 0px 8px 24px -12px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(103, 146, 255, 0.18) 0px 0px 0px 4px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(35, 182, 136, 0.16) 0px 0px 0px 4px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(17, 17, 26, 0.06) 0px 1px 2px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(17, 17, 26, 0.18) 0px 20px 40px -16px, rgba(17, 17, 26, 0.04) 0px 4px 10px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 78,
+          "value": "8px"
+        },
+        {
+          "count": 39,
+          "value": "10px"
+        },
+        {
+          "count": 34,
+          "value": "16px"
+        },
+        {
+          "count": 34,
+          "value": "5px"
+        },
+        {
+          "count": 29,
+          "value": "22px"
+        },
+        {
+          "count": 26,
+          "value": "18px"
+        },
+        {
+          "count": 24,
+          "value": "2px"
+        },
+        {
+          "count": 23,
+          "value": "64px"
+        },
+        {
+          "count": 21,
+          "value": "1px"
+        },
+        {
+          "count": 20,
+          "value": "12px"
+        },
+        {
+          "count": 19,
+          "value": "11px"
+        },
+        {
+          "count": 18,
+          "value": "4px"
+        },
+        {
+          "count": 18,
+          "value": "6px"
+        },
+        {
+          "count": 18,
+          "value": "14px"
+        },
+        {
+          "count": 17,
+          "value": "24px"
+        },
+        {
+          "count": 11,
+          "value": "13px"
+        },
+        {
+          "count": 10,
+          "value": "28px"
+        },
+        {
+          "count": 10,
+          "value": "9px"
+        },
+        {
+          "count": 9,
+          "value": "7px"
+        },
+        {
+          "count": 8,
+          "value": "104px"
+        },
+        {
+          "count": 7,
+          "value": "20px"
+        },
+        {
+          "count": 7,
+          "value": "56px"
+        },
+        {
+          "count": 6,
+          "value": "26px"
+        },
+        {
+          "count": 5,
+          "value": "44px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 48,
+          "value": "#ffffff"
+        },
+        {
+          "count": 47,
+          "value": "#100f31"
+        },
+        {
+          "count": 26,
+          "value": "#7a7a7a"
+        },
+        {
+          "count": 17,
+          "value": "#595959"
+        },
+        {
+          "count": 8,
+          "value": "#ffffff8c"
+        },
+        {
+          "count": 7,
+          "value": "#ffffffeb"
+        },
+        {
+          "count": 6,
+          "value": "#ffffff99"
+        },
+        {
+          "count": 6,
+          "value": "#ffffffd1"
+        },
+        {
+          "count": 4,
+          "value": "#f6f6f6"
+        },
+        {
+          "count": 4,
+          "value": "#bdbdbd"
+        },
+        {
+          "count": 4,
+          "value": "#3d69d9"
+        },
+        {
+          "count": 3,
+          "value": "#1d1c1d"
+        },
+        {
+          "count": 3,
+          "value": "#ffffffb8"
+        },
+        {
+          "count": 3,
+          "value": "#ffffff80"
+        },
+        {
+          "count": 3,
+          "value": "#ffffffb3"
+        },
+        {
+          "count": 3,
+          "value": "#9c9c9c"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "/home/user/claud/craft-projects/get-mem-ai/capture/routes/product-agent",
+    "own_browser": false,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 9099,
+        "noise_file": "noise-1440.png",
+        "noise_tiles": 1260,
+        "sha256": "752a52da169a90f59ca71a69c32afcb1ae03687b2f9479265e89af6f7c6f7447",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 11097,
+        "noise_file": "noise-768.png",
+        "noise_tiles": 161,
+        "sha256": "5ed4b9ec9b101b2197968731463e00aeba71cda4c031589bb247b6c302897219",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": true,
+        "file": "screenshot-390.png",
+        "height": 12000,
+        "noise_tiles": 0,
+        "sha256": "77489163d1fd037d66ccd747ad59a67a5b1442dc1a4ac8b18cf060b8884b0c31",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Mem Agent | AI that keeps track and follows up",
+    "url": "https://get.mem.ai/product/agent"
+  },
+  "summary": "Captured https://get.mem.ai/product/agent: 3 screenshot(s), 152 outline items, 24 headings, 3 images, 70 links, 0 forms → /home/user/claud/craft-projects/get-mem-ai/capture/routes/product-agent.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://get.mem.ai/product/agent"
+    },
+    {
+      "kind": "path",
+      "value": "/home/user/claud/craft-projects/get-mem-ai/capture/routes/product-agent"
+    }
+  ],
+  "links": []
+}

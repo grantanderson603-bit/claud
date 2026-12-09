@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+agent-session.jsonl
+*.lock
+.env
+.env.local
+test-results/
+playwright-report/
+feed.json
+usage.json
+inbox/
+investigation.cany/journal/

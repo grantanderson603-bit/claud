@@ -1,0 +1,15 @@
+{
+  "name": "recall-site",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "astro build"
+  },
+  "dependencies": {
+    "astro": "^5.14.0",
+    "@fontsource/inter": "^5.2.0",
+    "@fontsource/lato": "^5.2.0",
+    "@fontsource-variable/instrument-sans": "^5.2.0"
+  }
+}

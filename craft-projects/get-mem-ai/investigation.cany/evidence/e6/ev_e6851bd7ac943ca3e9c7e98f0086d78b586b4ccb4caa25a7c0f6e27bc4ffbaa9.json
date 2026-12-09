@@ -1,0 +1,2797 @@
+{
+  "id": "ev_e6851bd7ac943ca3e9c7e98f0086d78b586b4ccb4caa25a7c0f6e27bc4ffbaa9",
+  "subject": {
+    "kind": "website",
+    "name": "https://get.mem.ai/"
+  },
+  "operation": "web_page_js_analyze",
+  "params": {
+    "endpoint": "http://127.0.0.1:46805",
+    "limit": 500,
+    "load_source_maps": true,
+    "offset": 0
+  },
+  "result": {
+    "api_operations": [],
+    "app_kind": "unknown",
+    "bundlers": [],
+    "dialogs": [],
+    "edges": [
+      {
+        "from": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document:click",
+        "kind": "handled-by",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1"
+      },
+      {
+        "from": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document:visibilitychange",
+        "kind": "handled-by",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#T@1"
+      },
+      {
+        "from": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#i:click",
+        "kind": "handled-by",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#o@1"
+      },
+      {
+        "from": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#window:focus",
+        "kind": "handled-by",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#B@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#M@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#B@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#R@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#B@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#z@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#C@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#C@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#te@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#E@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#S@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#E@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#E@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#x@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#G@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#M@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#I@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#F@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#I@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#M@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#J@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#A@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#B@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#G@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#I@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#L@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#M@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#U@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#W@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#z@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#N@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#M@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#N@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#j@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#P@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#M@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#P@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#N@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#P@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#j@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#S@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#S@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#m@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#S@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#y@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Se@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#be@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Se@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ve@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Se@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#xe@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Se@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ye@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#T@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#U@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#H@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#U@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#R@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#U@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#V@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#W@1",
+        "kind": "uses",
+        "to": "effect:crypto.randomUUID"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Y@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#I@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Y@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#L@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Y@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#M@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1",
+        "kind": "listens",
+        "to": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document:visibilitychange"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1",
+        "kind": "listens",
+        "to": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#i:click"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1",
+        "kind": "listens",
+        "to": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#window:focus"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ee@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#f@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#o@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#p@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ce@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#c@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#d@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#u@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#R@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#X@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Y@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ae@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ce@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ie@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#le@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#oe@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#q@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#se@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ee@1",
+        "kind": "uses",
+        "to": "storage:localStorage.setItem mem.desktop-attribution-handoff.pending-journey-id"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#g@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#h@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ie@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#X@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#m@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#p@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#m@1",
+        "kind": "uses",
+        "to": "storage:localStorage.removeItem mem.desktop-attribution-handoff.pending-journey-id"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#o@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#g@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#oe@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#X@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#p@1",
+        "kind": "uses",
+        "to": "storage:localStorage.getItem mem.desktop-attribution-handoff.pending-journey-id"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#re@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#F@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#re@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#P@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#se@1",
+        "kind": "uses",
+        "to": "effect:crypto.randomUUID"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ue@1",
+        "kind": "listens",
+        "to": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document:click"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ue@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#J@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ue@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ue@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#q@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ue@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#re@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#v@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#_@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ve@1",
+        "kind": "mentions",
+        "to": "endpoint:https://get.mem.ai"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#C@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#S@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#v@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#x@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#xe@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Q@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#xe@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Z@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#y@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#d@1"
+      },
+      {
+        "from": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#z@1",
+        "kind": "calls",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#M@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "mentions",
+        "to": "endpoint:http://127.0.0.1:24071/marketing-attribution"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "mentions",
+        "to": "endpoint:http://127.0.0.1:3367/marketing-attribution"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "mentions",
+        "to": "endpoint:https://mem.ai/login"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#A@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#B@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#C@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#E@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#F@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#G@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#H@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#I@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#J@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#L@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#M@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#N@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#P@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Q@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#R@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#S@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Se@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#T@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#U@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#V@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#W@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#X@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Y@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Z@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#_@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ae@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#be@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#c@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ce@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#d@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ee@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#f@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#g@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#getAttribution@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#h@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ie@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#j@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#le@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#m@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#navigate@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#o@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#oe@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#p@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#q@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#re@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#se@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#te@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#u@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ue@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#v@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ve@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#x@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#xe@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#y@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ye@1"
+      },
+      {
+        "from": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "defines",
+        "to": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#z@1"
+      }
+    ],
+    "effects": [
+      {
+        "api": "crypto.randomUUID",
+        "arg": null,
+        "function": "W",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "api": "crypto.randomUUID",
+        "arg": null,
+        "function": "se",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      }
+    ],
+    "endpoints": [
+      {
+        "api": "literal",
+        "function": null,
+        "line": 1,
+        "literal": true,
+        "method": null,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown",
+        "url": "http://127.0.0.1:3367/marketing-attribution"
+      },
+      {
+        "api": "literal",
+        "function": null,
+        "line": 1,
+        "literal": true,
+        "method": null,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown",
+        "url": "http://127.0.0.1:24071/marketing-attribution"
+      },
+      {
+        "api": "literal",
+        "function": null,
+        "line": 1,
+        "literal": true,
+        "method": null,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown",
+        "url": "https://mem.ai/login"
+      },
+      {
+        "api": "literal",
+        "function": "ve",
+        "line": 1,
+        "literal": true,
+        "method": null,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown",
+        "url": "https://get.mem.ai"
+      }
+    ],
+    "entry_points": {
+      "pages": [],
+      "preloads": [],
+      "renderers": [],
+      "workers": []
+    },
+    "exposed": [],
+    "graph_id": "ag_2d6f26ef0ca3f5f22e204cbb85d6adc5e52ccd54987b25bfb7022ae48aabfa85",
+    "input_format": "web",
+    "ipc": [],
+    "label": "https://get.mem.ai/",
+    "limitations": [],
+    "modules": [
+      {
+        "bundle_modules": [],
+        "bundlers": [],
+        "bytes": 12309,
+        "chunk_ids": [],
+        "exports": {
+          "cjs": [],
+          "esm": []
+        },
+        "fingerprint": "7819abe6841d01a7e8d46b95ba4a0234ae5f2a54d926d806c49a266334eed472",
+        "functions": [
+          "u",
+          "d",
+          "f",
+          "p",
+          "ee",
+          "m",
+          "h",
+          "g",
+          "_",
+          "v",
+          "te",
+          "y",
+          "b",
+          "o",
+          "b",
+          "x",
+          "S",
+          "C",
+          "w",
+          "T",
+          "E",
+          "A",
+          "j",
+          "M",
+          "N",
+          "P",
+          "F",
+          "re",
+          "I",
+          "L",
+          "R",
+          "z",
+          "B",
+          "V",
+          "H",
+          "U",
+          "W",
+          "G",
+          "K",
+          "q",
+          "J",
+          "Y",
+          "X",
+          "ie",
+          "ae",
+          "oe",
+          "se",
+          "ce",
+          "c",
+          "le",
+          "ue",
+          "document.addEventListener(click)",
+          "navigate",
+          "getAttribution",
+          "Z",
+          "Q",
+          "ve",
+          "ye",
+          "be",
+          "xe",
+          "Se"
+        ],
+        "imports": [],
+        "kind": "script",
+        "parse_mode": "parsed",
+        "path": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown",
+        "sha256": "e8f1c5345403caab699e52c042394c1233fb83b61fb86552c5c26b1607f7d260",
+        "strings": [
+          "http://127.0.0.1:3367/marketing-attribution",
+          "http://127.0.0.1:24071/marketing-attribution",
+          "mem.desktop-attribution-handoff.pending-journey-id",
+          "market_desktop_attribution_handoff_completed",
+          "mem-desktop",
+          "object",
+          "function",
+          "track",
+          "/download/mac",
+          "/download/windows",
+          "mem://marketing-attribution",
+          "accepted",
+          "appId",
+          "journeyId",
+          "no-store",
+          "omit",
+          "Content-Type",
+          "text/plain;charset=UTF-8",
+          "POST",
+          "cors",
+          "[data-open-desktop]",
+          "click",
+          "focus",
+          "visibilitychange",
+          "visible",
+          "mem_marketing_attribution",
+          "market_app_cta_clicked",
+          "mobile_web_signup_cta_clicked",
+          "marketing_attribution_captured_at",
+          "fbc",
+          "fbclid",
+          "fbp",
+          "marketing_journey_id",
+          "marketing_landing_path",
+          "marketing_referrer_domain",
+          "segment_anonymous_id",
+          "ready",
+          "string",
+          "utm_",
+          ";",
+          "_fbc",
+          "_fbp",
+          "mem.ai",
+          ".mem.ai",
+          "; Domain=.mem.ai; Secure",
+          "mem.onelink.me",
+          "/download",
+          "download",
+          "settings",
+          "mem-agent",
+          "mem_agent_setup",
+          "/login",
+          "log in",
+          "login",
+          "signup",
+          "open_app",
+          "_self",
+          "a[href]",
+          "[data-meta-ios-signup-action]",
+          "a.button[href]",
+          "a.agent-btn[href]",
+          "a[data-platform-action][href]",
+          ", ",
+          "https://mem.ai/login",
+          "Get Mem free",
+          "facebook",
+          "fb",
+          "ig",
+          "instagram",
+          "meta",
+          "cpc",
+          "paid",
+          "ppc",
+          "paidsocial",
+          "socialpaid",
+          "_",
+          "https://get.mem.ai",
+          "MacIntel",
+          "noopener"
+        ]
+      }
+    ],
+    "modules_total": 1,
+    "native_modules": [],
+    "nodes": [
+      {
+        "id": "module:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "kind": "module",
+        "label": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Reflect.get"
+          ],
+          "end": 376,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 278,
+          "strings": [
+            "object",
+            "function",
+            "track"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#u@1",
+        "kind": "function",
+        "label": "u",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "u"
+          ],
+          "end": 426,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 379,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#d@1",
+        "kind": "function",
+        "label": "d",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 476,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 429,
+          "strings": [
+            "/download/mac",
+            "/download/windows"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#f@1",
+        "kind": "function",
+        "label": "f",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "localStorage.getItem"
+          ],
+          "end": 538,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 479,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#p@1",
+        "kind": "function",
+        "label": "p",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "localStorage.setItem"
+          ],
+          "end": 584,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 542,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ee@1",
+        "kind": "function",
+        "label": "ee",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "p",
+            "localStorage.removeItem"
+          ],
+          "end": 639,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 587,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#m@1",
+        "kind": "function",
+        "label": "m",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Object.entries",
+            "t.set"
+          ],
+          "end": 1033,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 642,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#h@1",
+        "kind": "function",
+        "label": "h",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new URL",
+            "h",
+            "t.toString"
+          ],
+          "end": 1168,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 1036,
+          "strings": [
+            "mem://marketing-attribution"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#g@1",
+        "kind": "function",
+        "label": "g",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Array.isArray",
+            "Reflect.get"
+          ],
+          "end": 1342,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 1171,
+          "strings": [
+            "object",
+            "accepted",
+            "appId",
+            "journeyId"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#_@1",
+        "kind": "function",
+        "label": "_",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "fetch.bind",
+            "new AbortController",
+            "setTimeout",
+            "n",
+            "JSON.stringify",
+            "_",
+            "i.json",
+            "clearTimeout"
+          ],
+          "end": 1865,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 1345,
+          "strings": [
+            "no-store",
+            "omit",
+            "Content-Type",
+            "text/plain;charset=UTF-8",
+            "POST",
+            "cors"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#v@1",
+        "kind": "function",
+        "label": "v",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Date.parse",
+            "Number.isFinite",
+            "Math.min"
+          ],
+          "end": 2061,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 1869,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#te@1",
+        "kind": "function",
+        "label": "te",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "d().track",
+            "d"
+          ],
+          "end": 2364,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 2064,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#y@1",
+        "kind": "function",
+        "label": "y",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e",
+            "f",
+            "ee",
+            "document.querySelector",
+            "o",
+            "i.addEventListener",
+            "p",
+            "Date.now",
+            "addEventListener",
+            "document.addEventListener",
+            "setTimeout",
+            "t.then",
+            "w"
+          ],
+          "end": 3737,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 2367,
+          "strings": [
+            "[data-open-desktop]",
+            "click",
+            "focus",
+            "visibilitychange"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#b@1",
+        "kind": "function",
+        "label": "b",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e",
+            "g"
+          ],
+          "end": 2631,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "b",
+          "start": 2561,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#o@1",
+        "kind": "function",
+        "label": "o",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "JSON.stringify"
+          ],
+          "end": 2975,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": "b",
+          "start": 2955,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#x@1",
+        "kind": "function",
+        "label": "x",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "m",
+            "y",
+            "b"
+          ],
+          "end": 3001,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": "b",
+          "start": 2978,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#S@1",
+        "kind": "function",
+        "label": "S",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "te",
+            "Date.now",
+            "b",
+            "clearTimeout",
+            "setTimeout"
+          ],
+          "end": 3161,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": "b",
+          "start": 3004,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#C@1",
+        "kind": "function",
+        "label": "C",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "clearTimeout",
+            "e",
+            "b",
+            "v",
+            "x",
+            "w",
+            "S",
+            "C"
+          ],
+          "end": 3428,
+          "end_line": 1,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": "b",
+          "start": 3162,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#w@1",
+        "kind": "function",
+        "label": "w",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "w"
+          ],
+          "end": 3483,
+          "end_line": 1,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": "b",
+          "start": 3428,
+          "strings": [
+            "visible"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#T@1",
+        "kind": "function",
+        "label": "T",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "clearTimeout",
+            "e",
+            "x",
+            "S",
+            "w"
+          ],
+          "end": 3695,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "b",
+          "start": 3572,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#E@1",
+        "kind": "function",
+        "label": "E",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Reflect.get"
+          ],
+          "end": 4263,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 4122,
+          "strings": [
+            "object",
+            "function",
+            "ready",
+            "track"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#A@1",
+        "kind": "function",
+        "label": "A",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Array.isArray"
+          ],
+          "end": 4311,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 4266,
+          "strings": [
+            "object"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#j@1",
+        "kind": "function",
+        "label": "j",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e.trim",
+            "t.slice"
+          ],
+          "end": 4398,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 4314,
+          "strings": [
+            "string"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#M@1",
+        "kind": "function",
+        "label": "M",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "j",
+            "Object.entries",
+            "n.startsWith",
+            "Object.keys",
+            "M"
+          ],
+          "end": 4579,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 4401,
+          "strings": [
+            "utm_"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#N@1",
+        "kind": "function",
+        "label": "N",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "JSON.parse",
+            "decodeURIComponent",
+            "j",
+            "M",
+            "N"
+          ],
+          "end": 4923,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 4582,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#P@1",
+        "kind": "function",
+        "label": "P",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e.split",
+            "t.trim",
+            "e.startsWith",
+            "e.slice"
+          ],
+          "end": 5035,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e",
+            "t"
+          ],
+          "parent": null,
+          "start": 4926,
+          "strings": [
+            ";"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#F@1",
+        "kind": "function",
+        "label": "F",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "P",
+            "F"
+          ],
+          "end": 5066,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 5039,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#re@1",
+        "kind": "function",
+        "label": "re",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "M",
+            "F"
+          ],
+          "end": 5095,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 5069,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#I@1",
+        "kind": "function",
+        "label": "I",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Date.parse",
+            "Number.isFinite",
+            "Math.floor",
+            "Date.now"
+          ],
+          "end": 5247,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 5098,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#L@1",
+        "kind": "function",
+        "label": "L",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Date.now",
+            "Date.parse",
+            "Number.isFinite"
+          ],
+          "end": 5400,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 5250,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#R@1",
+        "kind": "function",
+        "label": "R",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e.entries",
+            "n.startsWith",
+            "Object.keys",
+            "M"
+          ],
+          "end": 5557,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 5403,
+          "strings": [
+            "utm_"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#z@1",
+        "kind": "function",
+        "label": "z",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "M",
+            "t.get",
+            "z",
+            "R"
+          ],
+          "end": 5938,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 5560,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#B@1",
+        "kind": "function",
+        "label": "B",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Date.parse",
+            "Number.isFinite"
+          ],
+          "end": 6013,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 5941,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#V@1",
+        "kind": "function",
+        "label": "V",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 6373,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 6016,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#H@1",
+        "kind": "function",
+        "label": "H",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "R",
+            "H",
+            "V"
+          ],
+          "end": 6542,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 6376,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#U@1",
+        "kind": "function",
+        "label": "U",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "crypto.randomUUID",
+            "Date.now",
+            "Math.random().toString().slice",
+            "Math.random().toString",
+            "Math.random"
+          ],
+          "end": 6695,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 6545,
+          "strings": [
+            "function"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#W@1",
+        "kind": "function",
+        "label": "W",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "M",
+            "new URL"
+          ],
+          "end": 6766,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 6698,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#G@1",
+        "kind": "function",
+        "label": "G",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new URLSearchParams",
+            "z",
+            "M",
+            "r.get",
+            "B",
+            "n.getTime",
+            "Object.keys",
+            "U",
+            "n.toISOString",
+            "W",
+            "I",
+            "L",
+            "G"
+          ],
+          "end": 7486,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 6769,
+          "strings": [
+            "fbclid",
+            "_fbc",
+            "_fbp"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#K@1",
+        "kind": "function",
+        "label": "K",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "encodeURIComponent",
+            "JSON.stringify",
+            "location.hostname.endsWith"
+          ],
+          "end": 7719,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 7489,
+          "strings": [
+            "mem.ai",
+            ".mem.ai",
+            "; Domain=.mem.ai; Secure"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#q@1",
+        "kind": "function",
+        "label": "q",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "A"
+          ],
+          "end": 7769,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 7722,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#J@1",
+        "kind": "function",
+        "label": "J",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "M",
+            "t.user().anonymousId",
+            "t.user",
+            "I",
+            "L"
+          ],
+          "end": 8039,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e",
+            "t"
+          ],
+          "parent": null,
+          "start": 7772,
+          "strings": [
+            "_fbc",
+            "_fbp"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Y@1",
+        "kind": "function",
+        "label": "Y",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 8066,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 8042,
+          "strings": [
+            "mem.ai"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#X@1",
+        "kind": "function",
+        "label": "X",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new URL",
+            "X",
+            "n.toString",
+            "Object.entries",
+            "n.searchParams.set"
+          ],
+          "end": 8546,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 8070,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ie@1",
+        "kind": "function",
+        "label": "ie",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "t.pathname.startsWith",
+            "t.searchParams.get",
+            "e.trim().toLowerCase().startsWith",
+            "e.trim().toLowerCase",
+            "e.trim"
+          ],
+          "end": 8842,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 8550,
+          "strings": [
+            "mem.onelink.me",
+            "/download",
+            "download",
+            "settings",
+            "mem-agent",
+            "mem_agent_setup",
+            "/login",
+            "log in",
+            "login",
+            "signup",
+            "open_app"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ae@1",
+        "kind": "function",
+        "label": "ae",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "X",
+            "e.pathname.startsWith"
+          ],
+          "end": 8955,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 8846,
+          "strings": [
+            "mem.onelink.me",
+            "/download"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#oe@1",
+        "kind": "function",
+        "label": "oe",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "crypto.randomUUID",
+            "Date.now",
+            "Math.random().toString().slice",
+            "Math.random().toString",
+            "Math.random"
+          ],
+          "end": 9101,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 8959,
+          "strings": [
+            "function"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#se@1",
+        "kind": "function",
+        "label": "se",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "i",
+            "e.track",
+            "c"
+          ],
+          "end": 9328,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 9105,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ce@1",
+        "kind": "function",
+        "label": "ce",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "a",
+            "n"
+          ],
+          "end": 9284,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "ce",
+          "start": 9248,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#c@1",
+        "kind": "function",
+        "label": "c",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 9453,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e",
+            "t"
+          ],
+          "parent": null,
+          "start": 9332,
+          "strings": [
+            "_self"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#le@1",
+        "kind": "function",
+        "label": "le",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "J",
+            "K",
+            "re",
+            "new Date",
+            "q",
+            "Promise.resolve",
+            "new Promise",
+            "document.addEventListener"
+          ],
+          "end": 10673,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 9457,
+          "strings": [
+            "click"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ue@1",
+        "kind": "function",
+        "label": "ue",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "n.target.closest",
+            "new URL",
+            "oe",
+            "R",
+            "K",
+            "new Date",
+            "Y",
+            "q",
+            "X",
+            "ie",
+            "i.toString",
+            "se",
+            "ae",
+            "le",
+            "n.preventDefault",
+            "ce",
+            "e.track"
+          ],
+          "end": 10612,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "n"
+          ],
+          "parent": "ue",
+          "start": 9663,
+          "strings": [
+            "a[href]"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document.addEventListener(click)@1",
+        "kind": "function",
+        "label": "document.addEventListener(click)",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "location.assign"
+          ],
+          "end": 10575,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "document.addEventListener(click)",
+          "start": 10541,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#navigate@1",
+        "kind": "function",
+        "label": "navigate",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 10648,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "ue",
+          "start": 10643,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#getAttribution@1",
+        "kind": "function",
+        "label": "getAttribution",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e.trim().toLowerCase().replaceAll().replaceAll",
+            "e.trim().toLowerCase().replaceAll",
+            "e.trim().toLowerCase",
+            "e.trim"
+          ],
+          "end": 11055,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 10969,
+          "strings": [
+            "_"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Z@1",
+        "kind": "function",
+        "label": "Z",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e.split(_).some",
+            "e.split"
+          ],
+          "end": 11095,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e",
+            "t"
+          ],
+          "parent": null,
+          "start": 11058,
+          "strings": [
+            "_"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Q@1",
+        "kind": "function",
+        "label": "Q",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new URL",
+            "t.hostname.endsWith",
+            "t.pathname.startsWith"
+          ],
+          "end": 11290,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 11099,
+          "strings": [
+            "https://get.mem.ai",
+            "mem.ai",
+            "mem.onelink.me",
+            ".mem.ai",
+            "/download"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ve@1",
+        "kind": "function",
+        "label": "ve",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Array.from().filter",
+            "Array.from",
+            "n.slice"
+          ],
+          "end": 11489,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e",
+            "t"
+          ],
+          "parent": null,
+          "start": 11294,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#ye@1",
+        "kind": "function",
+        "label": "ye",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 11626,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 11493,
+          "strings": [
+            "MacIntel"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#be@1",
+        "kind": "function",
+        "label": "be",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Z",
+            "Q",
+            "ge.has"
+          ],
+          "end": 11737,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 11630,
+          "strings": []
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#xe@1",
+        "kind": "function",
+        "label": "xe",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "document.querySelectorAll",
+            "be",
+            "xe",
+            "ve",
+            "ye"
+          ],
+          "end": 12183,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "{…}"
+          ],
+          "parent": null,
+          "start": 11741,
+          "strings": [
+            "noopener"
+          ]
+        },
+        "id": "fn:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#Se@1",
+        "kind": "function",
+        "label": "Se",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "api": "literal",
+          "literal": true
+        },
+        "id": "endpoint:http://127.0.0.1:3367/marketing-attribution",
+        "kind": "endpoint",
+        "label": "http://127.0.0.1:3367/marketing-attribution"
+      },
+      {
+        "attrs": {
+          "api": "literal",
+          "literal": true
+        },
+        "id": "endpoint:http://127.0.0.1:24071/marketing-attribution",
+        "kind": "endpoint",
+        "label": "http://127.0.0.1:24071/marketing-attribution"
+      },
+      {
+        "attrs": {
+          "api": "literal",
+          "literal": true
+        },
+        "id": "endpoint:https://mem.ai/login",
+        "kind": "endpoint",
+        "label": "https://mem.ai/login"
+      },
+      {
+        "attrs": {
+          "api": "literal",
+          "literal": true
+        },
+        "id": "endpoint:https://get.mem.ai",
+        "kind": "endpoint",
+        "label": "https://get.mem.ai"
+      },
+      {
+        "id": "storage:localStorage.getItem mem.desktop-attribution-handoff.pending-journey-id",
+        "kind": "storage",
+        "label": "localStorage.getItem mem.desktop-attribution-handoff.pending-journey-id"
+      },
+      {
+        "id": "storage:localStorage.setItem mem.desktop-attribution-handoff.pending-journey-id",
+        "kind": "storage",
+        "label": "localStorage.setItem mem.desktop-attribution-handoff.pending-journey-id"
+      },
+      {
+        "id": "storage:localStorage.removeItem mem.desktop-attribution-handoff.pending-journey-id",
+        "kind": "storage",
+        "label": "localStorage.removeItem mem.desktop-attribution-handoff.pending-journey-id"
+      },
+      {
+        "id": "effect:crypto.randomUUID",
+        "kind": "effect",
+        "label": "crypto.randomUUID"
+      },
+      {
+        "id": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#i:click",
+        "kind": "event",
+        "label": "i:click",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#window:focus",
+        "kind": "event",
+        "label": "window:focus",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document:visibilitychange",
+        "kind": "event",
+        "label": "document:visibilitychange",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js#document:click",
+        "kind": "event",
+        "label": "document:click",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      }
+    ],
+    "origin": "https://get.mem.ai/",
+    "package": null,
+    "routes": [],
+    "scripts_seen": 2,
+    "source_maps": [],
+    "stats": {
+      "api_operations": 0,
+      "bundle_modules": 0,
+      "edges": 155,
+      "endpoints": 4,
+      "files": 2,
+      "functions": 60,
+      "ipc_channels": 0,
+      "listed": 2,
+      "modules": 1,
+      "nodes": 73,
+      "paired_channels": 0
+    },
+    "storage": [
+      {
+        "api": "localStorage.getItem",
+        "arg": "mem.desktop-attribution-handoff.pending-journey-id",
+        "function": "p",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.setItem",
+        "arg": "mem.desktop-attribution-handoff.pending-journey-id",
+        "function": "ee",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.removeItem",
+        "arg": "mem.desktop-attribution-handoff.pending-journey-id",
+        "function": "m",
+        "line": 1,
+        "module": "get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js",
+        "role": "unknown"
+      }
+    ],
+    "vendors": [],
+    "windows": []
+  },
+  "summary": "Analysed 2 script(s) from https://get.mem.ai/: 1 module(s), 4 endpoint(s), 0 route(s).",
+  "confidence": "derived",
+  "authority": "earlier-record",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "live_subset",
+      "message": "Only the scripts this live page had loaded during the window were analysed; lazily loaded chunks may be missing."
+    },
+    {
+      "code": "static_only",
+      "message": "Static reading only: code built at run time (eval, computed imports) is invisible."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://get.mem.ai/"
+    }
+  ],
+  "links": []
+}

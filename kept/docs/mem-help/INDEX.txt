@@ -1,0 +1,48 @@
+# Mem Help Center
+
+> Mem is the notes app that thinks alongside you. Mem uses the notes you create to remember, organize, and bring up information for you. See something you want to remember? Just Mem it—and forget it.
+
+- [Take your notes with you](https://help.mem.ai/migration.md): Save a copy of your Mem library, then move it to the place you want to use it next.
+- [Save a copy on your computer](https://help.mem.ai/migration/save-a-copy.md): Download your library as ordinary files you can read after Mem closes.
+- [Move to Apple Notes](https://help.mem.ai/migration/apple-notes.md): Import your notes on your Mac and find them in Apple Notes.
+- [Move to Obsidian](https://help.mem.ai/migration/obsidian.md): Open your exported folder as a vault on Mac or Windows.
+- [Move to Notion](https://help.mem.ai/migration/notion.md): Send pages to your workspace or import your notes yourself.
+- [Move to Google Docs or Google Drive](https://help.mem.ai/migration/google.md): Choose editable Google documents or a folder of original Markdown files.
+- [Move to Microsoft OneNote](https://help.mem.ai/migration/onenote.md): Send notes to your Microsoft notebook.
+- [Move to Bear or Evernote](https://help.mem.ai/migration/bear-evernote.md): Use an Evernote-format file to bring your Mem notes into either app.
+- [Move to Recall](https://help.mem.ai/migration/recall.md): Use Recall’s Mem importer to bring over your notes, collections, and links.
+- [Use your files in another app](https://help.mem.ai/migration/other-apps.md): Read, edit, or store your exported Markdown folder without a dedicated Mem connector.
+- [Check your move and find missing items](https://help.mem.ai/migration/check-your-move.md): A few familiar notes can tell you what arrived and where to look if something is missing.
+- [Mem Help Center](https://help.mem.ai/index.md): Save your notes and find help during Mem’s wind-down.
+- [Bring context from another AI assistant into Mem Agent](https://help.mem.ai/guides/bring-ai-context-to-mem-agent.md)
+- [Meetings Notes in Mem](https://help.mem.ai/guides/meeting-notes.md): Capture, resurface, summarize, and organize meetings with Voice Mode, Heads Up, Chat, and Collections.
+- [Using Mem as a Team](https://help.mem.ai/guides/using-mem-as-a-team.md): Set up sharing, Shared Collections, and AI-powered workflows to unlock collective intelligence.
+- [Chat](https://help.mem.ai/features/chat.md): Chat with Mem to create, edit, organize, and ask about your notes.
+- [Chat Limits](https://help.mem.ai/features/chat-limits.md): Understand how Mem Chat's context window works, when you might hit it, and what to do about it.
+- [Search](https://help.mem.ai/features/search.md): Find what you need—even without the exact words.
+- [PDF & Image Understanding](https://help.mem.ai/features/pdf-and-image-understanding.md): Search and chat with your PDFs and images—without lifting a finger.
+- [Heads Up](https://help.mem.ai/features/heads-up.md): See the information you need—right when you need it.
+- [Note Editor](https://help.mem.ai/features/editor.md): Capture, structure, and polish your ideas—all in one place.
+- [Voice Mode](https://help.mem.ai/features/voice-mode.md): Turn your thoughts into docs and let Mem take meeting notes for you.
+- [Share to Mem](https://help.mem.ai/features/share-to-mem.md): Save from anywhere—send content straight into Mem.
+- [Mem Chrome Extension](https://help.mem.ai/features/chrome-extension.md): The World's Smartest Web Clipper
+- [Email to Mem](https://help.mem.ai/features/email-to-mem.md): Forward emails to save@mem.ai to create organized notes automatically.
+- [Imports](https://help.mem.ai/features/imports.md): Bring in your notes from other apps.
+- [Templates](https://help.mem.ai/features/templates.md): Reusable note blueprints—fast, consistent, and flexible.
+- [Clean Up](https://help.mem.ai/features/clean-up.md): Turn a messy note into clean, structured writing; add follow-ups to refine it.
+- [Collections](https://help.mem.ai/features/collections.md): Organize notes without folders. Add notes to one or more collections for flexible structure and powerful search.
+- [Pinning](https://help.mem.ai/features/pinning.md): Get quick access to your most important notes and collections.
+- [Tabs & Split Screen](https://help.mem.ai/features/tabs-and-split-screen.md): Easily work on multiple notes at the same time.
+- [Bulk Actions](https://help.mem.ai/features/bulk-actions.md): Select multiple notes or collections to organize, auto‑organize, chat, or delete.
+- [Keyboard Shortcuts](https://help.mem.ai/features/keyboard-shortcuts.md): Move faster through Mem without touching your mouse.
+- [Version History](https://help.mem.ai/features/version-history.md): Version History automatically saves every change made to a note, letting you view, compare, and restore previous versions—so your work is always safe and editable over time.
+- [Offline Mode & Syncing](https://help.mem.ai/features/offline-mode-syncing.md): Create instantly—sync catches up when you’re online.
+- [Trash](https://help.mem.ai/features/trash.md): Restore or permanently delete—auto‑clears after 30 days.
+- [API](https://help.mem.ai/features/api.md): Build custom integrations with Mem. The fastest way to send content is the Mem It endpoint.
+- [Zapier](https://help.mem.ai/features/zapier.md): Connect Mem to 8,000+ apps—no code required.
+- [Troubleshoot Desktop App Startup](https://help.mem.ai/troubleshooting/desktop-app-startup.md): What to do if the Mem desktop app will not open or keeps closing
+- [Reset the Desktop App](https://help.mem.ai/troubleshooting/desktop-app-reset.md): Clear local desktop app data when Mem is stuck or showing an unrecoverable error
+- [Troubleshooting Images](https://help.mem.ai/troubleshooting/troubleshooting-images.md): What to do when an image won't load and how Mem handles your images
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

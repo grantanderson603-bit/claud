@@ -1,0 +1,16 @@
+{
+  "states": [
+    {
+      "changed": [
+        "section opened"
+      ],
+      "file": "state-1.png",
+      "index": 0,
+      "kind": "section",
+      "label": "Toggle navigation",
+      "sha256": "874d64cf83d2b7479a442d9467400143adecc641462082a801a3203e8b02a0a8"
+    }
+  ],
+  "url": "https://get.mem.ai/",
+  "width": 390
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ev_2887880efb02803b10662f9cb5608c0c41460417b27e7b18703e48f16f0993cd",
+  "subject": {
+    "kind": "website",
+    "name": "https://get.mem.ai/"
+  },
+  "operation": "web_page_states_capture",
+  "params": {
+    "max_states": 4,
+    "width": 390
+  },
+  "result": {
+    "folder": "/home/user/claud/craft-projects/get-mem-ai/capture/states-390",
+    "found": 1,
+    "states": [
+      {
+        "changed": [
+          "section opened"
+        ],
+        "file": "state-1.png",
+        "index": 0,
+        "kind": "section",
+        "label": "Toggle navigation",
+        "sha256": "874d64cf83d2b7479a442d9467400143adecc641462082a801a3203e8b02a0a8"
+      }
+    ],
+    "url": "https://get.mem.ai/"
+  },
+  "summary": "Opened 1 of 1 control(s) on https://get.mem.ai/; 1 pictured in /home/user/claud/craft-projects/get-mem-ai/capture/states-390.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "first_controls",
+      "message": "Only the first controls found are opened, one at a time; menus inside menus and hover-only menus are not."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://get.mem.ai/"
+    }
+  ],
+  "links": []
+}

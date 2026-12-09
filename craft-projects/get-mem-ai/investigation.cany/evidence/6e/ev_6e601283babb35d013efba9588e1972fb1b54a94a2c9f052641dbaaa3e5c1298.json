@@ -1,0 +1,76 @@
+{
+  "id": "ev_6e601283babb35d013efba9588e1972fb1b54a94a2c9f052641dbaaa3e5c1298",
+  "subject": {
+    "kind": "website",
+    "name": "https://get.mem.ai/product/agent"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "https://get.mem.ai/product/agent",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.36",
+    "dialogs": [],
+    "facts": {
+      "elements": 733,
+      "forms": 0,
+      "height": 9071,
+      "images": 3,
+      "lang": "en",
+      "links": 70,
+      "ready": "complete",
+      "title": "Mem Agent | AI that keeps track and follows up",
+      "url": "https://get.mem.ai/product/agent",
+      "width": 1425
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": [
+        {
+          "error": "net::ERR_TUNNEL_CONNECTION_FAILED",
+          "type": "Script",
+          "url": "https://cdn.segment.com/analytics.js/v1/qfRy81madB32iuH3pnDnBH6uNKWk9xhG/analytics.min.js"
+        },
+        {
+          "error": "net::ERR_TUNNEL_CONNECTION_FAILED",
+          "type": "Script",
+          "url": "https://www.googletagmanager.com/gtm.js"
+        }
+      ]
+    },
+    "own_browser": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Mem Agent | AI that keeps track and follows up",
+    "url": "https://get.mem.ai/product/agent"
+  },
+  "summary": "Opened https://get.mem.ai/product/agent: \"Mem Agent | AI that keeps track and follows up\". While loading: 0 error(s), 2 failed request(s).",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://get.mem.ai/product/agent"
+    }
+  ],
+  "links": []
+}

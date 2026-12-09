@@ -1,0 +1,15 @@
+{
+  "id": "unk_6c3d0b468673bd9b",
+  "revision": 2,
+  "question": "Which currency symbol and look should the calculator use?",
+  "severity": "low",
+  "domain": "design",
+  "status": "open",
+  "probes": [
+    "Ask the person which currency they use",
+    "Person supplies a style reference"
+  ],
+  "evidence_for": [],
+  "evidence_against": [],
+  "resolution": "Not settled; nothing to look at, since there's no original. For now: US dollars ($, 2 decimals) and a calm teal-and-white design I chose. It's a quick change if the person wants a different currency or look."
+}

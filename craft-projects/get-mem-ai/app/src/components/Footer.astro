@@ -1,0 +1,18 @@
+---
+import Brand from "./Brand.astro";
+import { footerColumns } from "../data/nav";
+---
+<footer class="footer">
+  <div class="footer__inner">
+    <div><Brand light /></div>
+    <div class="footer__links">
+      {footerColumns.map((col) => (
+        <div class="footer__col">
+          <p class="footer__heading">{col.heading}</p>
+          {col.links.map((l) => <a href={l.href}>{l.label}</a>)}
+        </div>
+      ))}
+    </div>
+  </div>
+  <p class="container footer__note">Recall is a sample product made for this demo. Questions? Write to <a href="mailto:hello@example.com">hello@example.com</a>.</p>
+</footer>

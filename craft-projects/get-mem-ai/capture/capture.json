@@ -1,0 +1,2023 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "complementary": 2,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "https://get.mem.ai/fonts/ritual-vf.woff2",
+      "https://get.mem.ai/fonts/inter-400.woff2"
+    ],
+    "images": [],
+    "inline_scripts": 5,
+    "requests": [
+      {
+        "bytes": 327146,
+        "type": "link",
+        "url": "https://get.mem.ai/_astro/marketing-layout.BNKq773s.css"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.googletagmanager.com/gtm.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://cdn.segment.com/analytics.js/v1/qfRy81madB32iuH3pnDnBH6uNKWk9xhG/analytics.min.js"
+      },
+      {
+        "bytes": 12609,
+        "type": "script",
+        "url": "https://get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js"
+      },
+      {
+        "bytes": 87332,
+        "type": "css",
+        "url": "https://get.mem.ai/fonts/ritual-vf.woff2"
+      },
+      {
+        "bytes": 27680,
+        "type": "css",
+        "url": "https://get.mem.ai/fonts/inter-400.woff2"
+      },
+      {
+        "bytes": 780,
+        "type": "other",
+        "url": "https://get.mem.ai/assets/brand/mem-mark.png"
+      }
+    ],
+    "scripts": [
+      "https://cdn.segment.com/analytics.js/v1/qfRy81madB32iuH3pnDnBH6uNKWk9xhG/analytics.min.js",
+      "https://www.googletagmanager.com/gtm.js?id=GTM-5HVFSFB",
+      "https://get.mem.ai/_astro/marketing-layout.astro_astro_type_script_index_0_lang.CLR3AUB7.js"
+    ],
+    "stylesheets": [
+      "https://get.mem.ai/_astro/marketing-layout.BNKq773s.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 35,
+      "px": 799,
+      "query": "max-width 799px"
+    },
+    {
+      "count": 45,
+      "px": 800,
+      "query": "min-width 800px"
+    },
+    {
+      "count": 44,
+      "px": 1199,
+      "query": "max-width 1199px"
+    },
+    {
+      "count": 31,
+      "px": 1200,
+      "query": "min-width 1200px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 2,
+        "value": "#fcf8f1"
+      },
+      {
+        "count": 2,
+        "value": "#100f31"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#3d69d9"
+      },
+      {
+        "count": 1,
+        "value": "#f9f1e4"
+      }
+    ],
+    "css_variables": {
+      "--breakpoint-desktop-canvas": "1200px",
+      "--breakpoint-desktop-min": "1200px",
+      "--breakpoint-mobile-max": "799px",
+      "--breakpoint-phone-canvas": "390px",
+      "--breakpoint-tablet-canvas": "810px",
+      "--breakpoint-tablet-max": "1199px",
+      "--breakpoint-tablet-min": "800px",
+      "--color-blue": "#6792ff",
+      "--color-blue-deep": "#3d69d9",
+      "--color-coral": "#ff5c45",
+      "--color-coral-soft": "#ffe8e6",
+      "--color-cream": "#fcf8f1",
+      "--color-cream-deep": "#f9f1e4",
+      "--color-ink-soft": "#100f311f",
+      "--color-lavender": "#f4edfd",
+      "--color-line": "#d6d5e6",
+      "--color-muted": "#707070",
+      "--color-navy": "#100f31",
+      "--color-navy-muted": "#707070",
+      "--color-sand": "#f1e7d3",
+      "--color-sand-deep": "#e8dcc4",
+      "--color-white": "#fff",
+      "--container": "1320px",
+      "--container-narrow": "900px",
+      "--font-display": "\"Ritual VF Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+      "--font-mono": "\"Fragment Mono\", \"SFMono-Regular\", Consolas, monospace",
+      "--font-sans": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "--radius-lg": "28px",
+      "--radius-md": "16px",
+      "--radius-pill": "999px",
+      "--radius-sm": "10px",
+      "--radius-xl": "40px",
+      "--shadow-card": "0 16px 48px #100f311a",
+      "--shadow-soft": "0 24px 80px #100f311f",
+      "--space-1": ".25rem",
+      "--space-10": "2.5rem",
+      "--space-12": "3rem",
+      "--space-14": "3.5rem",
+      "--space-16": "4rem",
+      "--space-2": ".5rem",
+      "--space-20": "5rem",
+      "--space-24": "6rem",
+      "--space-28": "7rem",
+      "--space-3": ".75rem",
+      "--space-4": "1rem",
+      "--space-5": "1.25rem",
+      "--space-6": "1.5rem",
+      "--space-8": "2rem",
+      "--tracking-display-tight": "-.04em"
+    },
+    "font_faces": [
+      {
+        "family": "Ritual VF Variable",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "900"
+      },
+      {
+        "family": "Lato",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Lato",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Lato",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "900"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 30,
+        "value": "16px"
+      },
+      {
+        "count": 10,
+        "value": "18px"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "48px"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 48,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 36,
+        "value": "\"Ritual VF Variable\", Inter, ui-sans-serif, system-ui, sans-serif"
+      },
+      {
+        "count": 15,
+        "value": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "1200px"
+      },
+      {
+        "count": 1,
+        "value": "560px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 3,
+        "value": "999px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      }
+    ],
+    "shadows": [],
+    "spacing": [
+      {
+        "count": 12,
+        "value": "12px"
+      },
+      {
+        "count": 12,
+        "value": "20px"
+      },
+      {
+        "count": 10,
+        "value": "24px"
+      },
+      {
+        "count": 7,
+        "value": "16px"
+      },
+      {
+        "count": 7,
+        "value": "32px"
+      },
+      {
+        "count": 4,
+        "value": "8px"
+      },
+      {
+        "count": 4,
+        "value": "2px"
+      },
+      {
+        "count": 4,
+        "value": "6px"
+      },
+      {
+        "count": 2,
+        "value": "25px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "4px"
+      },
+      {
+        "count": 2,
+        "value": "100.8px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "172.8px"
+      },
+      {
+        "count": 1,
+        "value": "72px"
+      },
+      {
+        "count": 1,
+        "value": "88px"
+      },
+      {
+        "count": 1,
+        "value": "48px"
+      },
+      {
+        "count": 1,
+        "value": "56px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 26,
+        "value": "#ffffff"
+      },
+      {
+        "count": 16,
+        "value": "#100f31"
+      },
+      {
+        "count": 4,
+        "value": "#3d69d9"
+      },
+      {
+        "count": 3,
+        "value": "#707070"
+      },
+      {
+        "count": 2,
+        "value": "#ffffffad"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 2,
+      "text": ""
+    },
+    {
+      "level": 2,
+      "text": ""
+    },
+    {
+      "level": 2,
+      "text": ""
+    },
+    {
+      "level": 2,
+      "text": "FEATURES"
+    },
+    {
+      "level": 2,
+      "text": "USE CASES"
+    },
+    {
+      "level": 2,
+      "text": "FOR"
+    },
+    {
+      "level": 1,
+      "text": "Mem is shutting down."
+    },
+    {
+      "level": 2,
+      "text": "Take your notes with you before January 15, 2027."
+    },
+    {
+      "level": 3,
+      "text": "Key dates"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": [
+      {
+        "error": "net::ERR_TUNNEL_CONNECTION_FAILED",
+        "type": "Script",
+        "url": "https://www.googletagmanager.com/gtm.js"
+      },
+      {
+        "error": "net::ERR_TUNNEL_CONNECTION_FAILED",
+        "type": "Script",
+        "url": "https://cdn.segment.com/analytics.js/v1/qfRy81madB32iuH3pnDnBH6uNKWk9xhG/analytics.min.js"
+      }
+    ]
+  },
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#3d69d9",
+          "gap": 24,
+          "h": 56,
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "per_row": 2,
+          "tag": "aside",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1425,
+          "y": 56
+        },
+        {
+          "gap": 24,
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 1329,
+          "y": 56
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1200,
+            "x": 113
+          },
+          "h": 760,
+          "heading": "Mem is shutting down.",
+          "pad": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 1425,
+          "y": 128
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1200,
+            "x": 113
+          },
+          "gap": 101,
+          "h": 756,
+          "heading": "Mem is shutting down.",
+          "pad": [
+            72,
+            0,
+            88,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1200,
+          "y": 132
+        },
+        {
+          "column": {
+            "max_w": 560,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 560,
+            "x": 113
+          },
+          "h": 596,
+          "heading": "Mem is shutting down.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 560,
+          "y": 204
+        },
+        {
+          "background": "#f9f1e4",
+          "h": 541,
+          "heading": "Take your notes with you before January 15, 2027.",
+          "pad": [
+            32,
+            32,
+            32,
+            32
+          ],
+          "per_row": 1,
+          "tag": "aside",
+          "w": 523,
+          "y": 204
+        },
+        {
+          "h": 301,
+          "heading": "Key dates",
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 459,
+          "y": 327
+        },
+        {
+          "background": "#100f31",
+          "h": 340,
+          "pad": [
+            48,
+            0,
+            56,
+            0
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 1425,
+          "y": 888
+        }
+      ],
+      "page_h": 1228,
+      "page_w": 1425,
+      "type": {
+        "body": 14,
+        "h1": 48,
+        "h2": 30,
+        "h3": 16
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#3d69d9",
+          "gap": 24,
+          "h": 56,
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "per_row": 2,
+          "tag": "aside",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 753,
+          "y": 56
+        },
+        {
+          "gap": 8,
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 705,
+          "y": 56
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 736,
+            "x": 9
+          },
+          "h": 1053,
+          "heading": "Mem is shutting down.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 753,
+          "y": 128
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 736,
+            "x": 9
+          },
+          "gap": 36,
+          "h": 1053,
+          "heading": "Mem is shutting down.",
+          "pad": [
+            36,
+            0,
+            48,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 736,
+          "y": 128
+        },
+        {
+          "h": 470,
+          "heading": "Mem is shutting down.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 736,
+          "y": 164
+        },
+        {
+          "background": "#f9f1e4",
+          "h": 464,
+          "heading": "Take your notes with you before January 15, 2027.",
+          "pad": [
+            24,
+            24,
+            24,
+            24
+          ],
+          "per_row": 1,
+          "tag": "aside",
+          "w": 736,
+          "y": 670
+        },
+        {
+          "h": 255,
+          "heading": "Key dates",
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 688,
+          "y": 770
+        },
+        {
+          "background": "#100f31",
+          "h": 583,
+          "pad": [
+            48,
+            0,
+            56,
+            0
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 753,
+          "y": 1173
+        }
+      ],
+      "page_h": 1757,
+      "page_w": 753,
+      "type": {
+        "body": 14,
+        "h1": 34,
+        "h2": 24,
+        "h3": 16
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#3d69d9",
+          "gap": 24,
+          "h": 88,
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "per_row": 1,
+          "tag": "aside",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 390,
+          "y": 88
+        },
+        {
+          "gap": 8,
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 342,
+          "y": 88
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "h": 1306,
+          "heading": "Mem is shutting down.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 390,
+          "y": 160
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "gap": 36,
+          "h": 1306,
+          "heading": "Mem is shutting down.",
+          "pad": [
+            36,
+            0,
+            48,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 358,
+          "y": 160
+        },
+        {
+          "h": 653,
+          "heading": "Mem is shutting down.",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 358,
+          "y": 196
+        },
+        {
+          "background": "#f9f1e4",
+          "h": 533,
+          "heading": "Take your notes with you before January 15, 2027.",
+          "pad": [
+            24,
+            24,
+            24,
+            24
+          ],
+          "per_row": 1,
+          "tag": "aside",
+          "w": 358,
+          "y": 885
+        },
+        {
+          "h": 324,
+          "heading": "Key dates",
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 310,
+          "y": 985
+        },
+        {
+          "background": "#100f31",
+          "h": 624,
+          "pad": [
+            48,
+            0,
+            56,
+            0
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 390,
+          "y": 1458
+        }
+      ],
+      "page_h": 2082,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 34,
+        "h2": 24,
+        "h3": 16
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://get.mem.ai/#content",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://help.mem.ai/migration",
+      "text": "Move your notes from Mem →"
+    },
+    {
+      "href": "https://get.mem.ai/",
+      "text": "Mem home"
+    },
+    {
+      "href": "https://get.mem.ai/product/workspace",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/product/agent",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/push-to-remember",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/voice",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/calendar",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/web-clipper",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/chat",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/features/heads-up",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/agent-use-cases",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/meetings",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/research",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/content-development",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/project-management",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/personas/founders",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/personas/consultants-advisors",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/personas/managers",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/personas/content-creators",
+      "text": ""
+    },
+    {
+      "href": "https://get.mem.ai/guides",
+      "text": ""
+    },
+    {
+      "href": "https://mem.ai/login",
+      "text": "Log in"
+    },
+    {
+      "href": "https://get.mem.ai/product/workspace",
+      "text": "Workspace→"
+    },
+    {
+      "href": "https://get.mem.ai/product/agent",
+      "text": "Agent→"
+    },
+    {
+      "href": "https://get.mem.ai/features/push-to-remember",
+      "text": "Push-to-Remember"
+    },
+    {
+      "href": "https://get.mem.ai/features/voice",
+      "text": "Voice Mode"
+    },
+    {
+      "href": "https://get.mem.ai/features/calendar",
+      "text": "Calendar"
+    },
+    {
+      "href": "https://get.mem.ai/features/web-clipper",
+      "text": "Web Clipper"
+    },
+    {
+      "href": "https://get.mem.ai/features/chat",
+      "text": "Chat"
+    },
+    {
+      "href": "https://get.mem.ai/features/heads-up",
+      "text": "Heads Up"
+    },
+    {
+      "href": "https://get.mem.ai/agent-use-cases",
+      "text": "Agent use cases"
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/meetings",
+      "text": "Meetings"
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/research",
+      "text": "Research"
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/content-development",
+      "text": "Content Development"
+    },
+    {
+      "href": "https://get.mem.ai/use-cases/project-management",
+      "text": "Project Management"
+    },
+    {
+      "href": "https://get.mem.ai/personas/founders",
+      "text": "Founders & Solopreneurs"
+    },
+    {
+      "href": "https://get.mem.ai/personas/consultants-advisors",
+      "text": "Consultants & Advisors"
+    },
+    {
+      "href": "https://get.mem.ai/personas/managers",
+      "text": "Executives & Managers"
+    },
+    {
+      "href": "https://get.mem.ai/personas/content-creators",
+      "text": "Content creators"
+    },
+    {
+      "href": "https://get.mem.ai/guides",
+      "text": "Explore all guides→"
+    },
+    {
+      "href": "https://help.mem.ai/migration",
+      "text": "Move your notes from Mem"
+    },
+    {
+      "href": "https://mem.ai/login",
+      "text": "Log in"
+    },
+    {
+      "href": "https://help.mem.ai/migration",
+      "text": "Move your notes →"
+    },
+    {
+      "href": "https://get.mem.ai/blog/mem-is-shutting-down",
+      "text": "Read the announcement →"
+    },
+    {
+      "href": "https://help.mem.ai/migration",
+      "text": "Move your notes →"
+    },
+    {
+      "href": "https://mem.ai/login",
+      "text": "Log in to export your notes"
+    },
+    {
+      "href": "https://get.mem.ai/",
+      "text": "Mem home"
+    },
+    {
+      "href": "https://help.mem.ai/migration",
+      "text": "Move your notes from Mem"
+    },
+    {
+      "href": "https://get.mem.ai/",
+      "text": "Home"
+    },
+    {
+      "href": "https://get.mem.ai/download",
+      "text": "Download"
+    },
+    {
+      "href": "https://get.mem.ai/blog",
+      "text": "Blog"
+    },
+    {
+      "href": "https://x.com/memdotai",
+      "text": "X"
+    },
+    {
+      "href": "https://www.youtube.com/@memdotai",
+      "text": "YouTube"
+    },
+    {
+      "href": "https://www.linkedin.com/company/memdotai/posts/?feedView=all",
+      "text": "LinkedIn"
+    },
+    {
+      "href": "https://get.mem.ai/compare/notion-vs-mem",
+      "text": "Notion"
+    },
+    {
+      "href": "https://get.mem.ai/compare/obsidian-vs-mem",
+      "text": "Obsidian"
+    },
+    {
+      "href": "https://get.mem.ai/compare/evernote-vs-mem",
+      "text": "Evernote"
+    },
+    {
+      "href": "https://get.mem.ai/compare/apple-notes-vs-mem",
+      "text": "Apple Notes"
+    },
+    {
+      "href": "https://get.mem.ai/compare/onenote-vs-mem",
+      "text": "OneNote"
+    },
+    {
+      "href": "https://help.mem.ai/",
+      "text": "Help & Support"
+    },
+    {
+      "href": "https://get.mem.ai/pages/privacy",
+      "text": "Privacy Policy"
+    },
+    {
+      "href": "https://get.mem.ai/pages/terms-of-service",
+      "text": "Terms of Service"
+    },
+    {
+      "href": "https://get.mem.ai/pages/security",
+      "text": "Security"
+    },
+    {
+      "href": "https://trust.mem.ai/",
+      "text": "Trust Center"
+    },
+    {
+      "href": "mailto:sales@gritbrokerage.com",
+      "text": "sales@gritbrokerage.com"
+    }
+  ],
+  "meta": {
+    "description": "Mem is shutting down on January 15, 2027. Save your notes and find step-by-step migration guides for your next app.",
+    "icons": [
+      "https://get.mem.ai/assets/brand/mem-mark.png",
+      "https://get.mem.ai/assets/brand/apple-touch-icon.png"
+    ],
+    "og_image": "https://get.mem.ai/assets/seo/mem-social-card.png",
+    "og_title": "Mem | Take your notes with you",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 38,
+        "w": 148,
+        "x": 16,
+        "y": -52
+      },
+      "class": "skip-link",
+      "color": "#100f31",
+      "depth": 3,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/#content",
+      "tag": "a",
+      "text": "Skip to content"
+    },
+    {
+      "background": "#3d69d9",
+      "box": {
+        "h": 56,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "shutdown-notice",
+      "color": "#ffffff",
+      "depth": 3,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 218,
+        "x": 771,
+        "y": 16
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "16px 400",
+      "href": "https://help.mem.ai/migration",
+      "tag": "a",
+      "text": "Move your notes from Mem →"
+    },
+    {
+      "box": {
+        "h": 72,
+        "w": 1425,
+        "x": 0,
+        "y": 56
+      },
+      "class": "site-header",
+      "color": "#100f31",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 72,
+        "w": 1329,
+        "x": 48,
+        "y": 56
+      },
+      "class": "site-nav container",
+      "color": "#100f31",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 48,
+        "y": 83
+      },
+      "class": "brand",
+      "color": "#100f31",
+      "depth": 5,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 48,
+        "y": 83
+      },
+      "color": "#100f31",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 85,
+        "x": 990,
+        "y": 80
+      },
+      "class": "site-nav__link site-nav__link--dropdown",
+      "color": "#100f31",
+      "depth": 7,
+      "font": "18px 400",
+      "tag": "button",
+      "text": "Product"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 49,
+        "x": 1100,
+        "y": 80
+      },
+      "class": "site-nav__link",
+      "color": "#100f31",
+      "depth": 6,
+      "font": "18px 400",
+      "href": "https://mem.ai/login",
+      "tag": "a",
+      "text": "Log in"
+    },
+    {
+      "box": {
+        "h": 47,
+        "w": 203,
+        "x": 1174,
+        "y": 69
+      },
+      "class": "button button--small button--ghost migration-nav-action",
+      "color": "#100f31",
+      "depth": 5,
+      "font": "18px 400",
+      "href": "https://help.mem.ai/migration",
+      "tag": "a",
+      "text": "Move your notes →"
+    },
+    {
+      "box": {
+        "h": 760,
+        "w": 1425,
+        "x": 0,
+        "y": 128
+      },
+      "color": "#100f31",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "id": "content",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 756,
+        "w": 1200,
+        "x": 113,
+        "y": 132
+      },
+      "class": "migration-layout container",
+      "color": "#100f31",
+      "depth": 4,
+      "display": "grid",
+      "font": "16px 400",
+      "grid": "575.766px 523.438px",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 596,
+        "w": 560,
+        "x": 113,
+        "y": 204
+      },
+      "class": "founder-letter",
+      "color": "#100f31",
+      "depth": 5,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 560,
+        "x": 113,
+        "y": 204
+      },
+      "class": "letter-eyebrow",
+      "color": "#707070",
+      "depth": 6,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "November 16, 2026"
+    },
+    {
+      "box": {
+        "h": 55,
+        "w": 560,
+        "x": 113,
+        "y": 246
+      },
+      "color": "#100f31",
+      "depth": 6,
+      "font": "48px 400",
+      "id": "migration-title",
+      "tag": "h1",
+      "text": "Mem is shutting down."
+    },
+    {
+      "box": {
+        "h": 65,
+        "w": 560,
+        "x": 113,
+        "y": 333
+      },
+      "color": "#100f31",
+      "depth": 6,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "After a lot of thought, we’ve made the difficult decision to bring Mem to a close."
+    },
+    {
+      "box": {
+        "h": 97,
+        "w": 560,
+        "x": 113,
+        "y": 418
+      },
+      "color": "#100f31",
+      "depth": 6,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Over the years, you’ve trusted us with your ideas, your meeting notes, and things you wanted to remember. Thank you for that trust."
+    },
+    {
+      "box": {
+        "h": 65,
+        "w": 560,
+        "x": 113,
+        "y": 535
+      },
+      "color": "#100f31",
+      "depth": 6,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "We know it takes time to find a new home for your notes. We’re here to help you take them with you. Read the announcement →"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 230,
+        "x": 426,
+        "y": 572
+      },
+      "color": "#3d69d9",
+      "depth": 7,
+      "font": "18px 400",
+      "href": "https://get.mem.ai/blog/mem-is-shutting-down",
+      "tag": "a",
+      "text": "Read the announcement →"
+    },
+    {
+      "box": {
+        "h": 97,
+        "w": 560,
+        "x": 113,
+        "y": 620
+      },
+      "color": "#100f31",
+      "depth": 6,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "You can save a copy to keep, or move your notes to Apple Notes, Notion, Google Docs, Obsidian, and more. Our guide will walk you through it."
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 560,
+        "x": 113,
+        "y": 778
+      },
+      "color": "#707070",
+      "depth": 7,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Founder and CEO"
+    },
+    {
+      "background": "#f9f1e4",
+      "box": {
+        "h": 541,
+        "w": 523,
+        "x": 789,
+        "y": 204
+      },
+      "class": "migration-next",
+      "color": "#100f31",
+      "depth": 5,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "aside"
+    },
+    {
+      "box": {
+        "h": 75,
+        "w": 459,
+        "x": 821,
+        "y": 236
+      },
+      "color": "#100f31",
+      "depth": 6,
+      "font": "30px 400",
+      "id": "next-title",
+      "tag": "h2",
+      "text": "Take your notes with you before January 15, 2027."
+    },
+    {
+      "box": {
+        "h": 301,
+        "w": 459,
+        "x": 821,
+        "y": 327
+      },
+      "class": "key-dates",
+      "color": "#100f31",
+      "depth": 6,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 459,
+        "x": 821,
+        "y": 343
+      },
+      "color": "#100f31",
+      "depth": 7,
+      "font": "16px 500",
+      "id": "key-dates-title",
+      "tag": "h3",
+      "text": "Key dates"
+    },
+    {
+      "box": {
+        "h": 249,
+        "w": 459,
+        "x": 821,
+        "y": 379
+      },
+      "color": "#100f31",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ol"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 439,
+        "x": 841,
+        "y": 405
+      },
+      "color": "#100f31",
+      "depth": 9,
+      "font": "16px 500",
+      "tag": "h4",
+      "text": "Notes become read-only"
+    },
+    {
+      "box": {
+        "h": 46,
+        "w": 439,
+        "x": 841,
+        "y": 429
+      },
+      "color": "#707070",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "You won’t be able to create or edit notes. You can still read and export your existing notes."
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 439,
+        "x": 841,
+        "y": 533
+      },
+      "color": "#100f31",
+      "depth": 9,
+      "font": "16px 500",
+      "tag": "h4",
+      "text": "Mem shuts down"
+    },
+    {
+      "box": {
+        "h": 46,
+        "w": 439,
+        "x": 841,
+        "y": 558
+      },
+      "color": "#707070",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "You won’t be able to access Mem. Please export your notes beforehand."
+    },
+    {
+      "background": "#100f31",
+      "box": {
+        "h": 52,
+        "w": 459,
+        "x": 821,
+        "y": 628
+      },
+      "class": "button button--primary migration-action",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "16px 400",
+      "href": "https://help.mem.ai/migration",
+      "tag": "a",
+      "text": "Move your notes →"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 459,
+        "x": 821,
+        "y": 696
+      },
+      "class": "export-login",
+      "color": "#100f31",
+      "depth": 6,
+      "font": "14px 400",
+      "href": "https://mem.ai/login",
+      "tag": "a",
+      "text": "Log in to export your notes"
+    },
+    {
+      "background": "#100f31",
+      "box": {
+        "h": 340,
+        "w": 1425,
+        "x": 0,
+        "y": 888
+      },
+      "class": "site-footer restored-footer",
+      "color": "#ffffff",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 64,
+        "y": 936
+      },
+      "class": "brand brand--inverted",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 64,
+        "y": 936
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 87,
+        "x": 487,
+        "y": 936
+      },
+      "class": "site-footer__heading",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Quick Links"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 201,
+        "x": 487,
+        "y": 968
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://help.mem.ai/migration",
+      "tag": "a",
+      "text": "Move your notes from Mem"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 45,
+        "x": 487,
+        "y": 1001
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 74,
+        "x": 487,
+        "y": 1034
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/download",
+      "tag": "a",
+      "text": "Download"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 33,
+        "x": 487,
+        "y": 1067
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/blog",
+      "tag": "a",
+      "text": "Blog"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 89,
+        "x": 711,
+        "y": 936
+      },
+      "class": "site-footer__heading",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Community"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 10,
+        "x": 711,
+        "y": 968
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://x.com/memdotai",
+      "tag": "a",
+      "text": "X"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 63,
+        "x": 711,
+        "y": 1001
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://www.youtube.com/@memdotai",
+      "tag": "a",
+      "text": "YouTube"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 62,
+        "x": 711,
+        "y": 1034
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://www.linkedin.com/company/memdotai/posts/?feedView=all",
+      "tag": "a",
+      "text": "LinkedIn"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 70,
+        "x": 936,
+        "y": 936
+      },
+      "class": "site-footer__heading",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Compare"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 49,
+        "x": 936,
+        "y": 968
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/compare/notion-vs-mem",
+      "tag": "a",
+      "text": "Notion"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 65,
+        "x": 936,
+        "y": 1001
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/compare/obsidian-vs-mem",
+      "tag": "a",
+      "text": "Obsidian"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 65,
+        "x": 936,
+        "y": 1034
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/compare/evernote-vs-mem",
+      "tag": "a",
+      "text": "Evernote"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 90,
+        "x": 936,
+        "y": 1067
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/compare/apple-notes-vs-mem",
+      "tag": "a",
+      "text": "Apple Notes"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 66,
+        "x": 936,
+        "y": 1100
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/compare/onenote-vs-mem",
+      "tag": "a",
+      "text": "OneNote"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 62,
+        "x": 1160,
+        "y": 936
+      },
+      "class": "site-footer__heading",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Support"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 112,
+        "x": 1160,
+        "y": 968
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://help.mem.ai/",
+      "tag": "a",
+      "text": "Help & Support"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 99,
+        "x": 1160,
+        "y": 1001
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/pages/privacy",
+      "tag": "a",
+      "text": "Privacy Policy"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 121,
+        "x": 1160,
+        "y": 1034
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/pages/terms-of-service",
+      "tag": "a",
+      "text": "Terms of Service"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 60,
+        "x": 1160,
+        "y": 1067
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://get.mem.ai/pages/security",
+      "tag": "a",
+      "text": "Security"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 90,
+        "x": 1160,
+        "y": 1100
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://trust.mem.ai/",
+      "tag": "a",
+      "text": "Trust Center"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 1320,
+        "x": 53,
+        "y": 1152
+      },
+      "class": "container domain-inquiries",
+      "color": "#ffffffad",
+      "depth": 4,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "The mem.ai domain may be for sale. For inquiries, contact sales@gritbrokerage.com."
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 158,
+        "x": 412,
+        "y": 1153
+      },
+      "color": "#ffffffad",
+      "depth": 5,
+      "font": "13px 400",
+      "href": "mailto:sales@gritbrokerage.com",
+      "tag": "a",
+      "text": "sales@gritbrokerage.com"
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 1228,
+    "w": 1425
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "Skip to content Mem is shutting down on January 15, 2027. Move your notes from Mem → Product Log in Move your notes → November 16, 2026 Mem is shutting down. After a lot of thought, we’ve made the difficult decision to bring Mem to a close. Over the years, you’ve trusted us with your ideas, your meeting notes, and things you wanted to remember. Thank you for that trust. We know it takes time to find a new home for your notes. We’re here to help you take them with you. Read the announcement → You can save a copy to keep, or move your notes to Apple Notes, Notion, Google Docs, Obsidian, and more. Our guide will walk you through it. — Kevin Founder and CEO Take your notes with you before January 15, 2027. Key dates December 18, 2026 Notes become read-only You won’t be able to create or edit notes. You can still read and export your existing notes. January 15, 2027 Mem shuts down You won’t be able to access Mem. Please export your notes beforehand. Move your notes → Log in to export your notes Quick Links Move your notes from Mem Home Download Blog Community X YouTube LinkedIn Compare Notion Obsidian Evernote Apple Notes OneNote Support Help & Support Privacy Policy Terms of Service Security Trust Center The mem.ai domain may be for sale. For inquiries, contact sales@gritbrokerage.com.",
+  "title": "Mem | Take your notes with you",
+  "unreadable_stylesheets": 0,
+  "url": "https://get.mem.ai/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}
